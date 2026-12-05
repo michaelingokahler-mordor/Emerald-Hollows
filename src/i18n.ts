@@ -1,13 +1,29 @@
+import {SLIDER_HELP_DE,SLIDER_HELP_EN} from './slider-help';
+import {MAGIC_HELP} from './magic-help';
+import {HYDRO_HELP} from './hydro-help';
+import {ROOT_HELP} from './root-help';
 import {SILK_HELP} from './silk-help';
 import {BEETLE_HELP} from './beetle-help';
 import { LEVELS } from './levels';
+import {replayChoices} from './replay-choices';
 export type Language='de'|'en';
-const english:Record<string,string>={...BEETLE_HELP,...SILK_HELP,
+const english:Record<string,string>={
+ 'DAS HERZ DES BERGES':'THE HEART OF THE MOUNTAIN','X · Das Herz des Berges':'X · The Heart of the Mountain','/ KAPITEL I–X':'/ CHAPTERS I–X',
+...BEETLE_HELP,...SILK_HELP,...HYDRO_HELP,...ROOT_HELP,...MAGIC_HELP,
+ '/ KAPITEL I–VIII':'/ CHAPTERS I–VIII','Alle Höhlen im Normalspiel geschafft!':'All caves completed in timed mode!','Spinnen, Netze, Kokons, Rubine, Feuer und Runen: eigene Vektorgrafik für Emerald Hollows.':'Spiders, webs, cocoons, rubies, fire and runes: original vector artwork for Emerald Hollows.',
+ 'DIE RUNENGALERIEN':'THE RUNE GALLERIES','VIII · Die Runengalerien':'VIII · The Rune Galleries',
+ 'Der Elfen-Geheimzweig wird später geöffnet. Der normale Ausgang führt zu 76.':'The secret elf branch will open later. The normal exit leads to 76.','Ladung verloren! Räume den Auslass direkt unter der Zauberwand frei.':'Load lost! Clear the outlet directly below the magic wall.',
+ 'Auslass blockiert · Ladung verloren':'Outlet blocked · load lost','Zauberwand':'Magic wall','Bereit':'Ready','Erloschen':'Spent','Aktiv':'Active',
+ 'Der Elfen-Geheimzweig wird später geöffnet. Der normale Ausgang bleibt dein Weg weiter.':'The secret elf branch will open later. Use the normal exit to continue.',
+ [SLIDER_HELP_DE]:SLIDER_HELP_EN,'DIE GEBROCHENEN WEGE':'THE BROKEN WAYS','Steinriegel':'Stone bars','IX · Die gebrochenen Wege':'IX · The Broken Ways','Die neunzig Höhlen':'The ninety caves','NEUN KAPITEL':'NINE CHAPTERS','/ KAPITEL I–IX':'/ CHAPTERS I–IX','NEUNZIG HÖHLEN. NEUN KAPITEL.':'NINETY CAVES. NINE CHAPTERS.','Alle neunzig Höhlen im Normalspiel geschafft!':'All ninety caves completed in timed mode!',
+ 'DIE WURZELKAMMERN':'THE ROOT CHAMBERS','VII · Die Wurzelkammern':'VII · The Root Chambers',
+ 'Die Corruption hat dich überwuchert.':'The Corruption engulfed you.',
+ 'DIE GIFTIGEN TIEFEN':'THE TOXIC DEPTHS','VI · Die giftigen Tiefen':'VI · The Toxic Depths','Du bist in die Säure getreten.':'You stepped into acid.',
  'DIE SEIDENSTOLLEN':'THE SILK TUNNELS','V · Die Seidenstollen':'V · The Silk Tunnels',
- 'FÜNFZIG HÖHLEN. FÜNF KAPITEL.':'FIFTY CAVES. FIVE CHAPTERS.','Die fünfzig Höhlen':'The fifty caves','FÜNF KAPITEL':'FIVE CHAPTERS','/ KAPITEL I–V':'/ CHAPTERS I–V',
- 'Alle fünfzig Höhlen im Normalspiel geschafft!':'All fifty caves completed in timed mode!',
- 'Nach der ersten vollständigen Installation sind alle fünfzig Höhlen offline spielbar. Bestzeiten werden beim nächsten Online-Start abgeglichen. Updates werden nach dem Schließen aller Spielfenster übernommen.':'After the first complete installation, all fifty caves are playable offline. Best times sync on the next online start. Updates take effect after closing all game windows.',
- 'DEMO 0.12.0 · GRAFIK & AUDIO MIT RUNWAY':'DEMO 0.12.0 · ART & AUDIO WITH RUNWAY',
+ 'SIEBZIG HÖHLEN. SIEBEN KAPITEL.':'SEVENTY CAVES. SEVEN CHAPTERS.','Die siebzig Höhlen':'The seventy caves','SIEBEN KAPITEL':'SEVEN CHAPTERS','/ KAPITEL I–VII':'/ CHAPTERS I–VII',
+ 'Alle siebzig Höhlen im Normalspiel geschafft!':'All seventy caves completed in timed mode!',
+ 'Nach der ersten vollständigen Installation sind alle enthaltenen Höhlen offline spielbar. Bestzeiten werden beim nächsten Online-Start abgeglichen. Updates werden nach dem Schließen aller Spielfenster übernommen.':'After the first complete installation, all included caves are playable offline. Best times sync on the next online start. Updates take effect after closing all game windows.',
+ 'DEMO 0.15.0 · GRAFIK & AUDIO MIT RUNWAY':'DEMO 0.15.0 · ART & AUDIO WITH RUNWAY',
  'Neue Höhlen warten noch auf die Online-Prüfung. Deine Durchläufe bleiben gespeichert.':'New caves are awaiting online verification. Your runs remain saved.',
  'Online-Bestzeiten für diese Höhle werden noch vorbereitet. Deine Durchläufe bleiben gespeichert.':'Online leaderboards for this cave are being prepared. Your runs remain saved.',
  'Befreiung ansehen':'Watch rescue','Nachwuchs ansehen':'Watch offspring','Explosion ansehen':'Watch explosion','Westpaar ansehen':'Watch western pair','Ostpaar ansehen':'Watch eastern pair','Mehr Nachschub ansehen':'Watch extra workers','Südroute ansehen':'Watch southern route','Pit zuerst ansehen':'Watch pit first',
@@ -25,7 +41,6 @@ const english:Record<string,string>={...BEETLE_HELP,...SILK_HELP,
  'Du bist mit einem Grabe-Käfer zusammengestoßen.':'You collided with a digger.',
  'Ein Grabe-Käfer hat dich erwischt.':'A digger caught you.',
  'Andere Route ansehen':'Watch another route',
- 'DEMO 0.11.0 · GRAFIK & AUDIO MIT RUNWAY':'DEMO 0.11.0 · ART & AUDIO WITH RUNWAY',
  'Ein geschobener Fels fällt in diesem Takt nicht. Halte die Richtung, um ihn über einen offenen Schacht weiterzuschieben. Sobald du den Schub unterbrichst, wirkt die Schwerkraft wieder.':'A pushed rock does not fall during that tick. Hold the direction to keep pushing it across an open shaft. Gravity resumes as soon as you stop pushing.',
  'Felsfalle ansehen':'Watch rock trap','Punkte':'Score','Kristallpunkte:':'Crystal points:','Gegnerbonus:':'Enemy bonus:',
  'Wertung: Smaragd 1, Diamant 3 Punkte. Schieferkrabbler: 5 Punkte für Zerquetschen oder sicheres Einsperren am Ende. Kristallkrabbler: 10 Punkte für die Umwandlung; sein Diamant zählt beim Einsammeln weitere 3. Gegnerpunkte öffnen keinen Ausgang. Die Zeit entscheidet zuerst, bei Gleichstand die Punktzahl.':'Scoring: emerald 1, diamond 3 points. Slate crawler: 5 points for crushing it or leaving it safely trapped at the end. Crystal crawler: 10 points for transmutation, plus 3 when you collect its diamond. Enemy points do not open exits. Time ranks first, then score breaks a tie.',
@@ -94,12 +109,13 @@ const levelEnglish:Record<string,{name:string;subtitle:string;hint:string}>={
  '09':{name:'A precious enemy',subtitle:'The crystal crawler',hint:'The blue crawler marked with a diamond turns into one diamond (3 points) when crushed. The falling rock also disappears. Two emeralds complete the quota: you need the crawler’s diamond.'},
  '10':{name:'A gate to Lathmar',subtitle:'At the end of the old mine',hint:'The final passage is guarded. Push the barrier rock right when the crawler is in the upper alcove. Leave the earth beneath the barrier intact and use the lower bend. Alternatively, reach the rock trap at the upper left; after hitting the crawler, push the fallen rock along the passage to the right. Three diamonds lie beyond the guard.'},
 };
+for(const choices of Object.values(replayChoices))for(const [de,en] of Object.values(choices))english[de]=en;
 for(const l of LEVELS){if(l.english)levelEnglish[l.id]=l.english;for(const key of ['name','subtitle','hint'] as const)english[l[key]]=levelEnglish[l.id][key];}
 export function translate(text:string,language:Language):string{
  if(language==='de'||!text.trim())return text;
  const source=text.trim();let result=english[source];
  if(result===undefined){
-  result=source.replace(/^(\d+) \/ (\d+) Höhlen im Normalspiel geschafft$/, '$1 / $2 caves completed in timed mode')
+  result=source.replace(/^(\d+) Höhlen$/, '$1 caves').replace(/^(\d+) KAPITEL$/, '$1 CHAPTERS').replace(/^(\d+) HÖHLEN\. (\d+) KAPITEL\.$/, '$1 CAVES. $2 CHAPTERS.').replace(/^(\d+) \/ (\d+) Höhlen im Normalspiel geschafft$/, '$1 / $2 caves completed in timed mode')
    .replace(/^(\d+) von (\d+) Höhlen im Normalspiel geschafft\.$/,'$1 of $2 caves completed in timed mode.')
    .replace(/^(\d+) wartend · (\d+) zuletzt bestätigt$/,'$1 pending · $2 recently verified')
    .replace(/^(\d+) Punkte(†?)$/,'$1 points$2').replace(/^(\d+) Kristallpunkte$/,'$1 crystal points').replace(/^◆ (\d+) Punkte$/,'◆ $1 points')

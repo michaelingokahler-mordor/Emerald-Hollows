@@ -1,6 +1,18 @@
-import {CHAPTER_FIVE} from './chapter-five';
-import {reviseV011} from './revision-v011';
 import {reviseFeedbackCave} from './feedback-caves-v012';
+import {CHAPTER_NINE} from './chapter-nine';
+import {HEART_CAVES} from './chapter-ten';
+import {RUNE_CAVES_A} from './chapter-eight-a';
+import {RUNE_CAVES_B} from './chapter-eight-b';
+import {CHAPTER_FIVE} from './chapter-five';
+import {CHAPTER_SIX} from './revised-chapter-six';
+import {ROOT_CAVES_A} from './chapter-seven-a';
+import {ROOT_CAVES_B} from './chapter-seven-b';
+import {reviseV011} from './revision-v011';
+import {reviseFour} from './revision-v012-four';
+import {reviseThree} from './revision-v012-three';
+import {reviseTwo} from './revision-v012-two';
+import {reviseOne} from './revision-v012-one';
+import {V012_TIMES} from './time-limits-v012';
 import {CHAPTER_FOUR} from './chapter-four';
 import {CHAPTER_THREE} from './chapter-three';
 import {TIME_LIMITS} from './time-limits';
@@ -45,7 +57,7 @@ k.rect(25,3,25,7).rect(25,3,30,3).rect(30,4,30,6).set(31,5,'R').set(31,6,'.').se
 k.rect(34,3,34,7).rect(34,3,37,3).set(34,6,'D').set(34,4,'D').set(36,3,'D').set(37,3,'E');
 k.rect(2,4,7,9).rect(4,10,4,19).set(6,5,'R').rect(23,13,23,18).rect(23,18,26,21).set(24,19,'M').set(26,21,'M');
 
-export const LEVELS: LevelDefinition[] = [
+export const LEVELS_V011: LevelDefinition[] = [
   {id:'01',name:'Die erste Schicht',subtitle:'Ein Licht im Dunkeln',width:18,height:12,map:a.map(),quota:8,timeSeconds:180,difficulty:1,hint:'Leertaste + Richtung sammelt nebenan, ohne dass du dich bewegst. Smaragde zählen 1, Diamanten 3. Du kannst auch nach oben graben.',solution:'Den ersten Smaragd nebenan aufnehmen. Die westliche Kammer absuchen, durch den unteren Durchgang wechseln und den Diamanten holen. Dann zum Ausgang im Nordosten.',route:'walk 3 2; snap right; walk 6 2; walk 7 4; walk 5 6; walk 3 8; walk 5 7; walk 10 7; walk 12 7; walk 12 8; walk 13 8; walk 15 8; walk 15 2',parTicks:0},
   {id:'02',name:'Unter Last',subtitle:'Erst denken. Dann graben.',width:22,height:14,map:b.map(),quota:10,timeSeconds:210,difficulty:1,hint:'Der Stein versperrt den Gang. Geh links unter ihn, grabe von der Seite seine Stütze weg und warte in Sicherheit.',solution:'Bis zum Seitengang gehen, von (9,5) nach rechts untergraben und den Stein in den Schacht fallen lassen. Danach die Kristalle im rechten Gang sammeln.',route:'walk 8 4; walk 8 5; walk 9 5; snap right; wait 8; walk 9 4; walk 11 4; walk 13 4; walk 15 4; walk 17 4; walk 19 4',parTicks:0},
   {id:'03',name:'Platz zum Schieben',subtitle:'Ein freier Platz verändert alles',width:24,height:16,map:c.map(),quota:12,timeSeconds:240,difficulty:2,hint:'Rechts vom Felsen steckt noch Erde. Räume sie von unten frei. Schiebe den Stein dann von links zur Seite; darüber liegt die Kristallkammer.',solution:'Zur rechten Nische (13,8), Erde oberhalb entfernen. Über den unteren Gang zurück nach (11,7), den Stein rechts schieben und durch den frei gewordenen Aufstieg in die obere Kammer.',route:'walk 13 9; walk 13 8; snap up; walk 13 9; walk 11 9; walk 11 7; move right; walk 12 4; walk 14 4; walk 16 4; walk 18 4; walk 20 4; walk 20 2',parTicks:0},
@@ -71,4 +83,7 @@ export const LEVELS: LevelDefinition[] = [
   "parTicks": 0,
   "rulesVersion": "emerald-hollows/2"
 }
-,...CHAPTER_TWO,...CHAPTER_THREE,...CHAPTER_FOUR,...CHAPTER_FIVE].map(l=>({...l,timeSeconds:TIME_LIMITS[l.id]??l.timeSeconds})).map(l=>Number(l.id)>40?l:reviseFeedbackCave(reviseV011(l as LevelDefinition))) as LevelDefinition[];
+,...CHAPTER_TWO,...CHAPTER_THREE,...CHAPTER_FOUR].map(l=>({...l,timeSeconds:TIME_LIMITS[l.id]??l.timeSeconds})).map(l=>reviseV011(l as LevelDefinition)) as LevelDefinition[];
+
+export const LEVELS = LEVELS_V011.map(l=>['07','08','10'].includes(l.id)?reviseFeedbackCave(l):l).map(reviseOne).map(reviseTwo).map(reviseThree).map(reviseFour)
+  .map(l=>V012_TIMES[l.id]===undefined?l:{...l,timeSeconds:V012_TIMES[l.id]}).concat(CHAPTER_FIVE,CHAPTER_SIX,ROOT_CAVES_A,ROOT_CAVES_B,RUNE_CAVES_A,RUNE_CAVES_B,CHAPTER_NINE,HEART_CAVES).sort((a,b)=>Number(a.id)-Number(b.id));

@@ -1,20 +1,6 @@
-# Kapitel V — Regeln 0.12 für Höhlen 41–50
+# Spielregeln · Lathmar: Emerald Hollows
 
-Regelversion `emerald-hollows/7` ergänzt die bestehenden Käferregeln. Höhlen 01–40 behalten unverändert ihre bisherigen Regeln und Prüfsummen. [Kapitelaufgaben und Abnahme](KAPITEL-5-UMSETZUNG.md).
-
-- Spinnen weben freie Bodenfelder und verfolgen Schritte im verbundenen Netz. Lücken trennen die Wahrnehmung. Netze verdoppeln die Bewegungskosten des Miners und aller Käfer; Spinnen bleiben unbeeinträchtigt.
-- Gefressene Käfer werden Kokons mit 15 Sekunden Reifezeit. Im Kokon gibt es keine Käferbewegung, Verwandlung oder Einschlusszählung und keinen Explosionscountdown. Nach Reife entsteht genau eine neue Spinne.
-- Hacke plus Richtung öffnet einen angrenzenden Kokon. Der ursprüngliche Käfer ist drei Sekunden betäubt: kein Kontaktschaden, keine Bewegung, keine Fusion und kein Countdown. Spinnen können ihn währenddessen nicht erneut einspinnen. Danach beginnen normale Warnzeiten neu. Andere aktive Gegner bleiben gefährlich.
-- Ab 43 wird die Fackel in jeder Höhle neu erschlossen. E oder die Ausrüstungstaste wechselt Hacke/Fackel. Mit Fackel ist auch automatisches Graben beim Betreten von Erde gesperrt. Keine Brennstoffanzeige, keine direkte Waffe und kein Schutz vor Gegnerkontakt.
-- Fackel plus Richtung entzündet ein angrenzendes Netz; Explosionen zünden ebenfalls. Ein Feld brennt zwei Sekunden und entzündet nach einer Sekunde seitlich angrenzende Netzfelder. Diagonalen, Lücken, Wände und geschlossene Tore unterbrechen das Feuer. Flammen töten Miner, Käfer und Spinnen.
-- Feuer vernichtet einen Kokon samt Beute, ohne Rubin oder Nachwuchs. Goldene Beute behält ihren Schlüssel bei Befreiung; Vernichtung oder Geburt gibt ihn genau einmal frei. Schlüssel sind feuerfest.
-- Jede getötete Spinne hinterlässt einen Rubin (zwei Kristallpunkte). Bei einem direkten Felsentreffer wird das Geschoss verbraucht. Rubine fallen und rollen wie andere Edelsteine und überstehen Netzbrand. Kein zusätzlicher Spinnenbonus. Weiße Käfer ergeben nur beim Zerquetschen Diamanten.
-- Alle Pits in Spinnenhöhlen haben endlichen Gesamtvorrat. Abschalten beseitigt keine Käfer, Kokons oder Spinnen; Wiedereinschalten füllt nichts auf.
-- Pause hält alle Uhren an. Fortsetzen bewahrt Ausrüstung, Netze, Feuer und Kokons; Neustart setzt alles zurück. Speichern und Replay verwenden dieselbe feste Taktfolge, unabhängig von Bildrate.
-
----
-
-# Regeln der bisherigen Höhlen — Lathmar: Emerald Hollows 0.11
+## Käferrevision 0.11
 
 Regelversion 6 gilt in 05–07, 09–10, 12–13, 15–16, 19–38 und 40. Unverändert bleiben 01–04, 08, 11, 14, 17, 18 und 39. Die folgenden Ergänzungen ersetzen dort die historischen Käferregeln. Vollständige englische Fassung: [RULES.md](RULES.md).
 
@@ -121,3 +107,17 @@ Bernsteinfarbene Grabe-Käfer bewegen sich alle drei Takte: geradeaus, rechts, l
 Pits sind feste, ausschließlich von Monstern benutzbare Ausgänge mit sichtbarem Countdown. Nach Ablauf erscheint ein Grabe-Käfer im benachbarten Auslass. Einmalige Pits erzeugen einen Käfer pro Aktivierung; wiederkehrende Pits respektieren ihr Intervall und die örtliche Höchstzahl lebender Gegner. Ein belegter Auslass wartet, ohne mehrere Erscheinungen aufzustauen. Hebel stoppen zukünftige Erscheinungen; vorhandene Käfer bleiben. Erneutes Einschalten startet einen neuen Countdown. Pause und Speichern erhalten den Zustand.
 
 Im Geröllmeer (36) entspricht die Quote allen vorhandenen Edelsteinen. Von unten greifen und seitlich ausweichen vermeidet, unter einem gerade gelösten Felsen stehenzubleiben. Die Außenränder dienen als Verbindung zwischen den Adern. Das Ausgangstor benötigt zusätzlich seinen Hebel.
+
+## Kapitel VII · Die Wurzelkammern
+
+Ein Corruption-Kern wacht auf, sobald eines seiner vier Nachbarfelder zugänglich wird. Zwölf Simulationstakte später wächst seine erste Schicht. Die hellen Spitzen und Ringe markieren, welche Felder der nächste Schub erreicht. Der Miner kann neben der Ranke stehen. Steht er beim Schub auf einem Zielfeld, stirbt er. Ein Käfer auf einem möglichen Zielfeld hält die Front an dieser Stelle auf und verhindert die vollständige Einschließung.
+
+Geschlossene Tore, Erde, Felsen, Edelsteine und tiefes Wasser halten die Front auf. Wenn sich zwei aktive Ranken berühren, wachsen sie gemeinsam im Takt des älteren Kerns weiter. Sobald eine wache Ranke während eines Schubs keinen Platz mehr findet, wird jeder ihrer Kerne zu einem Diamanten mit drei Kristallpunkten. Die anderen Felder versteinern zu einer festen, tragfähigen Kruste. Die Diamanten fallen ab dem Folgetakt. [Karten und geprüfte Lösungswege](KAPITEL-7-WURZELKAMMERN.md)
+
+## Kapitel VIII · Die Runengalerien
+
+Fallende Felsen, Smaragde und Diamanten starten die getroffene Wandgruppe einmalig. Alle Runen mit demselben Buchstaben teilen ihre Uhr. Während des Fensters gilt Fels → Smaragd → Diamant → Fels. Neue Produkte fallen ab dem nächsten Takt weiter. Ruhende Gegenstände aktivieren keine Wand; nach Ablauf bleibt die Wand fest und hält weitere Ladung unverwandelt auf.
+
+Das Feld unmittelbar unter der Wand muss leer und trocken sein. Auch Figuren, Kristalle und Geräte blockieren es. Eine ankommende Ladung geht bei belegtem Auslass verloren; Kreuz, Lichtblitz, Ton und Hinweis erklären den Verlust. Die Umwandlung selbst gibt keine Quotenpunkte. Aufgesammelte Kristalle lassen sich nicht wieder ablegen. Pause und Speichern erhalten die Wanduhren, Neustart setzt sie zurück.
+
+Der Elfen-Abzweig EL in 75 führt vorerst in ein versiegeltes Vorzimmer. Der reguläre Ausgang führt nach 76. Die Höhlenlimits dieses neuen Kapitels sind vorläufige Spieltestwerte und keine Umrechnung automatischer Laufzeiten in menschliche Spielzeit. [Geprüfte Routen und offene menschliche Abnahme](PRUEFBERICHT-RUNENGALERIEN-71-80.md)

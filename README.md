@@ -1,6 +1,6 @@
 # Lathmar: Emerald Hollows
 
-A cave action-puzzle game set in Lathmar, with warm Amiga-inspired artwork and Runway music. The playable browser demo contains **fifty handcrafted caves across five chapters**, English and German menus, keyboard and touch controls, a practice mode, automatic saves, offline installation, and optional public best times.
+A cave action-puzzle game set in Lathmar, with warm Amiga-inspired artwork and Runway music. The playable browser demo contains **eighty handcrafted caves across eight chapters**, English and German menus, keyboard and touch controls, a practice mode, automatic saves, offline installation, and optional public best times.
 
 The full game is planned to contain **120 levels: 100 main caves and 20 hidden levels**. These additional levels are not included in the current demo.
 
@@ -10,33 +10,25 @@ The full game is planned to contain **120 levels: 100 main caves and 20 hidden l
 - [Development roadmap (German)](docs/ENTWICKLUNGSPLAN.md)
 - [Chapter 3 implementation and verification (German)](docs/KAPITEL-3-UMSETZUNG.md)
 
-## Update 0.12.0 — The Silk Tunnels
+## Update 0.15.0 — The Rune Galleries
 
-Chapter V adds caves **41–50**, spiders, connected webs and vibration tracking. Webs slow the miner and all beetles, while spiders move normally. Eaten beetles become cocoons that hatch after 15 seconds. Opening a cocoon with the pickaxe restores its beetle with three seconds of stun and fresh timers. No beetle explosion countdown runs inside a cocoon or during stun.
+Caves 71–80 add finite magic-wall windows, the rock → emerald → diamond → rock cycle, staged harvesting and a discoverable sealed elf antechamber in 75. Each cave includes timed solution replays and tested alternatives. Previous cave definitions retain their map hashes.
 
-Find a new torch in each cave from 43 onward. Press **E** or the touch equipment button to switch tools. A torch ignites adjacent webs but cannot dig or prevent contact damage. Each burning tile lasts two seconds and spreads fire after one second. Spiders leave two-point rubies; burning cocoons yield no ruby. Explosions use an original eight-frame animation.
+[Chapter design (German)](docs/KAPITEL-8-ENTWURF-71-80.md) · [Verification report (German)](docs/PRUEFBERICHT-RUNENGALERIEN-71-80.md)
 
-The first three caves teach the rules. Later caves combine ore choices, worker protection, key retrieval, fire bridges, finite pit stock and planned return paths. Cave 49 requires spider rewards in addition to its placed ore. Caves 01–40 retain their hashes, rules, rankings and queued proofs. When an older API is still active, new chapter proofs remain queued until its verifier supports them.
+## Update 0.12.0 — Cave routes and returns
 
-[Chapter design and verification (German)](docs/KAPITEL-5-UMSETZUNG.md) · [Measured routes](artifacts/spider-chapter-verification.json).
+The four chapters now contain 26 revised layouts or gameplay definitions. In cave 04, rolling the boulder to the wrong side leaves another way home. Cave 16 lets the miner cut either a short route into the pen or a longer patrol diversion to reach a guarded diamond pocket. In cave 32 the only worker drills a return tunnel behind the visible exit. Fourteen caves retain their gameplay checksums and existing leaderboard records. The selector offers recorded alternatives in English and German.
 
-## Cave revisions — 22 October 2026
+[Current maps and solutions](docs/LEVELS-UND-LOESUNGEN.md) · [Design changes and verification](docs/PRUEFBERICHT-0.12.md)
 
-Cave **21** now requires the middle sun door to reach the western mine. The former upper and lower bypasses are sealed. The east provides only 35 of the required 48 gem points, so the third sun key has a necessary role. The door stays open for the return journey. See the [design and verification notes (German)](docs/HOEHLE-21-SONNENTUER-2026-10-22.md).
-
-Cave **07** now requires clearing the drop shaft, hitting the guard, then pushing the same rock into a disposal pit. Cave **08** has two adjacent rock/gem columns, **20 rocks, 20 gems and two beetles**. Collecting changes the columns' supports; stepping into an active cut can be fatal. Both west-first and east-first routes are verified.
-
-Cave **10** adds a required diamond in the upper left chamber. Cave **12** requires both beetle diamonds and puts the exit behind a walled chamber's gate. Its two rock hatches have protected controls and mobile camera framing. The five previous maps remain available for queued offline runs; their records are archived. Other caves keep their maps and records.
-
-See the [design and verification notes (German)](docs/HOEHLEN-FEEDBACK-2026-10-22.md). Automated routes establish playability; human feedback on these revisions is still pending.
-
-## Historical update 0.11.0 — Changing beetles
+## Update 0.11.0 — Changing beetles
 
 Thirty caves now use rule version 6. Blue and purple beetles change their wall-following direction after repeated loops; amber diggers and white diamond beetles change into one another. A shimmering warning precedes each change. White armour replaces the old diamond badge.
 
 A beetle confined to one or two reachable tiles pulses red and explodes after six seconds. Larger marked enclosures remain suitable for live capture. Golden sun/moon beetles carry the keys; crushing or exploding them releases their key. Reinforced machinery, steel, bedrock, gems and released keys withstand explosions.
 
-Caves 34, 35, 36, 38 and 40 have new dependency chains. The open Scree Sea contains **74 emeralds, 6 diamonds and 107 rocks**, with all **92 gem points** required. Cave 40 provides exactly one worker and requires both intended diamond yields. Caves **01–04, 08, 11, 14, 17, 18 and 39** retain their definitions and records. Changed revisions receive separate rankings; old results, unlocks and pending offline submissions remain supported. At that release, spiders were reserved for chapter V; they are included in version 0.12. The secret branch in 25 stays sealed.
+Caves 34, 35, 36, 38 and 40 have new dependency chains. The open Scree Sea contains **74 emeralds, 6 diamonds and 107 rocks**, with all **92 gem points** required. Cave 40 provides exactly one worker and requires both intended diamond yields. Caves **01–04, 08, 11, 14, 17, 18 and 39** retain their definitions and records. Changed revisions receive separate rankings; old results, unlocks and pending offline submissions remain supported. Spiders are reserved for the future 41–50 chapter. The secret branch in 25 stays sealed.
 
 [Design briefs](docs/KAEFER-REVISION-0.11.md) · [Current rules](docs/RULES.md) · [Verification report](docs/PRUEFBERICHT-0.11.md) · [Measured solutions](artifacts/beetle-revision-verification.json).
 
@@ -74,9 +66,15 @@ Emeralds contribute one quota point; diamonds contribute three. Meet the crystal
 
 Choose English or German in the main menu or Settings. English is the default. Credits are available from the main menu and completion screen; asset provenance and license notices are documented in [Credits](docs/CREDITS.md).
 
-### The fifty caves
+### The seventy caves
 
-The opening caves introduce collecting, falling rocks, pushing, and rolling. Cave 05 introduces changing patrols, 06 uses a containment explosion to open a gallery, 07 combines a prepared rock drop with clearing the landed projectile, and 09 requires a hit during the white beetle phase. Its single-shot dispenser provides a safe observation arena. Cave 08 tests collecting beside loaded rock columns, with two possible starting districts.
+Chapter 7, **The Root Chambers (61–70)**, introduces Corruption. Its tips mark the next squares before a growth pulse. Confine a vine to turn its buds into diamonds. The remaining roots harden into crust that can support falling gems and boulders. [Chapter design](docs/KAPITEL-7-ENTWURF-61-70.md) · [Timed runs and playtest notes](docs/KAPITEL-7-WURZELKAMMERN.md).
+
+Chapter 6, **The Toxic Depths (51–60)**, introduces acid, drainable basins and rocks sinking through quicksand. The in-game cave selector includes timed replays for the main and alternative routes. [Cave designs and verification](docs/KAPITEL-6-GIFTIGE-TIEFEN.md).
+
+Chapter 5, **The Silk Tunnels (41–50)**, introduces spiders that track footsteps on connected webs, cocoons that can be rescued with the pickaxe, and a torch that spreads fire through a web. E switches between torch and pickaxe. The chapter finishes with a return through the mine the player has excavated.
+
+The opening caves introduce collecting, falling rocks, pushing, and rolling. Cave 05 introduces changing patrols, 06 uses a containment explosion to open a gallery, 07 teaches a timed rock drop, and 09 requires a hit during the white beetle phase. Its single-shot dispenser provides a safe observation arena. Cave 08 deliberately offers surplus crystals and different collection routes.
 
 Cave 10 is the first substantial combined challenge. Three required diamonds lie beyond a guarded passage. A containment explosion and a rock trap provide different supported solutions.
 
@@ -112,6 +110,44 @@ The website runs on GitHub Pages; the API uses Cloudflare Workers Free and D1. D
 
 Daily encrypted server backups are kept in a separate private repository. See the [operations and recovery guide (German)](docs/BETRIEB.md). Never publish keys, tokens, `.dev.vars`, private backups, or local D1 databases. Git and the source package exclude these files.
 
+## Development
+
+```sh
+npm test
+npm run verify:levels
+npx tsx tools/audit-beetle-phases.ts
+npx tsx tools/audit-scree-v011.ts
+npm run build
+npm run server:migrate
+npm run server:dev
+# In a second terminal:
+npx tsx tools/verify-api.ts
+node tools/verify-backup.mjs
+npm run package
+node tools/verify-package.mjs
+```
+
+The project uses strict TypeScript, Phaser 4.2.1, Vite, and Vitest with pinned dependencies. Its independent simulation runs on a fixed 100 ms tick. Thirty revised caves use `emerald-hollows/6`; unchanged caves retain their previous rules and hashes. Versions 1–5 and historical map snapshots remain available for queued offline runs. Existing `crystal-delve.save.v1` saves migrate automatically. Server support must be deployed before a new client build.
+
+| Path | Contents |
+|---|---|
+| `src/core` | Simulation rules and replay validation |
+| `src/levels.ts`, `src/chapter-two.ts`, `src/chapter-three.ts` | Handcrafted cave definitions |
+| `src/campaign.ts` | Campaign structure and planned branches |
+| `src/main.ts` | Menus and interface |
+| `server` | API and database migrations |
+| `public/replays` | Successful solution replays |
+| `artifacts` | Runway source assets and production records |
+| `tools` | Asset processing, packaging, and verification scripts |
+
+### Presentation retained from 0.5.2
+
+A green-and-red pseudodragon accompanies objectives and hints. The title screen has a more readable footer and identifies the planned 120-level full game. Walking and digging poses now change every **240 ms**, giving a four-pose cycle of **0.96 seconds**. Movement and simulation retain their 100 ms tick, so this visual change does not alter routes or records.
+
+The previous 180 ms setting was an initial design choice, not a measured ideal. Version 0.5.2 uses the selected walk variant A for the right-facing poses and mirrors it for the left-facing poses. The new frames alternate between an extended and a bent leg silhouette. Front/back poses and the pickaxe animation are unchanged; the two contact poses still look similar and may receive further refinement.
+
+See the [validation report (German)](docs/PRUEFBERICHT.md) for completed checks and their limits, including the distinction between browser emulation and physical mobile-device testing. The [leaderboard protection notes (German)](docs/RANGLISTENSCHUTZ.md) document optional future measures.
+
 ## Browser game statistics
 
 The Emerald Hollows Worker accepts play counts for Emerald Hollows, War of
@@ -134,41 +170,3 @@ and the browser builds. Migration `0004_velvet_cruise_statistics.sql` preserves
 existing totals and deduplication records while adding Velvet Cruise. Scores,
 profiles and replays stay in their existing tables. Use `npm run server:migrate`
 for local testing.
-
-## Development
-
-```sh
-npm test
-npm run verify:levels
-npx tsx tools/audit-beetle-phases.ts
-npx tsx tools/audit-scree-v011.ts
-npm run build
-npm run server:migrate
-npm run server:dev
-# In a second terminal:
-npx tsx tools/verify-api.ts
-node tools/verify-backup.mjs
-npm run package
-node tools/verify-package.mjs
-```
-
-The project uses strict TypeScript, Phaser 4.2.1, Vite, and Vitest with pinned dependencies. Its independent simulation runs on a fixed 100 ms tick. Caves 41–50 use `emerald-hollows/7`. Thirty previously revised caves use `emerald-hollows/6`; all forty existing caves retain their rules and hashes. Versions 1–5 and historical map snapshots remain available for queued offline runs. Existing `crystal-delve.save.v1` saves migrate automatically. Deploy server support before the client where possible. The client checks capabilities and keeps unsupported chapter proofs queued during a staged rollout.
-
-| Path | Contents |
-|---|---|
-| `src/core` | Simulation rules and replay validation |
-| `src/levels.ts`, `src/chapter-two.ts`, `src/chapter-three.ts` | Handcrafted cave definitions |
-| `src/campaign.ts` | Campaign structure and planned branches |
-| `src/main.ts` | Menus and interface |
-| `server` | API and database migrations |
-| `public/replays` | Successful solution replays |
-| `artifacts` | Runway source assets and production records |
-| `tools` | Asset processing, packaging, and verification scripts |
-
-### Presentation retained from 0.5.2
-
-A green-and-red pseudodragon accompanies objectives and hints. The title screen has a more readable footer and identifies the planned 120-level full game. Walking and digging poses now change every **240 ms**, giving a four-pose cycle of **0.96 seconds**. Movement and simulation retain their 100 ms tick, so this visual change does not alter routes or records.
-
-The previous 180 ms setting was an initial design choice, not a measured ideal. Version 0.5.2 uses the selected walk variant A for the right-facing poses and mirrors it for the left-facing poses. The new frames alternate between an extended and a bent leg silhouette. Front/back poses and the pickaxe animation are unchanged; the two contact poses still look similar and may receive further refinement.
-
-See the [validation report (German)](docs/PRUEFBERICHT.md) for completed checks and their limits, including the distinction between browser emulation and physical mobile-device testing. The [leaderboard protection notes (German)](docs/RANGLISTENSCHUTZ.md) document optional future measures.

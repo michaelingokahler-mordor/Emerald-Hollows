@@ -1,11 +1,12 @@
 import { Simulation, hash, levelHash } from '../src/core/simulation';
+import {handleGameStatistics,type GameStatisticsEnv} from './game-statistics';
 import { checkedReplay, replayLevel } from '../src/core/replay-validation';
-import { SILK_RULES_VERSION,BEETLE_RULES_VERSION, RULES_VERSION, CRAWLER_RULES_VERSION, MECHANISM_RULES_VERSION,MINING_RULES_VERSION,PASSAGE_RULES_VERSION, rulesFor, type GameState, type Replay } from '../src/core/types';
+import { SLIDER_RULES_VERSION,MAGIC_RULES_VERSION,ROOT_RULES_VERSION,HYDRO_RULES_VERSION,SILK_RULES_VERSION,BEETLE_RULES_VERSION, RULES_VERSION, CRAWLER_RULES_VERSION, MECHANISM_RULES_VERSION,MINING_RULES_VERSION,PASSAGE_RULES_VERSION, rulesFor, type GameState, type Replay } from '../src/core/types';
 import { LEVELS } from '../src/levels';
+import { LEGACY_LEVELS } from '../src/legacy-levels';
 import {compatibleHashes,currentServerRecords,type ServerRecord} from '../src/record-compatibility';
 import { normalizeName, validName } from '../src/storage';
 import {scoreBreakdown,SCORE_VERSION} from '../src/core/scoring';
-import { handleGameStatistics, type GameStatisticsEnv } from './game-statistics';
 interface Statement {bind(...values:unknown[]):Statement;first<T=Record<string,unknown>>():Promise<T|null>;all<T=Record<string,unknown>>():Promise<{results:T[]}>;run():Promise<unknown>}
 export interface Database {prepare(query:string):Statement;batch(statements:Statement[]):Promise<unknown[]>}
 export interface Env extends GameStatisticsEnv {ALLOWED_ORIGINS:string;BACKUP_READ_TOKEN?:string}
@@ -13,11 +14,14 @@ interface Run {id:string;profile_id:string;replay:string;state:string|null;curso
 const json=(data:unknown,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 const sha=async(s:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),b=>b.toString(16).padStart(2,'0')).join('');
 const fail=(status:number)=>{throw new Response(null,{status});};
-async function readBody(request:Request):Promise<any>{
+// A canonical frame is at most {"direction":"right","snap":false} plus
+// its separator (35 bytes). Keep room for the replay fields and request ID.
+const replayBodyLimit=1024+35*Math.max(...[...LEVELS,...LEGACY_LEVELS].map(l=>l.timeSeconds*10));
+async function readBody(request:Request,limit=250000):Promise<any>{
   if(!request.headers.get('content-type')?.startsWith('application/json'))fail(415);
   const reader=request.body?.getReader();if(!reader)fail(400);
   const chunks:Uint8Array[]=[];let length=0;
-  while(true){const {done,value}=await reader!.read();if(done)break;length+=value.length;if(length>250000){await reader!.cancel();fail(413);}chunks.push(value);}
+  while(true){const {done,value}=await reader!.read();if(done)break;length+=value.length;if(length>limit){await reader!.cancel();fail(413);}chunks.push(value);}
   const bytes=new Uint8Array(length);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}
   try{return JSON.parse(new TextDecoder().decode(bytes));}catch{return fail(400);}
 }
@@ -39,7 +43,7 @@ export function verifyChunk(run:Run):{status:string;state:GameState;cursor:numbe
   if(run.state)sim.state=JSON.parse(run.state);
   let cursor=run.cursor;
   // Dense ore fields get smaller verification chunks; result and rule order are unchanged.
-  const chunk=sim.state.silk?10:sim.state.entities.length>200?20:100;
+  const chunk=sim.state.silk||sim.state.roots?10:sim.state.entities.length>200?20:100;
   const end=Math.min(cursor+chunk,replay.inputs.length);
   while(cursor<end&&sim.state.status==='playing')sim.step(replay.inputs[cursor++]);
   const complete=sim.state.status!=='playing'||cursor===replay.inputs.length;
@@ -58,7 +62,7 @@ async function handle(request:Request,env:Env):Promise<Response>{
     const {results}=await env.DB.prepare(`SELECT rowid AS backup_rowid,* FROM ${table} WHERE rowid>? ORDER BY rowid LIMIT ${pageSize}`).bind(Number(after)).all();
     return json({rows:results,next:results.length===pageSize?String(results.at(-1)!.backup_rowid):null});
   }
-  if(request.method==='GET'&&path==='/health')return json({ok:true,rulesVersion:RULES_VERSION,supportedRules:[SILK_RULES_VERSION,BEETLE_RULES_VERSION,RULES_VERSION,CRAWLER_RULES_VERSION,MECHANISM_RULES_VERSION,MINING_RULES_VERSION,PASSAGE_RULES_VERSION],scoreVersion:SCORE_VERSION,levels:LEVELS.length});
+  if(request.method==='GET'&&path==='/health')return json({ok:true,rulesVersion:RULES_VERSION,supportedRules:[SLIDER_RULES_VERSION,MAGIC_RULES_VERSION,ROOT_RULES_VERSION,HYDRO_RULES_VERSION,SILK_RULES_VERSION,BEETLE_RULES_VERSION,RULES_VERSION,CRAWLER_RULES_VERSION,MECHANISM_RULES_VERSION,MINING_RULES_VERSION,PASSAGE_RULES_VERSION],scoreVersion:SCORE_VERSION,levels:LEVELS.length});
   if(request.method==='POST'&&path==='/profiles'){
     const body=await readBody(request);const nickname=normalizeName(String(body.nickname??''));if(!validName(nickname))return json({error:'name'},400);
     await quota(env,'profiles',30);
@@ -94,7 +98,7 @@ async function handle(request:Request,env:Env):Promise<Response>{
     }
   }
   if(request.method==='POST'&&path==='/runs'){
-    const profile=await identify(request,env),body=await readBody(request);
+    const profile=await identify(request,env),body=await readBody(request,replayBodyLimit);
     if(typeof body.id!=='string'||!/^[0-9a-f-]{36}$/.test(body.id))return json({error:'id'},400);
     let replay:Replay;try{replay=checkedReplay(body.replay,false,true);}catch{return json({error:'replay'},400);}
     const existing=await env.DB.prepare('SELECT id,profile_id FROM runs WHERE id=?').bind(body.id).first<{id:string;profile_id:string}>();
@@ -120,10 +124,10 @@ async function handle(request:Request,env:Env):Promise<Response>{
   return json({error:'not_found'},404);
 }
 export default {async fetch(request:Request,env:Env):Promise<Response>{
-  const path = new URL(request.url).pathname;
-  if (path === '/game-statistics' || path.startsWith('/game-statistics/')) {
-    try { return await handleGameStatistics(request, env); }
-    catch { return json({ error: 'temporarily_unavailable' }, 503); }
+  const path=new URL(request.url).pathname;
+  if(path==='/game-statistics'||path.startsWith('/game-statistics/')){
+    try{return await handleGameStatistics(request,env);}
+    catch{return json({error:'temporarily_unavailable'},503);}
   }
   const origin=request.headers.get('Origin'),allowed=env.ALLOWED_ORIGINS.split(',');
   if(origin&&!allowed.includes(origin))return json({error:'origin'},403);

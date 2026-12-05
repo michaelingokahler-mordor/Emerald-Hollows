@@ -1,4 +1,4 @@
-import {DELTAS,DIRECTIONS,SILK_RULES_VERSION,rulesFor,isCrawler,type Entity,type GameState,type GameEvent,type LevelDefinition,type Point,type Direction} from './types';
+import {DELTAS,DIRECTIONS,SILK_RULES_VERSION,MAGIC_RULES_VERSION,rulesFor,isCrawler,type Entity,type GameState,type GameEvent,type LevelDefinition,type Point,type Direction} from './types';
 import {releaseKey} from './drops';
 
 export const COCOON_TICKS=150, STUN_TICKS=30, FIRE_TICKS=20, SPREAD_TICKS=10;
@@ -8,7 +8,8 @@ export const isStunned=(s:GameState,e:Entity)=>!!s.silk&&s.tick<(s.silk.stunned[
 export const beetleReady=(s:GameState,e:Entity)=>!s.silk||s.tick>=(s.silk.nextMove[e.id]??0)&&s.tick>(e.bornTick??-1);
 export const burning=(s:GameState,x:number,y:number)=>s.silk?.webs[`${x},${y}`]?.ignitedAt!==undefined;
 export function validateSilk(l:LevelDefinition):void {
-  if(rulesFor(l)!==SILK_RULES_VERSION){if(l.silk)throw Error('Silk requires rules v7');return;}
+  if(rulesFor(l)!==SILK_RULES_VERSION&&rulesFor(l)!==MAGIC_RULES_VERSION){if(l.silk)throw Error('Silk requires rules v7 or v10');return;}
+  if(rulesFor(l)===MAGIC_RULES_VERSION&&!l.silk)return;
   if(!l.silk)throw Error(`${l.id}: missing silk definition`);
   const device=[...l.mechanisms?.levers??[],...l.mechanisms?.dispensers??[],...l.passages?.doors??[],...l.passages?.portals??[],...l.mining?.pits??[],...l.keyCarriers??[]];
   const unique=(points:Point[],kind:string)=>{const cells=new Set<string>();for(const p of points){if(!Number.isInteger(p.x)||!Number.isInteger(p.y)||p.x<1||p.y<1||p.x>=l.width-1||p.y>=l.height-1||(!(kind==='web'?' P^v<>urdlC1234':' ').includes(l.map[p.y]?.[p.x]??'!')&&!(kind==='web'&&l.mechanisms?.gates.some(g=>g.open&&at(g,p))))||device.some(d=>at(d,p))||cells.has(silkCell(p)))throw Error(`${l.id}: invalid ${kind} at ${silkCell(p)}`);cells.add(silkCell(p));}};

@@ -34,27 +34,27 @@ Level 11–20 sind neu gebaut; ab Kapitelstufe 4 stehen größere Abbaugebiete u
 
 14–20 wurden neu entworfen; 11–13 bleiben bestehen. Die Änderungen und Gegenprüfungen stehen in [Kapitelrollen 0.8](KAPITEL-2-ROLLEN-0.8.md). Ab jetzt gelten die [Leveldesign-Regeln](LEVELDESIGN-REGELN.md) für kommende Kapitel. Vor dem Bau von 21–30 werden Leitentscheidung, Folge, Sammelplanung und Abgrenzung je Karte festgehalten; ein Lösungsreplay allein ist keine Abnahme.
 
-## Aktueller Stand und weitere Kapitel — 22. Oktober 2026
-
-Die frühere Kapitelzuordnung wurde während der Entwicklung geändert. Der Regelkern und die spielbaren Karten haben Vorrang vor historischen Vorschlägen. Kapitel V ist in 0.12 implementiert: Netze, Erschütterungsverfolgung, Kokons mit 15 Sekunden Reife, Hackenbefreiung mit drei Sekunden Betäubung, pro Level neu erschlossene Fackeln und Rubine zu zwei Kristallpunkten. Im Kokon und während der Betäubung läuft kein Käfer-Explosionscountdown. Netze brennen zwei Sekunden und entzünden nach einer Sekunde Nachbarfelder. [Umsetzung und gemessene Prüfungen](KAPITEL-5-UMSETZUNG.md), [Bauplan](KAPITEL-5-ENTWURF-41-50.md), [Explosionsrecherche](EXPLOSIONEN-REFERENZEN-2026-10-22.md).
+## Kapitelstand und weitere Planung
 
 | Level | Einführung und Schwerpunkt |
 |---|---|
 | 11–20 | Implementiert: Hebel, Tore, zwei Käferrichtungen, Fusion und Steinspender |
-| 21–30 | Implementiert: Sonnen-/Mondschlüssel, goldene Schlüsselträger und feste Portalpaare. Zwergen-Geheimzweig weiterhin versiegelt. |
-| 31–40 | Implementiert: Grabekäfer, Muttergestein, verzögerte und wiederkehrende Pits. Die frühere Dynamit-Zuordnung wurde nicht umgesetzt. |
-| 41–50 | Implementiert: Spinnen, Netzverfolgung und Bremsen, Kokons (15 Sekunden), Befreiung/Betäubung (3 Sekunden), Fackeln und Ausrüstungswechsel, Rubine (2 Punkte), wandernder Netzbrand. Drei Einführungen, danach gekoppelte Aufgaben bis 64 × 40. |
-| 51–60 | Säure, ablassbare Wasserbecken, Schleusen und Treibsand |
+| 21–30 | Schlüssel und feste Portalpaare. Der Zwergen-Abzweig in 25 bleibt versiegelt. |
+| 31–40 | Grabekäfer, Muttergestein und Monster-Pits. Die Einführung von platzierbarem Dynamit ist weiterhin offen. |
+| 41–50 | Die Seidenstollen mit Spinnen, Netzen, Kokons und Fackeln. |
+| 51–60 | [Die giftigen Tiefen](KAPITEL-6-GIFTIGE-TIEFEN.md) mit Säure, ablassbaren Wasserbecken, Schleusen und Treibsand. |
 | 61–70 | Corruption: deterministisches Wachstum und kontrollierte Freiräume |
-| 71–80 | Zeitweise aktive Zauberwände, Fels-zu-Smaragd; Elfen-Abzweig in 75 |
+| 71–80 | **Lokal spielbar in 0.15.0:** [Die Runengalerien](KAPITEL-8-ENTWURF-71-80.md) — zeitweise aktive Zauberwände, Umwandlungsketten und versiegelter Elfen-Abzweig in 75. [Prüfbericht](PRUEFBERICHT-RUNENGALERIEN-71-80.md) |
 | 81–90 | Größere verbundene Kammern und verschiebbare Steinriegel |
 | 91–100 | Kombinationen, Rückwege und Finale ohne neue Grundregeln |
 
-Weiterhin offen sind platzierbares Dynamit mit eigener Zündzeit, Säure, Wasser mit ablassbaren Becken und Schleusen, Treibsand, Corruption sowie zeitweise aktive Zauberwände zur Umwandlung von Felsen in Smaragde. Für Dynamit ist nach der geänderten Kapitel-IV-Belegung noch kein neuer Einführungsplatz festgelegt. Käferexplosionen sind bereits vorhanden und ersetzen kein bedienbares Dynamit.
-
-Hebelgesteuerte verschiebbare Steinriegel sind ebenfalls offen; gewöhnliches Schieben einzelner Felsen ist schon spielbar. Die beiden Geheimkampagnen G1–G10 und E1–E10 einschließlich ihrer Übergänge fehlen. Die vorgesehenen schiebenden Zwerge und Elfen mit angekündigten Fernangriffen sind noch nicht implementiert.
-
 Ziel: **100 Hauptlevel plus 20 Geheimlevel**, insgesamt 120. Jede Erweiterung erhält eigene Prüfkarten und erfolgreiche Lösungsreplays. Handgebaute Karten wachsen schrittweise bis 64 × 40; kleine schwierige Räume bleiben dazwischen. Spätere bekannte Lösungen sollen überwiegend 3–8 Minuten dauern. Die Demo verspricht diese Länge noch nicht.
+
+## ToDo zur Spieldauer der Kampagne
+
+- [ ] **a) Spieldauer der Originale ermitteln.** Für ausgewählte Höhlen aus *Boulder Dash*, *Boulder Dash II* und *Emerald Mine* Spiel, Fassung, Höhle und Quelle festhalten. Das vorgegebene Zeitlimit und die beobachtete Dauer eines erfolgreichen Durchgangs getrennt erfassen. Vermerken, ob der Spieler den Weg bereits kannte, soweit dies aus der Quelle hervorgeht.
+- [ ] **b) Aus Michaels Probeläufen eine vorläufige Regel ableiten.** Michael spielt exemplarische Höhlen, darunter 51 als kurze Einführung, 55 als Sortieraufgabe und 58 als Portalrätsel. Je Kartenfassung Erstspielzeit samt Fehlversuchen und anschließend einen erfolgreichen Wiederholungslauf bei bekannter Lösung erfassen. Dazu die verfügbaren Höhlen-Bestzeiten auf sabnockworks.com mit Stand und passender Kartenrevision festhalten. Aus Spielbeobachtungen und Vergleichswerten einen Richtwert für Spielumfang und Zeitlimit ableiten und an einer weiteren Höhle erproben. Öffentliche Bestzeiten und automatische Replays jeweils separat ausweisen.
+- [ ] **c) Alle Level erneut prüfen.** Sobald die Vergleichswerte und die vorläufige Regel vorliegen, die gesamte Kampagne Höhle für Höhle durchgehen. Festhalten, welche Entscheidungen beim Wiederholungsspiel noch Gewicht haben, wo Laufwege oder Leerlauf überwiegen und wo ein Umbau oder ein anderes Zeitlimit sinnvoll ist. Beabsichtigte kurze Einführungen eigens kennzeichnen.
 
 ## Geheimwege
 

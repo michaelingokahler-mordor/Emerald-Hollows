@@ -1,0 +1,409 @@
+{
+  "tickMs": 100,
+  "mode": "timed",
+  "humanRuns": 0,
+  "verified": [
+    "playback",
+    "serialized checkpoints",
+    "restart",
+    "local server verification"
+  ],
+  "levels": [
+    {
+      "id": "51",
+      "hash": "4a720a3c",
+      "quota": 6,
+      "limitSeconds": 30,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 35,
+          "seconds": 3.5,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 36
+            },
+            {
+              "wait": 2,
+              "ticks": 37
+            }
+          ]
+        },
+        {
+          "name": "veinFirst",
+          "ticks": 42,
+          "seconds": 4.2,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "hash": "e2ce0150",
+      "quota": 5,
+      "limitSeconds": 20,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 53,
+          "seconds": 5.3,
+          "points": 5,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 54
+            },
+            {
+              "wait": 2,
+              "ticks": 55
+            }
+          ]
+        },
+        {
+          "name": "patient",
+          "ticks": 68,
+          "seconds": 6.8,
+          "points": 5,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "hash": "1bf7a0f9",
+      "quota": 6,
+      "limitSeconds": 18,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 62,
+          "seconds": 6.2,
+          "points": 6,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 63
+            },
+            {
+              "wait": 2,
+              "ticks": 64
+            }
+          ]
+        },
+        {
+          "name": "late",
+          "ticks": 47,
+          "seconds": 4.7,
+          "points": 6,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "hash": "90544d2f",
+      "quota": 6,
+      "limitSeconds": 23,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 62,
+          "seconds": 6.2,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 63
+            },
+            {
+              "wait": 2,
+              "ticks": 64
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "ticks": 35,
+          "seconds": 3.5,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": []
+        },
+        {
+          "name": "recovery",
+          "ticks": 78,
+          "seconds": 7.8,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "hash": "758ddae0",
+      "quota": 6,
+      "limitSeconds": 17,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 57,
+          "seconds": 5.7,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 58
+            },
+            {
+              "wait": 2,
+              "ticks": 59
+            }
+          ]
+        },
+        {
+          "name": "diamondsFirst",
+          "ticks": 45,
+          "seconds": 4.5,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "hash": "2fc70d0d",
+      "quota": 6,
+      "limitSeconds": 40,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 52,
+          "seconds": 5.2,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 53
+            },
+            {
+              "wait": 2,
+              "ticks": 54
+            }
+          ]
+        },
+        {
+          "name": "follow",
+          "ticks": 137,
+          "seconds": 13.7,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "hash": "742d3ba9",
+      "quota": 3,
+      "limitSeconds": 23,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 78,
+          "seconds": 7.8,
+          "points": 3,
+          "checkpoints": [
+            "midpoint",
+            "sinking"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 78
+            },
+            {
+              "wait": 2,
+              "ticks": 78
+            }
+          ]
+        },
+        {
+          "name": "recovery",
+          "ticks": 78,
+          "seconds": 7.8,
+          "points": 3,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "hash": "906c7958",
+      "quota": 4,
+      "limitSeconds": 30,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 50,
+          "seconds": 5,
+          "points": 4,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 51
+            },
+            {
+              "wait": 2,
+              "ticks": 52
+            }
+          ]
+        },
+        {
+          "name": "detour",
+          "ticks": 101,
+          "seconds": 10.1,
+          "points": 4,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "hash": "5a8cba7d",
+      "quota": 9,
+      "limitSeconds": 15,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 42,
+          "seconds": 4.2,
+          "points": 9,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 43
+            },
+            {
+              "wait": 2,
+              "ticks": 44
+            }
+          ]
+        },
+        {
+          "name": "lowerFirst",
+          "ticks": 51,
+          "seconds": 5.1,
+          "points": 9,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "hash": "11fb2690",
+      "quota": 4,
+      "limitSeconds": 30,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 91,
+          "seconds": 9.1,
+          "points": 4,
+          "checkpoints": [
+            "sinking",
+            "midpoint",
+            "draining"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 92
+            },
+            {
+              "wait": 2,
+              "ticks": 93
+            }
+          ]
+        },
+        {
+          "name": "earlyDrain",
+          "ticks": 105,
+          "seconds": 10.5,
+          "points": 4,
+          "checkpoints": [
+            "draining",
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": []
+        }
+      ]
+    }
+  ]
+}

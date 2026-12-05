@@ -1,0 +1,22 @@
+/* The finale shows rune, lever and key status together. Reserve their actual
+   height on desktop, as the existing portrait layout already does on touch. */
+@media (min-width:601px) and (pointer:fine) {
+  .in-game:has(#magic-status):has(#keys-status) #app {
+    position:fixed;
+    inset:0;
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr) 50px;
+  }
+  .in-game:has(#magic-status):has(#keys-status) #ui { display:contents }
+  .in-game:has(#magic-status):has(#keys-status) .hud { grid-area:1 / 1; height:auto; min-height:88px }
+  .in-game:has(#magic-status):has(#keys-status) #stage,
+  .in-game:has(#magic-status):has(#keys-status) .veil {
+    position:relative;
+    inset:auto;
+    grid-area:2 / 1;
+    min-width:0;
+    min-height:0;
+  }
+  .in-game:has(#magic-status):has(#keys-status) #stage { margin:0 12px }
+}

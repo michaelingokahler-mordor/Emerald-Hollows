@@ -1,0 +1,392 @@
+{
+  "units": "Simulation ticks (10/s) and seconds. Timed mode. Automated inputs.",
+  "checked": "Replay, restart, serialized midpoint, 30/60/144 frames per second, local server proof. Main routes also start after 1 and 2 idle ticks.",
+  "levels": [
+    {
+      "id": "41",
+      "priorHash": "741794c6",
+      "hash": "affb9cf1",
+      "timeLimit": 30,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 87,
+          "seconds": 8.7,
+          "points": 12,
+          "score": 12,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 88
+            },
+            {
+              "wait": 2,
+              "ticks": 89
+            }
+          ],
+          "chunks": 9
+        },
+        {
+          "name": "upper",
+          "ticks": 40,
+          "seconds": 4,
+          "points": 8,
+          "score": 8,
+          "phases": [],
+          "chunks": 4
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "priorHash": "919ce106",
+      "hash": "ae0c15ca",
+      "timeLimit": 85,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 85,
+          "seconds": 8.5,
+          "points": 12,
+          "score": 12,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 86
+            },
+            {
+              "wait": 2,
+              "ticks": 87
+            }
+          ],
+          "chunks": 9
+        },
+        {
+          "name": "rescue",
+          "ticks": 209,
+          "seconds": 20.9,
+          "points": 14,
+          "score": 14,
+          "phases": [],
+          "chunks": 21
+        },
+        {
+          "name": "hatch",
+          "ticks": 280,
+          "seconds": 28,
+          "points": 20,
+          "score": 20,
+          "phases": [],
+          "chunks": 28
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "priorHash": "7ea331b1",
+      "hash": "f779c3bf",
+      "timeLimit": 100,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 346,
+          "seconds": 34.6,
+          "points": 13,
+          "score": 13,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 345
+            },
+            {
+              "wait": 2,
+              "ticks": 349
+            }
+          ],
+          "chunks": 35
+        },
+        {
+          "name": "blast",
+          "ticks": 167,
+          "seconds": 16.7,
+          "points": 13,
+          "score": 18,
+          "phases": [],
+          "chunks": 17
+        },
+        {
+          "name": "seam",
+          "ticks": 227,
+          "seconds": 22.7,
+          "points": 12,
+          "score": 12,
+          "phases": [],
+          "chunks": 23
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "priorHash": "10639dff",
+      "hash": "2ca0768f",
+      "timeLimit": 80,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 281,
+          "seconds": 28.1,
+          "points": 30,
+          "score": 40,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 282
+            },
+            {
+              "wait": 2,
+              "ticks": 283
+            }
+          ],
+          "chunks": 29
+        },
+        {
+          "name": "west",
+          "ticks": 170,
+          "seconds": 17,
+          "points": 28,
+          "score": 38,
+          "phases": [],
+          "chunks": 17
+        },
+        {
+          "name": "east",
+          "ticks": 354,
+          "seconds": 35.4,
+          "points": 30,
+          "score": 45,
+          "phases": [],
+          "chunks": 36
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "priorHash": "ea8b2cb4",
+      "hash": "f321b386",
+      "timeLimit": 110,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 522,
+          "seconds": 52.2,
+          "points": 21,
+          "score": 21,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 522
+            },
+            {
+              "wait": 2,
+              "ticks": 522
+            }
+          ],
+          "chunks": 53
+        },
+        {
+          "name": "earlyChamber",
+          "ticks": 656,
+          "seconds": 65.6,
+          "points": 23,
+          "score": 28,
+          "phases": [],
+          "chunks": 66
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "priorHash": "387dc06b",
+      "hash": "829d8a40",
+      "timeLimit": 120,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 232,
+          "seconds": 23.2,
+          "points": 23,
+          "score": 38,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 233
+            },
+            {
+              "wait": 2,
+              "ticks": 234
+            }
+          ],
+          "chunks": 24
+        },
+        {
+          "name": "cocoon",
+          "ticks": 314,
+          "seconds": 31.4,
+          "points": 25,
+          "score": 35,
+          "phases": [],
+          "chunks": 32
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "priorHash": "7b0676ea",
+      "hash": "ce6a3774",
+      "timeLimit": 140,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 744,
+          "seconds": 74.4,
+          "points": 24,
+          "score": 34,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 745
+            },
+            {
+              "wait": 2,
+              "ticks": 755
+            }
+          ],
+          "chunks": 75
+        },
+        {
+          "name": "eastExit",
+          "ticks": 536,
+          "seconds": 53.6,
+          "points": 28,
+          "score": 38,
+          "phases": [],
+          "chunks": 54
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "priorHash": "7550e4cc",
+      "hash": "d6504734",
+      "timeLimit": 115,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 487,
+          "seconds": 48.7,
+          "points": 33,
+          "score": 33,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 490
+            },
+            {
+              "wait": 2,
+              "ticks": 490
+            }
+          ],
+          "chunks": 49
+        },
+        {
+          "name": "expanded",
+          "ticks": 388,
+          "seconds": 38.8,
+          "points": 25,
+          "score": 25,
+          "phases": [],
+          "chunks": 39
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "priorHash": "59b18d9c",
+      "hash": "40ba22e3",
+      "timeLimit": 165,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 556,
+          "seconds": 55.6,
+          "points": 29,
+          "score": 49,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 556
+            },
+            {
+              "wait": 2,
+              "ticks": 557
+            }
+          ],
+          "chunks": 56
+        },
+        {
+          "name": "south",
+          "ticks": 675,
+          "seconds": 67.5,
+          "points": 29,
+          "score": 44,
+          "phases": [],
+          "chunks": 68
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "priorHash": "6c7cb920",
+      "hash": "91f443a5",
+      "timeLimit": 185,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 578,
+          "seconds": 57.8,
+          "points": 35,
+          "score": 55,
+          "phases": [
+            {
+              "wait": 1,
+              "ticks": 883
+            },
+            {
+              "wait": 2,
+              "ticks": 883
+            }
+          ],
+          "chunks": 58
+        },
+        {
+          "name": "earlySupport",
+          "ticks": 939,
+          "seconds": 93.9,
+          "points": 37,
+          "score": 57,
+          "phases": [],
+          "chunks": 94
+        },
+        {
+          "name": "pitFirst",
+          "ticks": 743,
+          "seconds": 74.3,
+          "points": 37,
+          "score": 57,
+          "phases": [],
+          "chunks": 75
+        }
+      ]
+    }
+  ]
+}

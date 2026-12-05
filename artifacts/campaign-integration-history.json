@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "723acbd",
+  "unchangedFromParallelCampaign": 97,
+  "restoredPublishedCaves": [
+    {
+      "id": "07",
+      "before": "8582274e",
+      "current": "3c0c13be",
+      "published": "3c0c13be"
+    },
+    {
+      "id": "08",
+      "before": "f557c3d8",
+      "current": "1057e31d",
+      "published": "1057e31d"
+    },
+    {
+      "id": "10",
+      "before": "58f81010",
+      "current": "ca4ee86c",
+      "published": "ca4ee86c"
+    }
+  ],
+  "archivedPublishedProofs": 77
+}

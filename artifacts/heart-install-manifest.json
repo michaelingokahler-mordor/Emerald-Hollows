@@ -1,0 +1,225 @@
+{
+  "target": "C:\\Users\\micha\\OneDrive\\Dokumente_OneDrive\\ChatGPT\\Boulderdash 2",
+  "files": [
+    {
+      "path": "src/chapter-ten-a.ts",
+      "sha256": "3b11e380ce9ba8bc74f922ccd5e1c90c87c088975153c902c8baa4b934c867e9"
+    },
+    {
+      "path": "src/chapter-ten-b.ts",
+      "sha256": "b6f9b402e1a04eff64a110353f75f05574513050703b29ba353c0f2f706f1fbd"
+    },
+    {
+      "path": "src/chapter-ten-c.ts",
+      "sha256": "582f119b8d8d769585e236e9a6d6dc3e4f9f1baf658d7b32058289529c477549"
+    },
+    {
+      "path": "src/chapter-ten-d.ts",
+      "sha256": "be1fa8f16b36c19626b7bba6f6f5739f84586a9edb676b66dad4bebef1b13b05"
+    },
+    {
+      "path": "src/chapter-ten.ts",
+      "sha256": "b17692aa25273fc649891f0690cbe2dfc784a0171dc15564a9b1692182760e21"
+    },
+    {
+      "path": "src/heart-replay-choices.ts",
+      "sha256": "acd7cfe7d4b7f283bdd955ac5e99050c4af04731185c058514c68f2747525e9f"
+    },
+    {
+      "path": "src/heart-ui.css",
+      "sha256": "4717deba23133b657cd302e3dd22f98c795abefb560781be823099e18bdffdbb"
+    },
+    {
+      "path": "tests/chapter-ten-a.test.ts",
+      "sha256": "6079ea67ddc78caa39178e5a133d594d317cd6fbb5ab7b5181298e3bce30fd6e"
+    },
+    {
+      "path": "tests/chapter-ten-b.test.ts",
+      "sha256": "9725271049f50330727be9fe7747c038c9ec08b2b647d7115f96cfe24915bf37"
+    },
+    {
+      "path": "tests/chapter-ten-c.test.ts",
+      "sha256": "5ba6f7bfbd360891126c4f010097cf8e924bb7334469fe6aa5742373568d6eec"
+    },
+    {
+      "path": "tests/chapter-ten-d.test.ts",
+      "sha256": "c724a87cd0969210392c7e453560e240596bb503e5004232d96915ad75a46755"
+    },
+    {
+      "path": "tests/chapter-ten-integration.test.ts",
+      "sha256": "f10d26ca3583e0a490739b688e5f96dba1ebbbf919a154a31b321b2e6f71890f"
+    },
+    {
+      "path": "public/replays/100-drainedReturn.json",
+      "sha256": "90bb785870bbd0520605cf39dd826c4e38cb006d911bcc756d066dc37c59556a"
+    },
+    {
+      "path": "public/replays/100.json",
+      "sha256": "868aa4a09eb8ba34bc372fc61fb1c6ef166fef4d2b8a7c202114ed952cb60f95"
+    },
+    {
+      "path": "public/replays/91-all.json",
+      "sha256": "582000583094994a6d796a8c316e8f6adb00a9dd7c62709667527d4a39e506a6"
+    },
+    {
+      "path": "public/replays/91-repairUpper.json",
+      "sha256": "3e4e021f9f1c42c50944e08631e52d376761b2bcee00f93a69c4e4796e67f77c"
+    },
+    {
+      "path": "public/replays/91-upperDeep.json",
+      "sha256": "9eff2176b0ec5d8abd68c48743d89794ef4f6d0567e6de07f3378658d2d3c9ec"
+    },
+    {
+      "path": "public/replays/91-upperLate.json",
+      "sha256": "e8a45ceb6d1af1e305d0b15b16c2b288d3a80dc3422fbf6c068df9717ea019a5"
+    },
+    {
+      "path": "public/replays/91-upperMiddle.json",
+      "sha256": "58718e3ba7c036d8e5b9a425884b895ad637b315b430566ba0e09b41b9ea08c0"
+    },
+    {
+      "path": "public/replays/91-upperReverse.json",
+      "sha256": "babeea86cf44cfa743214b9f31e3dd3b1b517fa9c59120baef149ae565a183cf"
+    },
+    {
+      "path": "public/replays/91.json",
+      "sha256": "58718e3ba7c036d8e5b9a425884b895ad637b315b430566ba0e09b41b9ea08c0"
+    },
+    {
+      "path": "public/replays/92-east.json",
+      "sha256": "09770bdb02421c1a1810e543efc28a2b482ca29ba0f716434fbb2b89a1c5a14a"
+    },
+    {
+      "path": "public/replays/92-west.json",
+      "sha256": "831b524f07d38981e5fb2df824806902db9bc8bdfd276a1e9049bced3950ec74"
+    },
+    {
+      "path": "public/replays/92-westRepair.json",
+      "sha256": "629162bb6cc1e00da487f920df57eb25e36a672add0ff150564d91d9f9e91025"
+    },
+    {
+      "path": "public/replays/92.json",
+      "sha256": "831b524f07d38981e5fb2df824806902db9bc8bdfd276a1e9049bced3950ec74"
+    },
+    {
+      "path": "public/replays/93.json",
+      "sha256": "02c655268faf11bcf8399639b4eea01b1c11d54716de3413c7c61579ed54c6e9"
+    },
+    {
+      "path": "public/replays/94-crossSeam.json",
+      "sha256": "4fad30ee6b9e16e79f89026a0c3b64326d38bfccc8c294a5ce92d51ea06206e0"
+    },
+    {
+      "path": "public/replays/94-east.json",
+      "sha256": "701f789b6f5f5d6eb0c654f22b4fc4dbebee3a863a23cc74e5db45474a3967ef"
+    },
+    {
+      "path": "public/replays/94-west.json",
+      "sha256": "f67708d51f5160afbd8ebd0609b5c2feedc5e27217a5a0f5c728ffdf34fb5819"
+    },
+    {
+      "path": "public/replays/94.json",
+      "sha256": "f67708d51f5160afbd8ebd0609b5c2feedc5e27217a5a0f5c728ffdf34fb5819"
+    },
+    {
+      "path": "public/replays/95-broadFirst.json",
+      "sha256": "43f53b690babeccb2a5220b1e22185b91698847a6b1cd30b7bf6e2c83750f174"
+    },
+    {
+      "path": "public/replays/95-sideFirst.json",
+      "sha256": "ef14750cab13306d576b3f944922e1b48f14e624a722949998c44f7edb899c2c"
+    },
+    {
+      "path": "public/replays/95.json",
+      "sha256": "d160a58710eeaf2d80a83fc6a51f0f2cbb8977dd0162bda4632ccf5c8b913d22"
+    },
+    {
+      "path": "public/replays/96-catchPocket.json",
+      "sha256": "69000da1ad28daf781478a0cb542e194f2bcecbc73d769fb15787141e6b3e158"
+    },
+    {
+      "path": "public/replays/96.json",
+      "sha256": "8e149a99100964567fdbac0b4f3bcc44546a3808dbd76156a253c4ea19bced97"
+    },
+    {
+      "path": "public/replays/97-restoreSecondRock.json",
+      "sha256": "d4e48f5105462a8384c27f7b1562d8e8a2026e51ae626b2d9ec4ed5f37aad344"
+    },
+    {
+      "path": "public/replays/97.json",
+      "sha256": "ba7d2328be202bae11691062943f1e1ecdf6284286a3d03f220b86754f2203b1"
+    },
+    {
+      "path": "public/replays/98-missedCircuit.json",
+      "sha256": "39e2e290e3f1e4a5752b06e19de19c530b5e87e2a3fdbed8acb25f350e3638e9"
+    },
+    {
+      "path": "public/replays/98.json",
+      "sha256": "2b8b3203cc4170dc2ac258c42ee69fbbb4ff17deff58aabd848f737a539ab77f"
+    },
+    {
+      "path": "public/replays/99-eastFirst.json",
+      "sha256": "6fea567486473956b8e4bd89d5b39d0c985770ff3d8e30b5d4e1cc0643a83e24"
+    },
+    {
+      "path": "public/replays/99.json",
+      "sha256": "0fe0001d5e9d9e98d228134e842505653545f6a71f5db839e912d81329639ba1"
+    },
+    {
+      "path": "docs/CHAPTER-TEN-A-NOTES.md",
+      "sha256": "b976423d9b46fb06f798fdbb0e6a85c037a2114a73e7d52d72775310de14a2ac"
+    },
+    {
+      "path": "docs/CHAPTER-TEN-B-NOTES.md",
+      "sha256": "d731b46c838a90d59ac4ad9a683a4797c77ba35d8bb80fb62caa4a28de0f66de"
+    },
+    {
+      "path": "docs/CHAPTER-TEN-C-NOTES.md",
+      "sha256": "924ddf72e70cbf8a91df37116ea435fc55d6168d4eca23fdf0eb0e1a304bf02d"
+    },
+    {
+      "path": "docs/CHAPTER-TEN-D-NOTES.md",
+      "sha256": "d5ac86ee2f7f47fad7dc1b66121a87f2e9286883d7682691d32f1cde218d23aa"
+    },
+    {
+      "path": "docs/PRUEFBERICHT-HERZ-91-100.md",
+      "sha256": "e220949b5bca0db07f59404736b835fb901476ec54d9a672349ffbddf2907fa8"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-05-heart-91-100.md",
+      "sha256": "c46dbcbc6c391136b8ce9e543b6717fc3d28766ff6ef395aaa49573a3371cc29"
+    },
+    {
+      "path": "tools/verify-heart.ts",
+      "sha256": "d31f6976231fd39106e65c288d7d1b167373246aaccabbe3044f81ea1049c74b"
+    },
+    {
+      "path": "tools/verify-heart-history.ts",
+      "sha256": "fec6abc64413ad5bb1f84244564a6bee00c69de5efc033da78fdd61c4bcb39cd"
+    },
+    {
+      "path": "tools/integrate-heart.mjs",
+      "sha256": "c66a4e9c219c288ceef296f30d1ed5f3cf00eb469869d5a83de021af8d4ca75f"
+    },
+    {
+      "path": "tools/browser-heart.js",
+      "sha256": "87c513725d31af9ba3a3e4824d14afe8a9d81c3f7c017ef09952012c577430aa"
+    },
+    {
+      "path": "artifacts/heart-preexisting-hashes.json",
+      "sha256": "55a3f2301c7f173b9f208d9d74ffa8bf5f1ed003df9896efa6580cede74a9a9f"
+    },
+    {
+      "path": "artifacts/heart-verification.json",
+      "sha256": "c15a48d1a40f02e39906b0a92550f0e53fd77757fa6ddf451697c46fadd95b0d"
+    },
+    {
+      "path": "artifacts/heart-history-verification.json",
+      "sha256": "8e1a8b0ad2d90d7c647086142ae8dc2fa7332eb246c834de4021ded87dfcae8e"
+    },
+    {
+      "path": "artifacts/heart-browser-verification.json",
+      "sha256": "fcf4d951d5c7c41050e98842f3fa6738d5ac0860224b210b7a29ad148e4c577f"
+    }
+  ]
+}

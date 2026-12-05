@@ -34,3 +34,37 @@ footer{align-items:center;font:12px/1.6 system-ui,sans-serif;letter-spacing:.6px
 @media(pointer:coarse) and (orientation:landscape) and (max-height:550px){#touch .equip-button{position:fixed;right:27px;bottom:112px;width:78px;height:62px}}
 
 .card-actions{flex-wrap:wrap}
+
+/* In portrait the title, tool and key text can wrap to different heights.
+   Let the header reserve its actual space before placing the cave and dialog. */
+@media (max-width:600px) and (orientation:portrait) {
+  .in-game #app {
+    --play-bottom:50px;
+    position:fixed;
+    inset:0;
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr) var(--play-bottom);
+  }
+  .in-game #ui { display:contents }
+  .in-game .hud {
+    grid-area:1 / 1;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    height:auto;
+    gap:4px 8px;
+  }
+  .in-game .level-heading, .in-game .level-heading > div { min-width:0 }
+  .in-game .hud nav { grid-column:1 / -1; flex-wrap:wrap }
+  .in-game #stage, .in-game .veil {
+    position:relative;
+    inset:auto;
+    grid-area:2 / 1;
+    min-height:0;
+    min-width:0;
+  }
+  .in-game #stage { margin:4px 4px 0 }
+}
+@media (max-width:600px) and (orientation:portrait) and (pointer:coarse) {
+  .in-game #app { --play-bottom:calc(130px + env(safe-area-inset-bottom,0px)) }
+}

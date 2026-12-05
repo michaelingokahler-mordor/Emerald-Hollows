@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "proofs": 277,
+  "serializedChunks": 2230,
+  "directories": [
+    "public/replays (IDs below 91)",
+    "tests/fixtures/replays-v010"
+  ]
+}

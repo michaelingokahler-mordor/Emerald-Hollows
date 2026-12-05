@@ -22,6 +22,8 @@ PWA-Updates bleiben wartend, solange noch ein altes Spielfenster geöffnet ist. 
 
 ## Öffentliche Bestzeiten
 
+Die itch.io-Ausgabe 0.12.0 nutzt einen eigenen Worker für ihre 40 Karten. Er greift auf dieselbe D1-Datenbank wie die Website zu. Beide Ausgaben verwenden dieselben Profile und teilen Bestzeiten für kompatible Karten und Spielregeln. Den Worker aus dem zur itch.io-Ausgabe passenden Quellstand mit `npx wrangler deploy --config server/wrangler.itch.jsonc` bereitstellen. `npm run package:itch` erzeugt das Upload-ZIP mit diesem Endpunkt. Die Freigabe umfasst die beiden HTML-Spielserver von itch.io.
+
 `POST /profiles` legt ein freiwilliges Profil an; `GET/POST /profile` liest es bzw. ändert den Namen. Authentifizierung: `Bearer Profil-ID.geheimer-Code`. Nur SHA-256 des zufälligen 256-Bit-Codes liegt auf dem Server. Der Code ersetzt das Passwort; es gibt keine Wiederherstellung per E-Mail.
 
 `POST /runs` nimmt einen streng geprüften Replay-Umschlag entgegen. Wiederholtes Senden derselben ID ist idempotent. `POST /runs/:id/verify` simuliert in begrenzten Abschnitten. Nur gewonnene Normalspiel-Durchläufe mit exakt passendem Ende werden eingetragen. `/leaderboard/:level` zeigt bis zu 100 Zeilen, getrennt nach Regel- und Levelversion. Bei gleicher Zeit gewinnt die höhere Gesamtwertung. Nur gleiche Zeit und gleiche Punktzahl teilen sich den Rang. Nicht alle möglichen Manipulationen sind erkennbar: automatisierte gültige Lösungen sind kein gelöstes Anti-Cheat-Problem.

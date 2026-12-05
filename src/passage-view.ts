@@ -30,7 +30,7 @@ export class PassageView {
    const label=scene.add.text(0,kind==='key'?24:kind==='door'?0:23,seal?sealSymbol(seal):'pair'in d?d.pair:'',{fontFamily:'Arial',fontSize:kind==='door'?'23px':'16px',fontStyle:'bold',color:'#fff0c1',stroke:'#101820',strokeThickness:4}).setOrigin(.5);node.add(label);
    this.nodes.push({kind,id:d.id,x:d.x,y:d.y,node,art,light,label});
   }
-  if(p.secret){const d=p.secret,node=scene.add.container((d.x+.5)*CELL,(d.y+.5)*CELL).setDepth(4);node.add(scene.add.image(0,0,'mechanism-gate').setDisplaySize(CELL,CELL).setTint(0x858e87));node.add(scene.add.text(0,0,'DW',{fontFamily:'Georgia',fontSize:'19px',color:'#e1c28b',stroke:'#111b20',strokeThickness:4}).setOrigin(.5));node.add(scene.add.text(0,23,'—',{fontSize:'20px',color:'#e1c28b'}).setOrigin(.5));this.nodes.push({kind:'secret',id:'DW',x:d.x,y:d.y,node});}
+  if(p.secret){const d=p.secret,branchLabel=d.branch==='twisted-elves'?'EL':'DW',node=scene.add.container((d.x+.5)*CELL,(d.y+.5)*CELL).setDepth(4);node.add(scene.add.image(0,0,'mechanism-gate').setDisplaySize(CELL,CELL).setTint(0x858e87));node.add(scene.add.text(0,0,branchLabel,{fontFamily:'Georgia',fontSize:'19px',color:'#e1c28b',stroke:'#111b20',strokeThickness:4}).setOrigin(.5));node.add(scene.add.text(0,23,'—',{fontSize:'20px',color:'#e1c28b'}).setOrigin(.5));this.nodes.push({kind:'secret',id:branchLabel,x:d.x,y:d.y,node});}
  }
  update(s:GameState):void {
   const p=s.passages;if(!p)return;

@@ -1,0 +1,638 @@
+[
+  {
+    "device": "desktop",
+    "language": "de",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "unlockChecked": true,
+    "progressPreserved": true,
+    "liveWakeRestored": {
+      "hash": "e2734504",
+      "pulse": 13
+    },
+    "results": [
+      {
+        "id": 61,
+        "variant": "main",
+        "status": "won",
+        "ticks": 27,
+        "hash": "e6791ab8",
+        "seen": {
+          "tip": 1
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 5,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "variant": "outerStairs",
+        "status": "won",
+        "ticks": 63,
+        "hash": "0e68a56a",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 61,
+        "variant": "lateCut",
+        "status": "won",
+        "ticks": 55,
+        "hash": "c4422b14",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 62,
+        "variant": "main",
+        "status": "won",
+        "ticks": 48,
+        "hash": "bd62bae0",
+        "seen": {
+          "tip": 1,
+          "crust": 47
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 62,
+        "variant": "lowerPocket",
+        "status": "won",
+        "ticks": 63,
+        "hash": "7a2e84b6",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 63,
+        "variant": "main",
+        "status": "won",
+        "ticks": 71,
+        "hash": "3f7b5c81",
+        "seen": {
+          "tip": 1,
+          "crust": 70
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 13,
+            "y": 4
+          },
+          {
+            "x": 12,
+            "y": 4
+          },
+          {
+            "x": 14,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "variant": "bothLoads",
+        "status": "won",
+        "ticks": 96,
+        "hash": "47230489",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 63,
+        "variant": "secondChance",
+        "status": "won",
+        "ticks": 71,
+        "hash": "2bd98b45",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "main",
+        "status": "won",
+        "ticks": 104,
+        "hash": "61df7922",
+        "seen": {
+          "tip": 7,
+          "crust": 103
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "eastVein",
+        "status": "won",
+        "ticks": 86,
+        "hash": "6b707c63",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "earlyRaid",
+        "status": "won",
+        "ticks": 102,
+        "hash": "68b31a79",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 65,
+        "variant": "main",
+        "status": "won",
+        "ticks": 110,
+        "hash": "5f310a2d",
+        "seen": {
+          "tip": 8,
+          "crust": 109
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 65,
+        "variant": "followGuard",
+        "status": "won",
+        "ticks": 78,
+        "hash": "76ffe523",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "main",
+        "status": "won",
+        "ticks": 103,
+        "hash": "4c22875a",
+        "seen": {
+          "tip": 1,
+          "crust": 102
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "farBank",
+        "status": "won",
+        "ticks": 112,
+        "hash": "6e3c50fb",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "rushFarBank",
+        "status": "won",
+        "ticks": 95,
+        "hash": "592a0acf",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "main",
+        "status": "won",
+        "ticks": 55,
+        "hash": "ef3feeaf",
+        "seen": {
+          "tip": 1
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "middleBay",
+        "status": "won",
+        "ticks": 73,
+        "hash": "c8611818",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "deepBay",
+        "status": "won",
+        "ticks": 117,
+        "hash": "80f58d10",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 68,
+        "variant": "main",
+        "status": "won",
+        "ticks": 89,
+        "hash": "26a03c2d",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 68,
+        "variant": "upperReturn",
+        "status": "won",
+        "ticks": 214,
+        "hash": "d1b31c31",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 69,
+        "variant": "main",
+        "status": "won",
+        "ticks": 100,
+        "hash": "788879ce",
+        "seen": {
+          "tip": 6,
+          "crust": 99
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 69,
+        "variant": "fullSeam",
+        "status": "won",
+        "ticks": 132,
+        "hash": "1dab9b9f",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 70,
+        "variant": "main",
+        "status": "won",
+        "ticks": 220,
+        "hash": "91f0faf1",
+        "seen": {
+          "tip": 1,
+          "crust": 219
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 11,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "variant": "earlyPump",
+        "status": "won",
+        "ticks": 221,
+        "hash": "335ab817",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      }
+    ]
+  },
+  {
+    "device": "touch",
+    "language": "en",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "unlockChecked": true,
+    "progressPreserved": true,
+    "liveWakeRestored": {
+      "hash": "e2734504",
+      "pulse": 13
+    },
+    "results": [
+      {
+        "id": 61,
+        "variant": "main",
+        "status": "won",
+        "ticks": 27,
+        "hash": "e6791ab8",
+        "seen": {
+          "tip": 1
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 5,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "variant": "outerStairs",
+        "status": "won",
+        "ticks": 63,
+        "hash": "0e68a56a",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 61,
+        "variant": "lateCut",
+        "status": "won",
+        "ticks": 55,
+        "hash": "c4422b14",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 62,
+        "variant": "main",
+        "status": "won",
+        "ticks": 48,
+        "hash": "bd62bae0",
+        "seen": {
+          "tip": 5,
+          "crust": 47
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 62,
+        "variant": "lowerPocket",
+        "status": "won",
+        "ticks": 63,
+        "hash": "7a2e84b6",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 63,
+        "variant": "main",
+        "status": "won",
+        "ticks": 71,
+        "hash": "3f7b5c81",
+        "seen": {
+          "tip": 1,
+          "crust": 70
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 13,
+            "y": 4
+          },
+          {
+            "x": 12,
+            "y": 4
+          },
+          {
+            "x": 14,
+            "y": 4
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "variant": "bothLoads",
+        "status": "won",
+        "ticks": 96,
+        "hash": "47230489",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 63,
+        "variant": "secondChance",
+        "status": "won",
+        "ticks": 71,
+        "hash": "2bd98b45",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "main",
+        "status": "won",
+        "ticks": 104,
+        "hash": "61df7922",
+        "seen": {
+          "tip": 7,
+          "crust": 103
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "eastVein",
+        "status": "won",
+        "ticks": 86,
+        "hash": "6b707c63",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 64,
+        "variant": "earlyRaid",
+        "status": "won",
+        "ticks": 102,
+        "hash": "68b31a79",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 65,
+        "variant": "main",
+        "status": "won",
+        "ticks": 110,
+        "hash": "5f310a2d",
+        "seen": {
+          "tip": 8,
+          "crust": 104
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 65,
+        "variant": "followGuard",
+        "status": "won",
+        "ticks": 78,
+        "hash": "76ffe523",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "main",
+        "status": "won",
+        "ticks": 103,
+        "hash": "4c22875a",
+        "seen": {
+          "tip": 1,
+          "crust": 94
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "farBank",
+        "status": "won",
+        "ticks": 112,
+        "hash": "6e3c50fb",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 66,
+        "variant": "rushFarBank",
+        "status": "won",
+        "ticks": 95,
+        "hash": "592a0acf",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "main",
+        "status": "won",
+        "ticks": 55,
+        "hash": "ef3feeaf",
+        "seen": {
+          "tip": 1
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "middleBay",
+        "status": "won",
+        "ticks": 73,
+        "hash": "c8611818",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 67,
+        "variant": "deepBay",
+        "status": "won",
+        "ticks": 117,
+        "hash": "80f58d10",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 68,
+        "variant": "main",
+        "status": "won",
+        "ticks": 89,
+        "hash": "26a03c2d",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 68,
+        "variant": "upperReturn",
+        "status": "won",
+        "ticks": 214,
+        "hash": "d1b31c31",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 69,
+        "variant": "main",
+        "status": "won",
+        "ticks": 100,
+        "hash": "788879ce",
+        "seen": {
+          "tip": 7,
+          "crust": 91
+        },
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 69,
+        "variant": "fullSeam",
+        "status": "won",
+        "ticks": 132,
+        "hash": "1dab9b9f",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      },
+      {
+        "id": 70,
+        "variant": "main",
+        "status": "won",
+        "ticks": 220,
+        "hash": "91f0faf1",
+        "seen": {
+          "tip": 5,
+          "crust": 219
+        },
+        "overflow": false,
+        "captures": [
+          {
+            "x": 11,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "variant": "earlyPump",
+        "status": "won",
+        "ticks": 221,
+        "hash": "335ab817",
+        "seen": {},
+        "overflow": false,
+        "captures": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,761 @@
+{
+  "physicalPhoneTest": false,
+  "results": [
+    {
+      "device": "desktop",
+      "language": "de",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "unlocks": true,
+      "replayProfileUnchanged": true,
+      "runs": [
+        {
+          "id": 81,
+          "variant": "main",
+          "status": "won",
+          "ticks": 25,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 81,
+          "variant": "pocket",
+          "status": "won",
+          "ticks": 31,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 82,
+          "variant": "main",
+          "status": "won",
+          "ticks": 36,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 82,
+          "variant": "recovery",
+          "status": "won",
+          "ticks": 80,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 83,
+          "variant": "main",
+          "status": "won",
+          "ticks": 52,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 83,
+          "variant": "early",
+          "status": "won",
+          "ticks": 41,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "main",
+          "status": "won",
+          "ticks": 89,
+          "barMoves": {
+            "A": 0
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "east",
+          "status": "won",
+          "ticks": 80,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "mixed",
+          "status": "won",
+          "ticks": 90,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "main",
+          "status": "won",
+          "ticks": 122,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "maintenance",
+          "status": "won",
+          "ticks": 206,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "vault",
+          "status": "won",
+          "ticks": 122,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 86,
+          "variant": "main",
+          "status": "won",
+          "ticks": 62,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 86,
+          "variant": "observe",
+          "status": "won",
+          "ticks": 54,
+          "barMoves": {
+            "A": 0
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 87,
+          "variant": "main",
+          "status": "won",
+          "ticks": 82,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 87,
+          "variant": "lower",
+          "status": "won",
+          "ticks": 105,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 88,
+          "variant": "main",
+          "status": "won",
+          "ticks": 39,
+          "barMoves": {
+            "A": 2,
+            "B": 1
+          },
+          "labels": [
+            "A I",
+            "B II"
+          ],
+          "stops": [
+            "A I",
+            "A II",
+            "B I",
+            "B II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "main",
+          "status": "won",
+          "ticks": 85,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "recovery",
+          "status": "won",
+          "ticks": 96,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "quickRepair",
+          "status": "won",
+          "ticks": 114,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 90,
+          "variant": "main",
+          "status": "won",
+          "ticks": 137,
+          "barMoves": {
+            "A": 1,
+            "B": 1
+          },
+          "labels": [
+            "A II",
+            "B II"
+          ],
+          "stops": [
+            "A I",
+            "A II",
+            "B I",
+            "B II"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "device": "touch",
+      "language": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "unlocks": true,
+      "replayProfileUnchanged": true,
+      "runs": [
+        {
+          "id": 81,
+          "variant": "main",
+          "status": "won",
+          "ticks": 25,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 81,
+          "variant": "pocket",
+          "status": "won",
+          "ticks": 31,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 82,
+          "variant": "main",
+          "status": "won",
+          "ticks": 36,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 82,
+          "variant": "recovery",
+          "status": "won",
+          "ticks": 80,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 83,
+          "variant": "main",
+          "status": "won",
+          "ticks": 52,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 83,
+          "variant": "early",
+          "status": "won",
+          "ticks": 41,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "main",
+          "status": "won",
+          "ticks": 89,
+          "barMoves": {
+            "A": 0
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "east",
+          "status": "won",
+          "ticks": 80,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 84,
+          "variant": "mixed",
+          "status": "won",
+          "ticks": 90,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "main",
+          "status": "won",
+          "ticks": 122,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "maintenance",
+          "status": "won",
+          "ticks": 206,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 85,
+          "variant": "vault",
+          "status": "won",
+          "ticks": 122,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 86,
+          "variant": "main",
+          "status": "won",
+          "ticks": 62,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 86,
+          "variant": "observe",
+          "status": "won",
+          "ticks": 54,
+          "barMoves": {
+            "A": 0
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 87,
+          "variant": "main",
+          "status": "won",
+          "ticks": 82,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 87,
+          "variant": "lower",
+          "status": "won",
+          "ticks": 105,
+          "barMoves": {
+            "A": 1
+          },
+          "labels": [
+            "A II"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 88,
+          "variant": "main",
+          "status": "won",
+          "ticks": 39,
+          "barMoves": {
+            "A": 2,
+            "B": 1
+          },
+          "labels": [
+            "A I",
+            "B II"
+          ],
+          "stops": [
+            "A I",
+            "A II",
+            "B I",
+            "B II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "main",
+          "status": "won",
+          "ticks": 85,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "recovery",
+          "status": "won",
+          "ticks": 96,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 89,
+          "variant": "quickRepair",
+          "status": "won",
+          "ticks": 114,
+          "barMoves": {
+            "A": 2
+          },
+          "labels": [
+            "A I"
+          ],
+          "stops": [
+            "A I",
+            "A II"
+          ],
+          "overflow": false
+        },
+        {
+          "id": 90,
+          "variant": "main",
+          "status": "won",
+          "ticks": 137,
+          "barMoves": {
+            "A": 1,
+            "B": 1
+          },
+          "labels": [
+            "A II",
+            "B II"
+          ],
+          "stops": [
+            "A I",
+            "A II",
+            "B I",
+            "B II"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

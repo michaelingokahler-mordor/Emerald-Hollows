@@ -28,15 +28,19 @@ export const LEGACY_KEY='crystal-delve.save.v1';
 export const defaultSave=():SaveData=>({version:2,language:'en',lastLevel:0,practice:false,timed:{},training:{},music:0.28,sfx:0.65,nickname:'',pending:[],branchProgress:{}});
 export function normalizeName(value:string):string{return value.normalize('NFKC').trim().replace(/\s+/g,' ').slice(0,24);}
 export function validName(value:string):boolean{return /^[\p{L}\p{N}][\p{L}\p{N} _-]{1,23}$/u.test(value);}
+function decodeSave(raw:string){
+  let x=JSON.parse(raw);
+  if(x?.format==='emerald-hollows-save'){
+    if(x.checksum!==hash(x.data))throw new Error('Beschädigte Sicherung.');
+    x=x.data;
+  }
+  if(!x||![1,2].includes(x.version))throw new Error('Unbekannte Speicherversion.');
+  return x;
+}
 export function parseSave(raw:string|null,strict=false):SaveData {
   const base=defaultSave();if(!raw)return base;
   try{
-    let x=JSON.parse(raw);
-    if(x.format==='emerald-hollows-save'){
-      if(x.checksum!==hash(x.data))throw new Error('Beschädigte Sicherung.');
-      x=x.data;
-    }
-    if(!x||![1,2].includes(x.version))throw new Error('Unbekannte Speicherversion.');
+    const x=decodeSave(raw);
     for(const bucket of ['timed','training'] as const){
       if(x[bucket]&&typeof x[bucket]==='object')for(const [id,r]of Object.entries(x[bucket])){
         const v=r as RecordEntry;
@@ -78,7 +82,8 @@ export function loadSave(storage:Pick<Storage,'getItem'>):{save:SaveData;recover
 }
 export function writeSave(storage:Pick<Storage,'getItem'|'setItem'>,save:SaveData):void{
   const previous=storage.getItem(SAVE_KEY);
-  if(previous){try{parseSave(previous,true);storage.setItem(SAVE_KEY+'.backup',previous);}catch{/* Never rotate corrupt data over a good backup. */}}
+  // Backup rotation checks integrity; full replay validation belongs to load/import.
+  if(previous){try{decodeSave(previous);storage.setItem(SAVE_KEY+'.backup',previous);}catch{/* Never rotate corrupt data over a good backup. */}}
   storage.setItem(SAVE_KEY,serializeSave(save));
 }
 export function exportSave(save:SaveData):string{

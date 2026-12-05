@@ -68,8 +68,29 @@ export function solve(level:LevelDefinition,initialWait=0,requireWin=true):Simul
         if(!next)throw Error(`${level.id}: unreachable deposit ${instruction} at ${sim.state.player.x},${sim.state.player.y}; remaining ${[...targets].join(" ")}; obstacles ${JSON.stringify(sim.state.entities.filter(e=>isCrawler(e.kind)||e.kind==='rock'))}`);tick({direction:next});
       }continue;
     }
+    if(op==='cross'){
+      const direction=p as Direction,count=Number(q),delta=DELTAS[direction];
+      if(!delta||!Number.isInteger(count)||count<1||count>Math.max(level.width,level.height))throw Error('Invalid crossing: '+instruction);
+      let crossed=false;
+      while(sim.state.status==='playing'){
+        const probe=new Simulation(level);probe.state=structuredClone(sim.state);
+        for(let i=0;i<count&&probe.state.status==='playing';i++)probe.step({direction});
+        const clear=probe.state.status!=='dead'&&probe.state.player.x===sim.state.player.x+count*delta.x&&probe.state.player.y===sim.state.player.y+count*delta.y;
+        if(clear){for(let i=0;i<count;i++)tick({direction});crossed=true;break;}
+        tick();
+      }
+      if(!crossed)throw Error(level.id+': crossing remained blocked: '+instruction);
+      continue;
+    }
     if(op==='cool'){let guard=0;while(Object.values(sim.state.silk?.webs??{}).some(w=>w.ignitedAt!==undefined)){if(++guard>3000)throw Error(level.id+': fire did not end');const retreat=evade(sim);tick(retreat?{direction:retreat}:{});}continue;}
     if(op==='equip'){tick({toggleTool:true});continue;}
+    if(op==='bar'){
+      const target=Number(q),direction=instruction.split(' ')[3] as Direction;
+      if(!sim.state.sliders||!sim.level.sliders?.some(d=>d.id===p)||![0,1].includes(target))throw Error('Invalid bar instruction');
+      let attempts=0;
+      while(sim.state.sliders.positions[p]!==target){if(++attempts>600)throw Error('Blocked bar '+p);tick({direction,snap:true});tick();}
+      continue;
+    }
     if(op==='use'){tick({direction:p as Direction,snap:true});tick();continue;}
     if(op==='clear'){
       let waits=0;while(sim.terrainAt(Number(p),Number(q))!=='empty'){if(++waits>1800)throw Error(level.id+': no excavation at '+p+','+q);tick();}continue;

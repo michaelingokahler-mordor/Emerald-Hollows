@@ -1,0 +1,242 @@
+{
+  "automated": true,
+  "physicalPhone": false,
+  "reports": [
+    {
+      "device": "desktop",
+      "language": "de",
+      "registeredCaves": 100,
+      "chapterHeadings": 10,
+      "transitions": [
+        {
+          "id": 10,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 217,
+          "ticks": 217,
+          "overflow": false,
+          "next": "11",
+          "persistedUnlock": true
+        },
+        {
+          "id": 20,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 237,
+          "ticks": 237,
+          "overflow": false,
+          "next": "21",
+          "persistedUnlock": true
+        },
+        {
+          "id": 30,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 918,
+          "ticks": 918,
+          "overflow": false,
+          "next": "31",
+          "persistedUnlock": true
+        },
+        {
+          "id": 40,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 756,
+          "ticks": 756,
+          "overflow": false,
+          "next": "41",
+          "persistedUnlock": true
+        },
+        {
+          "id": 50,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 578,
+          "ticks": 578,
+          "overflow": false,
+          "next": "51",
+          "persistedUnlock": true
+        },
+        {
+          "id": 60,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 524,
+          "ticks": 524,
+          "overflow": false,
+          "next": "61",
+          "persistedUnlock": true
+        },
+        {
+          "id": 70,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 220,
+          "ticks": 220,
+          "overflow": false,
+          "next": "71",
+          "persistedUnlock": true
+        },
+        {
+          "id": 80,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 185,
+          "ticks": 185,
+          "overflow": false,
+          "next": "81",
+          "persistedUnlock": true
+        },
+        {
+          "id": 90,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 137,
+          "ticks": 137,
+          "overflow": false,
+          "next": "91",
+          "persistedUnlock": true
+        },
+        {
+          "id": 100,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 163,
+          "ticks": 163,
+          "overflow": false,
+          "persistedUnlock": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "device": "touch",
+      "language": "en",
+      "registeredCaves": 100,
+      "chapterHeadings": 10,
+      "transitions": [
+        {
+          "id": 10,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 217,
+          "ticks": 217,
+          "overflow": false,
+          "next": "11",
+          "persistedUnlock": true
+        },
+        {
+          "id": 20,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 237,
+          "ticks": 237,
+          "overflow": false,
+          "next": "21",
+          "persistedUnlock": true
+        },
+        {
+          "id": 30,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 918,
+          "ticks": 918,
+          "overflow": false,
+          "next": "31",
+          "persistedUnlock": true
+        },
+        {
+          "id": 40,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 756,
+          "ticks": 756,
+          "overflow": false,
+          "next": "41",
+          "persistedUnlock": true
+        },
+        {
+          "id": 50,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 578,
+          "ticks": 578,
+          "overflow": false,
+          "next": "51",
+          "persistedUnlock": true
+        },
+        {
+          "id": 60,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 524,
+          "ticks": 524,
+          "overflow": false,
+          "next": "61",
+          "persistedUnlock": true
+        },
+        {
+          "id": 70,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 220,
+          "ticks": 220,
+          "overflow": false,
+          "next": "71",
+          "persistedUnlock": true
+        },
+        {
+          "id": 80,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 185,
+          "ticks": 185,
+          "overflow": false,
+          "next": "81",
+          "persistedUnlock": true
+        },
+        {
+          "id": 90,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 137,
+          "ticks": 137,
+          "overflow": false,
+          "next": "91",
+          "persistedUnlock": true
+        },
+        {
+          "id": 100,
+          "status": "won",
+          "practice": false,
+          "hashMatches": true,
+          "recordedTicks": 163,
+          "ticks": 163,
+          "overflow": false,
+          "persistedUnlock": true
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

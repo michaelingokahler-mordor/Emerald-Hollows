@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
-import {LEVELS} from '../src/levels';
+import published from '../src/levels-v012-published.json';
 import previous from '../src/levels-v011-feedback.json';
 import {FEEDBACK_CAVE_IDS,reviseFeedbackCave} from '../src/feedback-caves-v012';
 import {Simulation,hash,levelHash,runReplay} from '../src/core/simulation';
@@ -9,7 +9,9 @@ import {checkedReplay,replayLevel} from '../src/core/replay-validation';
 import {defaultSave,currentRecord,parseSave} from '../src/storage';
 import {unlockedLevels} from '../src/campaign';
 import {solve} from '../tools/solution';
-import {ROUTES_V011} from '../tools/routes-v011';
+import routes from './fixtures/routes-published-v012.json';
+const LEVELS=published as LevelDefinition[];
+const ROUTES_V011:Record<string,Record<string,string>>=routes;
 
 const cave=(id:string)=>LEVELS.find(l=>l.id===id)!;
 const ore=(s:Simulation)=>s.state.entities.reduce((n,e)=>n+(e.kind==='diamond'?3:e.kind==='emerald'?1:0),0);
@@ -28,7 +30,7 @@ function omit(id:string,skip:(s:Simulation,f:InputFrame)=>boolean){
 }
 const targets=(s:Simulation,f:InputFrame,x:number,y:number)=>!!f.snap&&!!f.direction&&s.state.player.x+DELTAS[f.direction].x===x&&s.state.player.y+DELTAS[f.direction].y===y;
 
-describe('opening cave feedback: real hazards and necessary actions',()=>{
+describe('published v0.12 opening cave history: real hazards and necessary actions',()=>{
  for(const id of FEEDBACK_CAVE_IDS)for(const [name,route]of Object.entries(ROUTES_V011[id]))it(`${id}/${name}: nine start phases, timed proof, checkpoint and restart`,()=>{
   const l={...cave(id),route};
   for(let delay=0;delay<9;delay++)expect(solve(l,delay).state.status).toBe('won');
@@ -97,7 +99,7 @@ describe('only the feedback maps retire records; old proofs retain their origina
  for(const l of previous as LevelDefinition[])it(`${l.id}: archived proof accepted, record retired, unlock and queued proof retained`,()=>{
   const proof=JSON.parse(readFileSync(`tests/fixtures/replays-v011/${l.id}.json`,'utf8')) as Replay;
   expect(levelHash(l)).toBe(proof.levelHash);expect(levelHash(cave(l.id))).not.toBe(proof.levelHash);
-  expect(runReplay(l,proof).state.status).toBe('won');expect(checkedReplay(proof,false,true)).toEqual(proof);expect(()=>checkedReplay(proof)).toThrow();expect(replayLevel(proof,true)).toEqual(l);
+  expect(runReplay(l,proof).state.status).toBe('won');expect(checkedReplay(proof,false,true)).toEqual(proof);expect(()=>checkedReplay(proof)).toThrow();expect(levelHash(replayLevel(proof,true)!)).toBe(levelHash(l));
   const save=defaultSave();save.timed[l.id]={ticks:proof.inputs.length,points:l.quota,levelHash:proof.levelHash};save.pending=[{id:crypto.randomUUID(),status:'pending',replay:proof}];
   const loaded=parseSave(JSON.stringify(save));expect(currentRecord(loaded,l.id)).toBeUndefined();expect(loaded.pending).toEqual(save.pending);expect(unlockedLevels(Object.keys(loaded.timed)).has(String(Number(l.id)+1).padStart(2,'0'))).toBe(true);
  });

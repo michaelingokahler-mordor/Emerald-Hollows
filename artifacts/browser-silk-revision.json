@@ -1,0 +1,296 @@
+[
+  {
+    "device": "desktop",
+    "language": "de",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "heading": "V · Die Seidenstollen",
+    "introView": {
+      "player": true,
+      "spider": true,
+      "firstWeb": true
+    },
+    "finaleViews": [
+      [
+        36,
+        29
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "torchSwitch": true,
+    "runs": [
+      [
+        "41",
+        "main",
+        87
+      ],
+      [
+        "41",
+        "upper",
+        40
+      ],
+      [
+        "42",
+        "main",
+        85
+      ],
+      [
+        "42",
+        "rescue",
+        209
+      ],
+      [
+        "42",
+        "hatch",
+        280
+      ],
+      [
+        "43",
+        "main",
+        346
+      ],
+      [
+        "43",
+        "blast",
+        167
+      ],
+      [
+        "43",
+        "seam",
+        227
+      ],
+      [
+        "44",
+        "main",
+        281
+      ],
+      [
+        "44",
+        "west",
+        170
+      ],
+      [
+        "44",
+        "east",
+        354
+      ],
+      [
+        "45",
+        "main",
+        522
+      ],
+      [
+        "45",
+        "earlyChamber",
+        656
+      ],
+      [
+        "46",
+        "main",
+        232
+      ],
+      [
+        "46",
+        "cocoon",
+        314
+      ],
+      [
+        "47",
+        "main",
+        744
+      ],
+      [
+        "47",
+        "eastExit",
+        536
+      ],
+      [
+        "48",
+        "main",
+        487
+      ],
+      [
+        "48",
+        "expanded",
+        388
+      ],
+      [
+        "49",
+        "main",
+        556
+      ],
+      [
+        "49",
+        "south",
+        675
+      ],
+      [
+        "50",
+        "main",
+        578
+      ],
+      [
+        "50",
+        "pitFirst",
+        743
+      ],
+      [
+        "50",
+        "earlySupport",
+        939
+      ]
+    ]
+  },
+  {
+    "device": "touch",
+    "language": "en",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "heading": "V · The Silk Tunnels",
+    "introView": {
+      "player": true,
+      "spider": true,
+      "firstWeb": true
+    },
+    "finaleViews": [
+      [
+        36,
+        29
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "torchSwitch": true,
+    "runs": [
+      [
+        "41",
+        "main",
+        87
+      ],
+      [
+        "41",
+        "upper",
+        40
+      ],
+      [
+        "42",
+        "main",
+        85
+      ],
+      [
+        "42",
+        "rescue",
+        209
+      ],
+      [
+        "42",
+        "hatch",
+        280
+      ],
+      [
+        "43",
+        "main",
+        346
+      ],
+      [
+        "43",
+        "blast",
+        167
+      ],
+      [
+        "43",
+        "seam",
+        227
+      ],
+      [
+        "44",
+        "main",
+        281
+      ],
+      [
+        "44",
+        "west",
+        170
+      ],
+      [
+        "44",
+        "east",
+        354
+      ],
+      [
+        "45",
+        "main",
+        522
+      ],
+      [
+        "45",
+        "earlyChamber",
+        656
+      ],
+      [
+        "46",
+        "main",
+        232
+      ],
+      [
+        "46",
+        "cocoon",
+        314
+      ],
+      [
+        "47",
+        "main",
+        744
+      ],
+      [
+        "47",
+        "eastExit",
+        536
+      ],
+      [
+        "48",
+        "main",
+        487
+      ],
+      [
+        "48",
+        "expanded",
+        388
+      ],
+      [
+        "49",
+        "main",
+        556
+      ],
+      [
+        "49",
+        "south",
+        675
+      ],
+      [
+        "50",
+        "main",
+        578
+      ],
+      [
+        "50",
+        "pitFirst",
+        743
+      ],
+      [
+        "50",
+        "earlySupport",
+        939
+      ]
+    ]
+  }
+]

@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/5",
   "levelId": "39",
-  "levelHash": "dbbae607",
+  "levelHash": "02791d11",
   "practice": false,
   "inputs": [
     {
@@ -310,10 +310,6 @@
       "direction": "down"
     },
     {
-      "direction": "down",
-      "snap": true
-    },
-    {
       "direction": "down"
     },
     {
@@ -338,38 +334,8 @@
       "direction": "down"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right",
+      "direction": "down",
       "snap": true
-    },
-    {
-      "direction": "right",
-      "snap": true
-    },
-    {
-      "direction": "right",
-      "snap": true
-    },
-    {
-      "direction": "right",
-      "snap": true
-    },
-    {
-      "direction": "right"
     },
     {
       "direction": "right"
@@ -399,7 +365,10 @@
       "snap": true
     },
     {
-      "direction": "right",
+      "direction": "right"
+    },
+    {
+      "direction": "down",
       "snap": true
     },
     {
@@ -418,6 +387,37 @@
       "direction": "right"
     },
     {
+      "direction": "right",
+      "snap": true
+    },
+    {
+      "direction": "right",
+      "snap": true
+    },
+    {
+      "direction": "right",
+      "snap": true
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "down",
+      "snap": true
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
       "direction": "right"
     },
     {
@@ -433,11 +433,11 @@
       "snap": true
     },
     {
-      "direction": "right",
-      "snap": true
+      "direction": "right"
     },
     {
-      "direction": "right"
+      "direction": "down",
+      "snap": true
     },
     {
       "direction": "right"
@@ -1204,5 +1204,5 @@
       "direction": "up"
     }
   ],
-  "expectedHash": "f2d308d0"
+  "expectedHash": "0bbc12b6"
 }

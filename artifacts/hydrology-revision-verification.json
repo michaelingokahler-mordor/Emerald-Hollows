@@ -1,0 +1,829 @@
+{
+  "tickMs": 100,
+  "mode": "timed",
+  "humanRuns": 0,
+  "timerBasis": "provisional playtest allowance",
+  "verified": [
+    "playback",
+    "serialized checkpoints",
+    "restart",
+    "local server verification"
+  ],
+  "levels": [
+    {
+      "id": "51",
+      "hash": "1af67d0f",
+      "quota": 6,
+      "limitSeconds": 300,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 66,
+          "seconds": 6.6,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 67
+            },
+            {
+              "wait": 2,
+              "ticks": 68
+            },
+            {
+              "wait": 3,
+              "ticks": 69
+            },
+            {
+              "wait": 4,
+              "ticks": 70
+            },
+            {
+              "wait": 5,
+              "ticks": 71
+            }
+          ]
+        },
+        {
+          "name": "veinFirst",
+          "ticks": 38,
+          "seconds": 3.8,
+          "points": 6,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 39
+            },
+            {
+              "wait": 2,
+              "ticks": 40
+            },
+            {
+              "wait": 3,
+              "ticks": 41
+            },
+            {
+              "wait": 4,
+              "ticks": 42
+            },
+            {
+              "wait": 5,
+              "ticks": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "hash": "30083858",
+      "quota": 5,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 124,
+          "seconds": 12.4,
+          "points": 5,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 125
+            },
+            {
+              "wait": 2,
+              "ticks": 126
+            },
+            {
+              "wait": 3,
+              "ticks": 127
+            },
+            {
+              "wait": 4,
+              "ticks": 128
+            },
+            {
+              "wait": 5,
+              "ticks": 129
+            }
+          ]
+        },
+        {
+          "name": "patient",
+          "ticks": 120,
+          "seconds": 12,
+          "points": 5,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 121
+            },
+            {
+              "wait": 2,
+              "ticks": 122
+            },
+            {
+              "wait": 3,
+              "ticks": 123
+            },
+            {
+              "wait": 4,
+              "ticks": 124
+            },
+            {
+              "wait": 5,
+              "ticks": 125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "hash": "90b12e3f",
+      "quota": 14,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 138,
+          "seconds": 13.8,
+          "points": 14,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 139
+            },
+            {
+              "wait": 2,
+              "ticks": 140
+            },
+            {
+              "wait": 3,
+              "ticks": 141
+            },
+            {
+              "wait": 4,
+              "ticks": 142
+            },
+            {
+              "wait": 5,
+              "ticks": 143
+            }
+          ]
+        },
+        {
+          "name": "late",
+          "ticks": 115,
+          "seconds": 11.5,
+          "points": 14,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 116
+            },
+            {
+              "wait": 2,
+              "ticks": 117
+            },
+            {
+              "wait": 3,
+              "ticks": 118
+            },
+            {
+              "wait": 4,
+              "ticks": 119
+            },
+            {
+              "wait": 5,
+              "ticks": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "hash": "1ae19a42",
+      "quota": 5,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 130,
+          "seconds": 13,
+          "points": 5,
+          "checkpoints": [
+            "sinking",
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 131
+            },
+            {
+              "wait": 2,
+              "ticks": 132
+            },
+            {
+              "wait": 3,
+              "ticks": 133
+            },
+            {
+              "wait": 4,
+              "ticks": 134
+            },
+            {
+              "wait": 5,
+              "ticks": 135
+            }
+          ]
+        },
+        {
+          "name": "east",
+          "ticks": 74,
+          "seconds": 7.4,
+          "points": 5,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 75
+            },
+            {
+              "wait": 2,
+              "ticks": 76
+            },
+            {
+              "wait": 3,
+              "ticks": 77
+            },
+            {
+              "wait": 4,
+              "ticks": 78
+            },
+            {
+              "wait": 5,
+              "ticks": 79
+            }
+          ]
+        },
+        {
+          "name": "recovery",
+          "ticks": 138,
+          "seconds": 13.8,
+          "points": 5,
+          "checkpoints": [
+            "sinking",
+            "midpoint",
+            "draining"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 139
+            },
+            {
+              "wait": 2,
+              "ticks": 140
+            },
+            {
+              "wait": 3,
+              "ticks": 141
+            },
+            {
+              "wait": 4,
+              "ticks": 142
+            },
+            {
+              "wait": 5,
+              "ticks": 143
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "hash": "a2d1715d",
+      "quota": 10,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 184,
+          "seconds": 18.4,
+          "points": 10,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 185
+            },
+            {
+              "wait": 2,
+              "ticks": 186
+            },
+            {
+              "wait": 3,
+              "ticks": 187
+            },
+            {
+              "wait": 4,
+              "ticks": 188
+            },
+            {
+              "wait": 5,
+              "ticks": 189
+            }
+          ]
+        },
+        {
+          "name": "diamondsFirst",
+          "ticks": 188,
+          "seconds": 18.8,
+          "points": 10,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 189
+            },
+            {
+              "wait": 2,
+              "ticks": 190
+            },
+            {
+              "wait": 3,
+              "ticks": 191
+            },
+            {
+              "wait": 4,
+              "ticks": 192
+            },
+            {
+              "wait": 5,
+              "ticks": 193
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "hash": "3104dcf4",
+      "quota": 6,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 120,
+          "seconds": 12,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 120
+            },
+            {
+              "wait": 2,
+              "ticks": 120
+            },
+            {
+              "wait": 3,
+              "ticks": 120
+            },
+            {
+              "wait": 4,
+              "ticks": 120
+            },
+            {
+              "wait": 5,
+              "ticks": 120
+            }
+          ]
+        },
+        {
+          "name": "follow",
+          "ticks": 180,
+          "seconds": 18,
+          "points": 6,
+          "checkpoints": [
+            "draining",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 180
+            },
+            {
+              "wait": 2,
+              "ticks": 180
+            },
+            {
+              "wait": 3,
+              "ticks": 180
+            },
+            {
+              "wait": 4,
+              "ticks": 180
+            },
+            {
+              "wait": 5,
+              "ticks": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "hash": "5d065003",
+      "quota": 3,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 92,
+          "seconds": 9.2,
+          "points": 3,
+          "checkpoints": [
+            "midpoint",
+            "sinking"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 92
+            },
+            {
+              "wait": 2,
+              "ticks": 92
+            },
+            {
+              "wait": 3,
+              "ticks": 92
+            },
+            {
+              "wait": 4,
+              "ticks": 92
+            },
+            {
+              "wait": 5,
+              "ticks": 92
+            }
+          ]
+        },
+        {
+          "name": "safeShot",
+          "ticks": 87,
+          "seconds": 8.7,
+          "points": 3,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 87
+            },
+            {
+              "wait": 2,
+              "ticks": 87
+            },
+            {
+              "wait": 3,
+              "ticks": 87
+            },
+            {
+              "wait": 4,
+              "ticks": 87
+            },
+            {
+              "wait": 5,
+              "ticks": 87
+            }
+          ]
+        },
+        {
+          "name": "recovery",
+          "ticks": 87,
+          "seconds": 8.7,
+          "points": 3,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 87
+            },
+            {
+              "wait": 2,
+              "ticks": 87
+            },
+            {
+              "wait": 3,
+              "ticks": 87
+            },
+            {
+              "wait": 4,
+              "ticks": 87
+            },
+            {
+              "wait": 5,
+              "ticks": 87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "hash": "ecc0b93e",
+      "quota": 14,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 160,
+          "seconds": 16,
+          "points": 14,
+          "checkpoints": [
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 161
+            },
+            {
+              "wait": 2,
+              "ticks": 162
+            },
+            {
+              "wait": 3,
+              "ticks": 163
+            },
+            {
+              "wait": 4,
+              "ticks": 164
+            },
+            {
+              "wait": 5,
+              "ticks": 165
+            }
+          ]
+        },
+        {
+          "name": "detour",
+          "ticks": 140,
+          "seconds": 14,
+          "points": 14,
+          "checkpoints": [
+            "sinking",
+            "midpoint",
+            "draining"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 141
+            },
+            {
+              "wait": 2,
+              "ticks": 142
+            },
+            {
+              "wait": 3,
+              "ticks": 143
+            },
+            {
+              "wait": 4,
+              "ticks": 144
+            },
+            {
+              "wait": 5,
+              "ticks": 145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "hash": "c2dfb872",
+      "quota": 19,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 174,
+          "seconds": 17.4,
+          "points": 19,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 175
+            },
+            {
+              "wait": 2,
+              "ticks": 176
+            },
+            {
+              "wait": 3,
+              "ticks": 177
+            },
+            {
+              "wait": 4,
+              "ticks": 178
+            },
+            {
+              "wait": 5,
+              "ticks": 179
+            }
+          ]
+        },
+        {
+          "name": "lowerFirst",
+          "ticks": 167,
+          "seconds": 16.7,
+          "points": 19,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 168
+            },
+            {
+              "wait": 2,
+              "ticks": 169
+            },
+            {
+              "wait": 3,
+              "ticks": 170
+            },
+            {
+              "wait": 4,
+              "ticks": 171
+            },
+            {
+              "wait": 5,
+              "ticks": 172
+            }
+          ]
+        },
+        {
+          "name": "sideCatch",
+          "ticks": 148,
+          "seconds": 14.8,
+          "points": 19,
+          "checkpoints": [
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 149
+            },
+            {
+              "wait": 2,
+              "ticks": 150
+            },
+            {
+              "wait": 3,
+              "ticks": 151
+            },
+            {
+              "wait": 4,
+              "ticks": 152
+            },
+            {
+              "wait": 5,
+              "ticks": 153
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "hash": "eb7a28b9",
+      "quota": 14,
+      "limitSeconds": 600,
+      "routes": [
+        {
+          "name": "main",
+          "ticks": 524,
+          "seconds": 52.4,
+          "points": 14,
+          "checkpoints": [
+            "sinking",
+            "midpoint",
+            "draining"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 525
+            },
+            {
+              "wait": 2,
+              "ticks": 526
+            },
+            {
+              "wait": 3,
+              "ticks": 527
+            },
+            {
+              "wait": 4,
+              "ticks": 528
+            },
+            {
+              "wait": 5,
+              "ticks": 529
+            }
+          ]
+        },
+        {
+          "name": "earlyDrain",
+          "ticks": 463,
+          "seconds": 46.3,
+          "points": 14,
+          "checkpoints": [
+            "draining",
+            "sinking",
+            "midpoint"
+          ],
+          "startOffsets": [
+            {
+              "wait": 1,
+              "ticks": 464
+            },
+            {
+              "wait": 2,
+              "ticks": 465
+            },
+            {
+              "wait": 3,
+              "ticks": 466
+            },
+            {
+              "wait": 4,
+              "ticks": 467
+            },
+            {
+              "wait": 5,
+              "ticks": 468
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

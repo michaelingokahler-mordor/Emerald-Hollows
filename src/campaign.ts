@@ -11,7 +11,9 @@ export function nextLevel(id:string,campaign=CAMPAIGN):string|undefined {
   const branch=campaign.branches.find(b=>b.levels.includes(id));
   if(branch)return branch.levels[branch.levels.indexOf(id)+1]??branch.returnTo;
   const index=campaign.main.indexOf(id);
-  return index<0?undefined:campaign.main[index+1];
+  const next=index<0?undefined:campaign.main[index+1];
+  // Do not skip an unfinished numeric chapter during parallel development.
+  return next&&/^\d+$/.test(id)&&/^\d+$/.test(next)&&Number(next)!==Number(id)+1?undefined:next;
 }
 export function unlockedLevels(completed:string[],campaign=CAMPAIGN):Set<string>{
   const unlocked=new Set([campaign.main[0]]);

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "85",
+    "name": "Der Schlüssel zum Rückweg",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "A Key for the Return",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "The carrier holds one key. Spend it on the lower maintenance loop or the eastern vault. Without a key, combine the nine western points with the unsealed eastern diamond by switching A. Both doors consume that same single key."
+    },
+    "hint": "Der Träger bewacht einen Schlüssel. Er passt zum Wartungsbogen unten oder zur östlichen Schatzkammer. Ohne Schlüssel brauchst du die neun Westpunkte und den freien Ostdiamanten; dafür musst du A umstellen. Beide Türen kosten denselben einzigen Schlüssel.",
+    "solution": "Der Träger bewacht einen Schlüssel. Er passt zum Wartungsbogen unten oder zur östlichen Schatzkammer. Ohne Schlüssel brauchst du die neun Westpunkte und den freien Ostdiamanten; dafür musst du A umstellen. Beide Türen kosten denselben einzigen Schlüssel.",
+    "width": 30,
+    "height": 23,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXX#XXXXXXXXXXXXXXXXX",
+      "XXXP.........................X",
+      "XXXXRX.XXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX...XXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XX     XX              XXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXXDXXXXXX.X",
+      "XX.........#XXXXXXXXX.XXXXXX.X",
+      "XXXXX.XXXXXXXXXXXXXXX.XXXXXX.X",
+      "XXXXXDXXXXXXXXXXXXXXX.XXXXX..X",
+      "XXXXX.XXXXXXXXXX..........X.XX",
+      "XXXXX.XXXXXXXXXXD.......D.X..X",
+      "XXXXX...D..D..XX........D.XX.X",
+      "XXXXXEXXXXXXX.XXXXXXXXXXXXXX.X",
+      "XXXXXXXXXXXXX................X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 122,
+    "route": "walk 12 4; use up; walk 21 13; walk 12 4; use up; walk 10 13; harvest 5 13 9 6; walk 10 4; walk 5 19",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 20,
+        "y": 8,
+        "width": 3,
+        "height": 1,
+        "toX": 9,
+        "initial": 0
+      }
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "maintenance",
+          "x": 13,
+          "y": 19,
+          "seal": "sun"
+        },
+        {
+          "id": "vault",
+          "x": 21,
+          "y": 14,
+          "seal": "sun"
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key",
+        "seal": "sun",
+        "x": 2,
+        "y": 8,
+        "direction": "right"
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "switch",
+          "label": "A",
+          "x": 12,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "return",
+          "label": "A",
+          "x": 11,
+          "y": 13,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 12,
+          "y": 4
+        },
+        "room": {
+          "x": 7,
+          "y": 2,
+          "width": 18,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 13
+        },
+        "room": {
+          "x": 7,
+          "y": 4,
+          "width": 18,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "name": "Die verschüttete Rückfahrt",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Buried Return",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Move A to enter the western seam. Park the upper rock on the solid right ledge. If dropped, it blocks the return: the deep loop reaches its other side. After harvesting, reset A from the eastern handle to open the exit."
+    },
+    "hint": "Öffne A, um das westliche Flöz zu erreichen. Parke den oberen Fels auf der festen rechten Auflage. Bei einem Abwurf liegt er im Rückfahrweg: Die tiefe Schleife führt auf seine andere Seite. Erst nach der Ernte stellst du A vom Osthebel zurück zum Ausgang.",
+    "solution": "Öffne A, um das westliche Flöz zu erreichen. Parke den oberen Fels auf der festen rechten Auflage. Bei einem Abwurf liegt er im Rückfahrweg: Die tiefe Schleife führt auf seine andere Seite. Erst nach der Ernte stellst du A vom Osthebel zurück zum Ausgang.",
+    "width": 27,
+    "height": 22,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XX.D...XXXXXXXX.P...XXXXXXX",
+      "XX......R  XXXXX.XX.XXXXXXX",
+      "XX.......XXXXXX#.XX.XXXXXXX",
+      "XXXXXX.X XXXXXXX.XX.XXXXXXX",
+      "XXXXXX.              XXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXXEXXXXXXX",
+      "XX.D...XX.XXXXXXXXXXXXXXXXX",
+      "XX.....XX.XXXXXXXXXXXXXXXXX",
+      "XX.....XX.XXXXXXXXXXXXXXXXX",
+      "XXXXXX.XX.XXXXXXXXXXXXXXXXX",
+      "XXXXXXDXX.XXXXXXXXXXXXXXXXX",
+      "XXXXXX....XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 9,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 80,
+    "route": "walk 16 6; use left; walk 6 8; walk 6 5; walk 7 5; move right; move right; harvest 2 4 5 14; walk 16 6; use left; walk 19 12",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 7,
+        "y": 8,
+        "width": 3,
+        "height": 1,
+        "toX": 18,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "east",
+          "label": "A",
+          "x": 15,
+          "y": 6,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 16,
+          "y": 6
+        },
+        "room": {
+          "x": 5,
+          "y": 4,
+          "width": 18,
+          "height": 9
+        }
+      }
+    ]
+  }
+]

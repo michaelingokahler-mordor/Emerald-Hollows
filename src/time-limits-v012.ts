@@ -1,15 +1,29 @@
-// Measured automated references, 2026-10-22; no human records for chapter V yet.
-// Three times the main reference, rounded down to five seconds.
-// 41 has a 30-second teaching minimum; 42 uses its full hatching demonstration.
+// Measured normal-play routes. No human first-play times are included.
 export const V012_TIMES:Record<string,number>={
-  "41": 30,
-  "42": 85,
-  "43": 100,
-  "44": 80,
-  "45": 110,
-  "46": 120,
-  "47": 140,
-  "48": 115,
-  "49": 165,
-  "50": 185
+  "12": 60,
+  "13": 85,
+  "15": 155,
+  "16": 70,
+  "17": 75,
+  "19": 50,
+  "20": 70,
+  "21": 130,
+  "22": 35,
+  "23": 20,
+  "25": 25,
+  "26": 10,
+  "27": 35,
+  "28": 170,
+  "29": 145,
+  "30": 270,
+  "31": 20,
+  "32": 25,
+  "33": 60,
+  "37": 115,
+  "38": 130,
+  "39": 100,
+  "03": 10,
+  "04": 15,
+  "06": 30,
+  "09": 10
 };

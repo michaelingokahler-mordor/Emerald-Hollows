@@ -60,10 +60,16 @@ export function collectDroppedKeys(s:GameState,x:number,y:number,events:GameEven
   s.beetles.drops=s.beetles.drops.filter(k=>k.x!==x||k.y!==y);
 }
 export function fallKeys(s:GameState,events:GameEvent[]):void {
-  if(!s.beetles)return;
-  for(const k of s.beetles.drops){
-    if(k.bornTick<s.tick&&s.terrain[k.y+1]?.[k.x]==='empty'&&!s.entities.some(e=>e.x===k.x&&e.y===k.y+1))k.y++;
-  }
+  if(!s.beetles?.drops.length)return;
+  s.beetles.drops=s.beetles.drops.filter(k=>{
+    if(k.bornTick>=s.tick)return true;
+    const below=s.terrain[k.y+1]?.[k.x];
+    if((below==='empty'||below==='water'||below==='acid')&&!s.entities.some(e=>e.x===k.x&&e.y===k.y+1)){
+      if(below==='acid'){events.push({type:'impact',x:k.x,y:k.y+1});return false;}
+      k.y++;
+    }
+    return true;
+  });
   collectDroppedKeys(s,s.player.x,s.player.y,events);
 }
 export function recordDefeat(s:GameState,e:Entity,how:'crushed'|'transmuted'|'exploded'):void {

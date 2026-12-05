@@ -1,6 +1,6 @@
 # Kapitel V: Die Seidenstollen — endgültiger Bauplan für 41–50
 
-Stand: 22. Oktober 2026. Dieser Plan legt Regeln, Einführung und Aufgaben der zehn Höhlen fest. Die Umsetzung und gemessenen Lösungen stehen inzwischen in [KAPITEL-5-UMSETZUNG.md](KAPITEL-5-UMSETZUNG.md). Dieser Plan dokumentiert die Entwurfsentscheidungen; eine menschliche Spielabnahme liegt noch nicht vor. Maße, Besatz und Sammelbudgets sind Vorgaben für den Kartenbau; Zeitlimits entstehen erst beim Spielen der Prototypen.
+Stand: 22. Oktober 2026. Dieser Plan legt Regeln, Einführung und Aufgaben der zehn Höhlen fest. Die Umsetzung und gemessenen Lösungen stehen inzwischen in [KAPITEL-5-UMSETZUNG.md](https://github.com/michaelingokahler-mordor/Emerald-Hollows/blob/2f1fe19/docs/KAPITEL-5-UMSETZUNG.md). Dieser Plan dokumentiert die Entwurfsentscheidungen; eine menschliche Spielabnahme liegt noch nicht vor. Maße, Besatz und Sammelbudgets sind Vorgaben für den Kartenbau; Zeitlimits entstehen erst beim Spielen der Prototypen.
 
 ## 1. Verbindliche Regeln
 

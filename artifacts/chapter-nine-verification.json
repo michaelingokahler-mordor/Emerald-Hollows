@@ -1,0 +1,548 @@
+{
+  "chapter": "IX",
+  "rules": "emerald-hollows/11",
+  "automated": true,
+  "humanFeedback": "not collected",
+  "phaseOffsets": [
+    0,
+    1,
+    2
+  ],
+  "bypassTests": "tests/chapter-nine-bypasses.test.ts (structural over-approximation and actual alternate plays)",
+  "levels": [
+    {
+      "id": "81",
+      "name": "Die versetzte Kreuzung",
+      "hash": "5d31df10",
+      "limit": 100,
+      "optimisticConnectionStates": 3,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            2.5,
+            2.6,
+            2.7
+          ],
+          "points": 3,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint",
+            "switch"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "pocket",
+          "seconds": [
+            3.1,
+            3.2,
+            3.3
+          ],
+          "points": 4,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint",
+            "switch"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "82",
+      "name": "Der Stein im Gleis",
+      "hash": "db9174de",
+      "limit": 110,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            3.6,
+            3.7,
+            3.8
+          ],
+          "points": 3,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint",
+            "switch"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "recovery",
+          "seconds": [
+            8,
+            8.1,
+            8.2
+          ],
+          "points": 3,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint",
+            "switch"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "83",
+      "name": "Unter der Auflage",
+      "hash": "b6fa771d",
+      "limit": 120,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            5.2,
+            5.3,
+            5.4
+          ],
+          "points": 8,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "early",
+          "seconds": [
+            4.1,
+            4.2,
+            4.3
+          ],
+          "points": 7,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "name": "Zwei Flöze, ein Weg",
+      "hash": "7c8ed0c4",
+      "limit": 210,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            8.9,
+            9,
+            9.1
+          ],
+          "points": 13,
+          "barMoves": {
+            "A": 0
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "mixed",
+          "seconds": [
+            9,
+            9.1,
+            9.2
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint",
+            "switch"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "east",
+          "seconds": [
+            8,
+            8.1,
+            8.2
+          ],
+          "points": 16,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "name": "Der Schlüssel zum Rückweg",
+      "hash": "1e3133e5",
+      "limit": 230,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            12.2,
+            12.3,
+            12.4
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "maintenance",
+          "seconds": [
+            20.6,
+            21.6,
+            21.6
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 1
+          },
+          "keys": [
+            "key"
+          ],
+          "doors": [
+            "maintenance"
+          ],
+          "checkpointKinds": [
+            "key",
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "vault",
+          "seconds": [
+            12.2,
+            13.2,
+            13.2
+          ],
+          "points": 15,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [
+            "key"
+          ],
+          "doors": [
+            "vault"
+          ],
+          "checkpointKinds": [
+            "key",
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "name": "Die wandernde Wache",
+      "hash": "60b5285a",
+      "limit": 200,
+      "optimisticConnectionStates": 3,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            6.2,
+            9.1,
+            9
+          ],
+          "points": 9,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "observe",
+          "seconds": [
+            5.4,
+            5.5,
+            5.6
+          ],
+          "points": 9,
+          "barMoves": {
+            "A": 0
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "87",
+      "name": "Das geteilte Kristallwerk",
+      "hash": "95300109",
+      "limit": 160,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            8.2,
+            8.3,
+            8.4
+          ],
+          "points": 2,
+          "barMoves": {
+            "A": 1
+          },
+          "magic": {
+            "groups": {
+              "M": {
+                "startedAt": 4
+              }
+            },
+            "converted": 2,
+            "lost": 0
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "conversion",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "lower",
+          "seconds": [
+            10.5,
+            10.6,
+            10.7
+          ],
+          "points": 2,
+          "barMoves": {
+            "A": 1
+          },
+          "magic": {
+            "groups": {
+              "M": {
+                "startedAt": 56
+              }
+            },
+            "converted": 2,
+            "lost": 0
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint",
+            "conversion"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "88",
+      "name": "Die verriegelte Mitte",
+      "hash": "50a5d735",
+      "limit": 140,
+      "optimisticConnectionStates": 6,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            3.9,
+            4,
+            4.1
+          ],
+          "points": 3,
+          "barMoves": {
+            "A": 2,
+            "B": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "name": "Die verschüttete Rückfahrt",
+      "hash": "67205c97",
+      "limit": 230,
+      "optimisticConnectionStates": 2,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            8.5,
+            8.6,
+            8.7
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "recovery",
+          "seconds": [
+            9.6,
+            9.7,
+            9.8
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "quickRepair",
+          "seconds": [
+            11.4,
+            11.5,
+            11.6
+          ],
+          "points": 12,
+          "barMoves": {
+            "A": 2
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "90",
+      "name": "Das Herz der Anlage",
+      "hash": "bed5a555",
+      "limit": 230,
+      "optimisticConnectionStates": 4,
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            13.7,
+            13.7,
+            13.7
+          ],
+          "points": 2,
+          "barMoves": {
+            "A": 1,
+            "B": 1
+          },
+          "magic": {
+            "groups": {
+              "M": {
+                "startedAt": 71
+              }
+            },
+            "converted": 2,
+            "lost": 0
+          },
+          "keys": [
+            "key"
+          ],
+          "doors": [
+            "workshop"
+          ],
+          "checkpointKinds": [
+            "switch",
+            "key",
+            "midpoint",
+            "conversion"
+          ],
+          "server": "confirmed"
+        }
+      ]
+    }
+  ]
+}

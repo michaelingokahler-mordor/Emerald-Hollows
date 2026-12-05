@@ -1,0 +1,398 @@
+[
+  {
+    "id": "07",
+    "name": "Der richtige Augenblick",
+    "subtitle": "Vorbereiten, treffen, Platz schaffen",
+    "width": 28,
+    "height": 19,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXRXXXXXXXXXX",
+      "XX.P..............XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXX. XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXX..XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXX XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXX XXXXXXXXXX",
+      "XXXXXXXXXX.......     <  XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXX. XXX",
+      "XXXXXXEXXXXXXXXXXXXXXXX. XXX",
+      "XXXXXX.XXXXXXXXXXXXXXXX. XXX",
+      "XXXXXX....D.....D....D.. XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 9,
+    "timeSeconds": 25,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/6",
+    "parTicks": 0,
+    "route": "walk 16 7; snap right; walk 16 5; strike beetle right; walk 10 5; walk 10 10; walk 16 10; move right; move right; move right; move right; move right; move right; move right; wait 6; walk 23 14; walk 21 14; walk 16 14; walk 10 14; walk 6 14; walk 6 12",
+    "hint": "Grabe zuerst den Zwischenboden im Fallschacht von der linken Nische aus frei. Kehre zum oberen Bedienplatz zurück und ziele auf den Käfer. Der gelandete Fels versperrt danach den Gang: Schiebe ihn nach rechts bis in die Grube. Die drei Diamanten liegen im unteren Rückweg.",
+    "solution": "Grabe zuerst den Zwischenboden im Fallschacht von der linken Nische aus frei. Kehre zum oberen Bedienplatz zurück und ziele auf den Käfer. Der gelandete Fels versperrt danach den Gang: Schiebe ihn nach rechts bis in die Grube. Die drei Diamanten liegen im unteren Rückweg.",
+    "english": {
+      "name": "The right moment",
+      "subtitle": "Prepare, strike, clear the way",
+      "hint": "First dig out the middle support from the left recess. Return to the upper firing position and time the drop. The landed rock then blocks the passage: push it right into the pit. Three diamonds lie on the lower return route."
+    },
+    "objective": "crush"
+  },
+  {
+    "id": "08",
+    "name": "Die schweren Adern",
+    "subtitle": "Jeder Fund verändert den Hang",
+    "width": 36,
+    "height": 25,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXP.............................EXX",
+      "XXX.XXXXXXXXXXXX.XXXXXXXXXXX.XXXX.XX",
+      "XXX.XXXX......  .  XXXXXXXXX.XXXX.XX",
+      "XXX.XXXX....RM     XXXXXXXXX.XXXX.XX",
+      "XXX.XXXX....RD.    XXXXXXXXX.XXXX.XX",
+      "XXX.XXXX....RM     XXXXXXXXX.XXXX.XX",
+      "XXX.XXXX....RD.    X.....   .  XX.XX",
+      "XXX.XXXX....RM     X....RM     XX.XX",
+      "XXX.XXXX....RD.    X....RD.    XX.XX",
+      "XXX.XXXX....RM     X....RM     XX.XX",
+      "XXX.XXXX....RD.    X....RD.    XX.XX",
+      "XXX.XXXX....RM     X....RM     XX.XX",
+      "XXX.XXXX....RD.    X....RD.    XX.XX",
+      "XXX.XXXX....RM     X....RM     XX.XX",
+      "XXX.XXXX....RD.    X....RD.    XX.XX",
+      "XXX.XXXX......     X......     XX.XX",
+      "XXX.XXXX......     X......     XX.XX",
+      "XXX.XXXX......    <X......    <XX.XX",
+      "XXX...............................XX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 40,
+    "timeSeconds": 30,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/6",
+    "parTicks": 0,
+    "route": "harvest 8 5 11 15; harvest 20 9 11 11; walk 33 21; walk 33 3",
+    "hint": "Links der Edelsteinsäulen stehen schwere Felsstapel; rechts ist Platz zum Ausweichen. Kleine Erdrippen halten die Edelsteine anfangs fest. Baue von der freien Seite aus ab und beobachte nach jedem Fund die Auflagen darüber. Entfernte Edelsteine geben die Rollbahn der Felsen frei. Halte dich nicht unter ihnen auf. Unten patrouillieren zwei Käfer.",
+    "solution": "Links der Edelsteinsäulen stehen schwere Felsstapel; rechts ist Platz zum Ausweichen. Kleine Erdrippen halten die Edelsteine anfangs fest. Baue von der freien Seite aus ab und beobachte nach jedem Fund die Auflagen darüber. Entfernte Edelsteine geben die Rollbahn der Felsen frei. Halte dich nicht unter ihnen auf. Unten patrouillieren zwei Käfer.",
+    "english": {
+      "name": "The heavy veins",
+      "subtitle": "Every gem changes the slope",
+      "hint": "Heavy rock columns stand to the left of the gem columns, with room to retreat on the right. Small earth ribs initially hold the gems in place. Work from the open side and check the supports above after each gem. Removed gems clear a rolling path for rocks. Stay out from under them. Two beetles patrol below."
+    }
+  },
+  {
+    "id": "10",
+    "name": "Ein Tor nach Lathmar",
+    "subtitle": "Am Ende der alten Mine",
+    "width": 40,
+    "height": 26,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX......XXX..DEXX",
+      "XX......XXXXXXXXXXXXXXXXX.XXXX.XXXDXXXXX",
+      "XX....RDXXXXXXXXXXXXXXXXX.XXXX.RXX.XXXXX",
+      "XX.....XXXXXXXXXXXXXXXXXX.XX X..XXDXXXXX",
+      "XX......XXXXXXXXXXXXXXXXX.XX XX XX.XXXXX",
+      "XX......XXXXXXXXXXXXXXXX...R  <     XXXX",
+      "XX......XXXXXXXXXXXXXXXX.XX...XXXXXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX.XX...XXXXXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX.XXX XXXXXXXXXXX",
+      "XXXX.XXXXXX.D.D.D.D.RD.D.DXX XXXXXXXXXXX",
+      "XXXX.XXXXXX.XXXXXXX .XX.XXXX XXXXXXXXXXX",
+      "XXXX.XXXXXX.XXXXXXXX XX.XXXX XXXXXXXXXXX",
+      "XXXX.XXXXXX.XXXXXXXX XX.XXXX XXXXXXXXXXX",
+      "XXXX.XXXXXX.XXXXXXXX XX.XXXXXXXXXXXXXXXX",
+      "XXXX.XXXXXX.XXXXXXXX XX.XXXXXXXXXXXXXXXX",
+      "XXXX.XXXXX.R.XXXXXXX XX....XXXXXXXXXXXXX",
+      "XXXX.XXXXX.X.XXXXXXX XX.M..XXXXXXXXXXXXX",
+      "XX.P..........XXXXXX XX....XXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX XX...MXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 33,
+    "timeSeconds": 50,
+    "difficulty": 3,
+    "hint": "Die enge Bucht wird zur Sprengfalle: Schiebe den Riegel, wenn der Käfer oben ist, und ziehe dich vor dem roten Pulsieren zurück. Alternativ nutze den oberen Felsabwurf. Hinter der Wache liegen drei notwendige Diamanten. Ein zusätzlicher Diamant liegt in der oberen linken Kammer. Er gehört zur erhöhten Quote; die drei Diamanten hinter der Wache bleiben nötig.",
+    "solution": "Die enge Bucht wird zur Sprengfalle: Schiebe den Riegel, wenn der Käfer oben ist, und ziehe dich vor dem roten Pulsieren zurück. Alternativ nutze den oberen Felsabwurf. Hinter der Wache liegen drei notwendige Diamanten. Ein zusätzlicher Diamant liegt in der oberen linken Kammer. Er gehört zur erhöhten Quote; die drei Diamanten hinter der Wache bleiben nötig.",
+    "route": "walk 7 5; walk 12 20; walk 12 19; snap up; walk 12 20; walk 10 20; walk 10 18; move right; walk 11 12; walk 12 12; walk 14 12; walk 16 12; walk 18 12; walk 19 12; walk 19 13; snap right; wait 12; walk 19 12; walk 21 12; walk 23 12; walk 25 12; walk 24 12; walk 24 8; walk 26 8; until 28 6 crawler; move right; walk 25 8; wait 61; walk 27 9; walk 27 9; walk 27 10; walk 29 10; walk 29 8; walk 30 8; walk 34 6; walk 34 4; walk 36 3; walk 37 3",
+    "parTicks": 0,
+    "rulesVersion": "emerald-hollows/6",
+    "mechanisms": {
+      "gates": [],
+      "levers": [],
+      "dispensers": []
+    },
+    "mining": {
+      "pits": []
+    },
+    "english": {
+      "name": "A Gate to Lathmar",
+      "subtitle": "The changing mine",
+      "hint": "The narrow alcove becomes a blast trap: push the barrier while the beetle is above, then withdraw from its red warning. Alternatively use the upper rock drop. Three necessary diamonds lie beyond the guard. An extra diamond lies in the upper left chamber. It counts towards the increased quota; the three diamonds beyond the guard remain necessary."
+    }
+  },
+  {
+    "id": "12",
+    "name": "Die zweite Runde",
+    "subtitle": "Zwei Wachen vor dem letzten Tor",
+    "width": 36,
+    "height": 26,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXX#RXXXXXX#XXXXXX#RXXXXXXX",
+      "XX.P.........#........#.....#.....XX",
+      "XXXXXX.XXXXXX XXXX.XXXXXXXXX XXXX.XX",
+      "XXXXXX.XXXXXX XXXX#XXXXXXXXX XXXX#XX",
+      "XXXXXX.XXXXC      .XXXXXXXC      .XX",
+      "XXXXXX.XXXXXXXXXXXXXXXXXXXXXXXXX.XXX",
+      "XXXXXX.XXXXXXXXXXXXXXXXXXXXXXXXX.XXX",
+      "XXXXXX.XXXXXXXXXXXXXXXXXXXXXXXXX.XXX",
+      "XX.........XXXXXXXXXXXXX..........XX",
+      "XX.D.......XXXXXXXXXXXXX.D........XX",
+      "XX.X.......XXXXXXXXXXXXX.X........XX",
+      "XX......M..XXXXXXXXXXXXX......M...XX",
+      "XX......X..XXXXXXXXXXXXX......X...XX",
+      "XX..M......XXXXXXXXXXXXX..M.......XX",
+      "XX..X....M.XXXXXXXXXXXXX..X....M..XX",
+      "XX.......X.XXXXXXXXXXXXX.......X..XX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX#XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX.....XX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX.E...XX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 18,
+    "timeSeconds": 90,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/6",
+    "parTicks": 0,
+    "route": "walk 12 6; strike crystal-crawler up; walk 18 6; walk 18 9; harvest 11 7 7 3; harvest 2 13 9 8; walk 20 6; use up; walk 27 6; strike crystal-crawler up; walk 33 6; walk 33 9; harvest 26 7 7 3; harvest 24 13 10 8; walk 32 20; walk 32 23; walk 30 23",
+    "hint": "Beide weißen Käfer müssen unter einen Fels geraten: Ihre zwei Diamanten ergänzen die zwölf Punkte der Fundgebiete zur Quote von 18. Eine Explosion bringt keinen Diamanten. A und B öffnen jeweils die Felsklappe und den Zugang zur Laufbahn. F öffnet den zweiten Arbeitsbereich und das einzige Tor in die ummauerte Ausgangskammer. Betätige A und B vom geschützten oberen Gang aus, wenn die Käfer weiß sind.",
+    "solution": "Beide weißen Käfer müssen unter einen Fels geraten: Ihre zwei Diamanten ergänzen die zwölf Punkte der Fundgebiete zur Quote von 18. Eine Explosion bringt keinen Diamanten. A und B öffnen jeweils die Felsklappe und den Zugang zur Laufbahn. F öffnet den zweiten Arbeitsbereich und das einzige Tor in die ummauerte Ausgangskammer. Betätige A und B vom geschützten oberen Gang aus, wenn die Käfer weiß sind.",
+    "english": {
+      "name": "The second circuit",
+      "subtitle": "Two guards before the last gate",
+      "hint": "Crush both white beetles with rocks: their two diamonds add to the deposits’ twelve points to meet the quota of 18. Explosions yield no diamond. A and B each open a rock hatch and the patrol entrance. F opens the second work area and the only gate into the walled exit chamber. Operate A and B from the protected upper gallery while the beetles are white."
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 22,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "G",
+          "label": "F",
+          "x": 32,
+          "y": 21,
+          "open": false
+        },
+        {
+          "id": "A-drop",
+          "label": "A",
+          "x": 13,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "A-entry",
+          "label": "A",
+          "x": 18,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "B-drop",
+          "label": "B",
+          "x": 28,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "B-entry",
+          "label": "B",
+          "x": 33,
+          "y": 8,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F-lever",
+          "label": "F",
+          "x": 20,
+          "y": 5,
+          "gates": [
+            "F",
+            "G"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "A-lever",
+          "label": "A",
+          "x": 12,
+          "y": 5,
+          "gates": [
+            "A-drop",
+            "A-entry"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 10,
+            "y": 4,
+            "width": 10,
+            "height": 7
+          }
+        },
+        {
+          "id": "B-lever",
+          "label": "B",
+          "x": 27,
+          "y": 5,
+          "gates": [
+            "B-drop",
+            "B-entry"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 25,
+            "y": 4,
+            "width": 10,
+            "height": 7
+          }
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "21",
+    "name": "Der unterbrochene Ring",
+    "subtitle": "Die Torhallen",
+    "english": {
+      "name": "The Broken Ring",
+      "subtitle": "The Gate Halls",
+      "hint": "The first sun and moon locks lead into the eastern mine. Its gems alone cannot meet the quota. Win the third sun key from the golden beetle in the southeastern spur. The middle sun door is the only passage to the western deposits. It stays open for your return to the exit."
+    },
+    "width": 44,
+    "height": 32,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXRXXXXXRXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XX.E....X......XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XX.P. X.... XX........XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXX   XXX   XXXXXXX.XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX..M..M..M...M...X....M...M...M...XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX...M..M..M..XXXXX.XXX..M..M..M...XXXXXXX",
+      "XXXX.XXXXXXXXXX.XXXXXDXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXX.XXXXXXXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXM..M..M.XXXXXXXXX..M..M.DXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX..M...M...M.........M...M...M....XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX...M..M..M.XXXXXX.XXX..M..M..M...XXXXXXX",
+      "XXXX.XXXXXXXXX.XXXXXX.XXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXX.XXXXXXDXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXDM..M..XXXXXXXXXX..M..M.DXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX..M...M...M....MX...M....M...M.......XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXRXXXXXXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXXX.....XXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXXX XXX.XXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXX    M...M...M...M...XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "door-first",
+          "seal": "sun",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "id": "door-second",
+          "seal": "moon",
+          "x": 15,
+          "y": 3
+        },
+        {
+          "id": "door-link",
+          "seal": "sun",
+          "x": 20,
+          "y": 15
+        }
+      ],
+      "portals": []
+    },
+    "mechanisms": {
+      "gates": [],
+      "levers": [],
+      "dispensers": []
+    },
+    "quota": 48,
+    "timeSeconds": 160,
+    "difficulty": 2,
+    "rulesVersion": "emerald-hollows/6",
+    "route": "walk 3 3; walk 2 3; walk 2 2; walk 4 2; strike key-first right; key key-first; walk 9 3; walk 9 2; walk 10 2; strike key-second right; key key-second; walk 21 6; walk 26 29; walk 26 27; walk 23 27; strike key-link left; key key-link; walk 21 15; move left; harvest 4 6 37 24; walk 3 2",
+    "parTicks": 0,
+    "hint": "Die ersten Sonnen- und Mondschlösser führen in die östliche Mine. Dort reichen die Edelsteine allein nicht für die Quote. Gewinne den dritten Sonnenschlüssel beim goldenen Käfer im südöstlichen Seitenstollen. Die mittlere Sonnentür öffnet als einziger Durchgang die westlichen Lagerstätten. Sie bleibt für deinen Rückweg zum Ausgang offen.",
+    "solution": "Die ersten Sonnen- und Mondschlösser führen in die östliche Mine. Dort reichen die Edelsteine allein nicht für die Quote. Gewinne den dritten Sonnenschlüssel beim goldenen Käfer im südöstlichen Seitenstollen. Die mittlere Sonnentür öffnet als einziger Durchgang die westlichen Lagerstätten. Sie bleibt für deinen Rückweg zum Ausgang offen.",
+    "mining": {
+      "pits": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key-first",
+        "seal": "sun",
+        "x": 5,
+        "y": 4,
+        "direction": "right"
+      },
+      {
+        "id": "key-second",
+        "seal": "moon",
+        "x": 11,
+        "y": 4,
+        "direction": "right"
+      },
+      {
+        "id": "key-link",
+        "seal": "sun",
+        "x": 21,
+        "y": 29,
+        "direction": "right"
+      }
+    ]
+  }
+]

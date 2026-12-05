@@ -2,7 +2,6 @@ import {describe,it,expect} from 'vitest';
 import archivedV010 from '../src/levels-v010.json';
 import type {LevelDefinition} from '../src/core/types';
 const LEVELS=archivedV010 as LevelDefinition[];
-import {LEGACY_LEVELS} from '../src/legacy-levels';
 import {FINALE_CRUSH_ROUTE} from '../src/finale-routes';
 import {Simulation,runReplay,hash} from '../src/core/simulation';
 import {checkedReplay} from '../src/core/replay-validation';
@@ -27,7 +26,7 @@ describe('archived v0.10 guarded finale',()=>{
   for(let i=0;i<queue.length;i++){const p=queue[i],key=`${p.x},${p.y}`;if(seen.has(key)||p.y===8&&p.x>=28&&p.x<=35||['wall','steel'].includes(sim.terrainAt(p.x,p.y)))continue;seen.add(key);if(sim.terrainAt(p.x,p.y)==='exit')exit=true;const e=sim.entityAt(p.x,p.y);gems+=e?.kind==='diamond'?3:e?.kind==='emerald'?1:0;for(const d of Object.values(DELTAS))queue.push({x:p.x+d.x,y:p.y+d.y,direction:'down'});}
   expect(exit).toBe(false);expect(gems).toBeLessThan(LEVELS[9].quota);
  });
- it('keeps the old finale replay verifiable as an archived cave',()=>{const old=LEGACY_LEVELS.find(l=>l.id==='10')!,replay=solve(old).exportReplay();expect(()=>checkedReplay(replay)).toThrow();expect(checkedReplay(replay,false,true)).toEqual(replay);expect(runReplay(old,replay).state.status).toBe('won');});
+ it('keeps the old finale replay verifiable as an archived cave',()=>{const old=LEVELS[9],replay=solve(old).exportReplay();expect(()=>checkedReplay(replay)).toThrow();expect(checkedReplay(replay,false,true)).toEqual(replay);expect(runReplay(old,replay).state.status).toBe('won');});
 });
 describe('time first, then score',()=>{
  it('keeps enemy points separate from quota and does not change replay state',()=>{const s=solve(LEVELS[8]),before=hash(s.state);expect(scoreBreakdown(LEVELS[8],s.state)).toMatchObject({gems:5,enemyPoints:10,total:15});expect(hash(s.state)).toBe(before);const falling=new Simulation(LEVELS[6]);for(const frame of solve(LEVELS[6]).inputs.slice(0,29))falling.step(frame);expect(scoreBreakdown(LEVELS[6],falling.state).enemyPoints).toBe(5);expect(falling.state.points).toBe(0);expect(falling.state.open).toBe(false);});

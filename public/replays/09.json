@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/6",
   "levelId": "09",
-  "levelHash": "65c060c6",
+  "levelHash": "c95661ff",
   "practice": false,
   "inputs": [
     {
@@ -54,62 +54,16 @@
     {},
     {},
     {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
       "direction": "down"
     },
     {
       "direction": "down"
     },
     {
-      "direction": "down"
+      "direction": "right"
     },
     {
-      "direction": "down"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left",
-      "snap": false
-    },
-    {},
-    {},
-    {
-      "direction": "left",
-      "snap": false
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
+      "direction": "right"
     },
     {
       "direction": "down",
@@ -119,22 +73,22 @@
       "direction": "right"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
       "direction": "down"
     },
     {
       "direction": "down"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
     },
     {
       "direction": "down"
@@ -149,5 +103,5 @@
       "direction": "down"
     }
   ],
-  "expectedHash": "ced1e683"
+  "expectedHash": "60c263a8"
 }

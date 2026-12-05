@@ -1,9 +1,9 @@
 import {collectDroppedKeys} from './beetles';
-import {SILK_RULES_VERSION,BEETLE_RULES_VERSION,MINING_RULES_VERSION,PASSAGE_RULES_VERSION,rulesFor,type LevelDefinition,type GameState,type GameEvent} from './types';
+import {hasBeetleRules,MINING_RULES_VERSION,PASSAGE_RULES_VERSION,rulesFor,type LevelDefinition,type GameState,type GameEvent} from './types';
 
 export function validatePassages(l:LevelDefinition):void {
  const p=l.passages;if(!p)return;
- if(![PASSAGE_RULES_VERSION,MINING_RULES_VERSION,BEETLE_RULES_VERSION,SILK_RULES_VERSION].includes(rulesFor(l)))throw Error('Passages require rules v4');
+ if(![PASSAGE_RULES_VERSION,MINING_RULES_VERSION].includes(rulesFor(l))&&!hasBeetleRules(l))throw Error('Passages require rules v4');
  const ids=new Set<string>(),cells=new Set((l.mechanisms?[...l.mechanisms.gates,...l.mechanisms.levers,...l.mechanisms.dispensers]:[]).map(d=>`${d.x},${d.y}`));
  for(const d of [...p.keys,...p.doors,...p.portals]){
   const cell=`${d.x},${d.y}`;
@@ -13,7 +13,7 @@ export function validatePassages(l:LevelDefinition):void {
  }
  for(const portal of p.portals)if(!portal.pair||p.portals.filter(q=>q.pair===portal.pair).length!==2)throw Error(`${l.id}: portal pair must have two ends`);
  for(const v of p.views??[])if(![v.x,v.y,v.width,v.height].every(Number.isInteger)||v.width<1||v.height<1||v.x<0||v.y<0||v.x+v.width>l.width||v.y+v.height>l.height)throw Error(`${l.id}: invalid passage view`);
- if(p.secret){const s=p.secret;if(s.available!==false||s.branch!=='twisted-dwarves'||!Number.isInteger(s.x)||!Number.isInteger(s.y)||s.x<1||s.y<1||s.x>=l.width-1||s.y>=l.height-1||cells.has(`${s.x},${s.y}`)||!['#',' '].includes(l.map[s.y][s.x]))throw Error(`${l.id}: invalid sealed branch`);}
+ if(p.secret){const s=p.secret;if(s.available!==false||!['twisted-dwarves','twisted-elves'].includes(s.branch)||!Number.isInteger(s.x)||!Number.isInteger(s.y)||s.x<1||s.y<1||s.x>=l.width-1||s.y>=l.height-1||cells.has(`${s.x},${s.y}`)||!['#',' '].includes(l.map[s.y][s.x]))throw Error(`${l.id}: invalid sealed branch`);}
 }
 export function initializePassages(l:LevelDefinition,s:GameState):void {
  if(!l.passages)return;

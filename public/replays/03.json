@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "crystal-delve/1",
   "levelId": "03",
-  "levelHash": "fe35c747",
+  "levelHash": "9c927cda",
   "practice": false,
   "inputs": [
     {
@@ -44,6 +44,18 @@
     },
     {
       "direction": "down"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "left"
     },
     {
       "direction": "left"
@@ -89,17 +101,17 @@
       "direction": "right"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
       "direction": "up"
     },
     {
       "direction": "up"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
     }
   ],
-  "expectedHash": "e9ea4364"
+  "expectedHash": "8c9044f5"
 }

@@ -1,7 +1,7 @@
-import {DELTAS,SILK_RULES_VERSION,BEETLE_RULES_VERSION,MINING_RULES_VERSION,rulesFor,hasBeetleRules,isCrawler,type LevelDefinition,type GameState,type GameEvent} from './types';
+import {DELTAS,MINING_RULES_VERSION,rulesFor,hasBeetleRules,isCrawler,type LevelDefinition,type GameState,type GameEvent} from './types';
 export function validateMining(l:LevelDefinition){
  if(!l.mining&&!/[H1234]/.test(l.map.join('')))return;
- if(![MINING_RULES_VERSION,BEETLE_RULES_VERSION,SILK_RULES_VERSION].includes(rulesFor(l)))throw Error('Mining requires rules v5');
+ if(rulesFor(l)!==MINING_RULES_VERSION&&!hasBeetleRules(l))throw Error('Mining requires rules v5');
  const cells=new Set([...l.mechanisms?.gates??[],...l.mechanisms?.levers??[],...l.mechanisms?.dispensers??[],...l.passages?.keys??[],...l.passages?.doors??[],...l.passages?.portals??[]].map(p=>`${p.x},${p.y}`)),ids=new Set<string>();
  for(const p of l.mining?.pits??[]){
   const d=DELTAS[p.direction];
@@ -11,7 +11,7 @@ export function validateMining(l:LevelDefinition){
  }
 }
 export function initializeMining(l:LevelDefinition,s:GameState){
- if(![MINING_RULES_VERSION,BEETLE_RULES_VERSION,SILK_RULES_VERSION].includes(rulesFor(l)))return;
+ if(rulesFor(l)!==MINING_RULES_VERSION&&!hasBeetleRules(l))return;
  s.mining={pits:{},excavated:0};
  for(const p of l.mining?.pits??[])s.mining.pits[p.id]={active:p.active,due:p.delay,spawned:0};
 }

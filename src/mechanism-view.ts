@@ -1,4 +1,4 @@
-import {hasBeetleRules} from './core/types';
+import {hasBeetleRules, HYDRO_RULES_VERSION, rulesFor} from './core/types';
 import Phaser from 'phaser';
 import {reinforcedRim} from './reinforcement-view';
 import type {GameState,LevelDefinition} from './core/types';
@@ -17,7 +17,7 @@ export class MechanismView{
    }
    if(art)container.add(art);
    const graphic=scene.add.graphics();container.add(graphic);
-   const label=scene.add.text(0,18,d.label,{fontFamily:'Arial',fontSize:'14px',fontStyle:'bold',color:'#fff1bd',stroke:'#101b20',strokeThickness:3}).setOrigin(.5);container.add(label);
+   const label=scene.add.text(0,18,d.label,{fontFamily:'Arial',fontSize:rulesFor(level)===HYDRO_RULES_VERSION?'21px':'14px',fontStyle:'bold',color:'#fff1bd',stroke:'#101b20',strokeThickness:3}).setOrigin(.5);container.add(label);
    const stones:Phaser.GameObjects.Image[]=[];
    if(kind==='stock')for(let i=0;i<6;i++){const img=scene.add.image(-16+(i%3)*16,-17+Math.floor(i/3)*15,'tiles','rock').setDisplaySize(15,15);container.add(img);stones.push(img);}
    this.nodes.push({id:d.id,name:d.label,kind,container,graphic,label,stones,art,parts,last:''});

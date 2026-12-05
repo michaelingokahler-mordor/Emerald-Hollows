@@ -1,6 +1,14 @@
-# Aktueller Stand: 0.11 — Käfer-Revision
+# Kampagnenprüfung 0.14.0
 
-Der [Prüfbericht 0.11](PRUEFBERICHT-0.11.md) beschreibt die aktuellen Regeln, Karten, automatischen Zeiten und Browserkontrollen. Die folgenden Berichte dokumentieren frühere Veröffentlichungen und deren damalige Karten.
+Die Messwerte und Gegenproben für 61–70 stehen im [Prüfbericht der Wurzelkammern](KAPITEL-7-WURZELKAMMERN.md).
+
+## Kampagnenprüfung 0.13.0
+
+Für 51–60 siehe [Die giftigen Tiefen](KAPITEL-6-GIFTIGE-TIEFEN.md) mit zeitgebundenen Lösungen, Gegenproben und offener menschlicher Abnahme.
+
+## Kampagnenprüfung 0.12.0
+
+Die Nachweise für die damals geprüften 40 Höhlen stehen im [Prüfbericht 0.12](PRUEFBERICHT-0.12.md). Der [Prüfbericht 0.11](PRUEFBERICHT-0.11.md) und die folgenden Berichte dokumentieren die früheren Fassungen und deren damalige Karten.
 
 ---
 

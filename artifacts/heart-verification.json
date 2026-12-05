@@ -1,0 +1,1689 @@
+{
+  "mode": "timed",
+  "startOffsets": [
+    0,
+    1,
+    2
+  ],
+  "humanRuns": 0,
+  "perTickSaveReload": true,
+  "previousMapsPreserved": 80,
+  "levels": [
+    {
+      "id": "91",
+      "name": "Die Rücktreppe",
+      "hash": "7da905d3",
+      "timeLimitSeconds": 90,
+      "quota": 5,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 38,
+              "seconds": 3.8,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 39,
+              "seconds": 3.9,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 40,
+              "seconds": 4,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 4,
+          "hash": "afc5882e"
+        },
+        {
+          "name": "upperMiddle",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 38,
+              "seconds": 3.8,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 39,
+              "seconds": 3.9,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 40,
+              "seconds": 4,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 4,
+          "hash": "afc5882e"
+        },
+        {
+          "name": "upperLate",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 38,
+              "seconds": 3.8,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "impact": 3,
+                "emerald": 2,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 39,
+              "seconds": 3.9,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "impact": 3,
+                "emerald": 2,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 40,
+              "seconds": 4,
+              "points": 5,
+              "events": {
+                "dig": 16,
+                "impact": 3,
+                "emerald": 2,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 4,
+          "hash": "afc5882e"
+        },
+        {
+          "name": "upperDeep",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 58,
+              "seconds": 5.8,
+              "points": 5,
+              "events": {
+                "dig": 24,
+                "diamond": 1,
+                "impact": 2,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 59,
+              "seconds": 5.9,
+              "points": 5,
+              "events": {
+                "dig": 24,
+                "diamond": 1,
+                "impact": 2,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 60,
+              "seconds": 6,
+              "points": 5,
+              "events": {
+                "dig": 24,
+                "diamond": 1,
+                "impact": 2,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 6,
+          "hash": "75a42083"
+        },
+        {
+          "name": "all",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 68,
+              "seconds": 6.8,
+              "points": 7,
+              "events": {
+                "dig": 27,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 4,
+                "open": 1,
+                "push": 3,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 69,
+              "seconds": 6.9,
+              "points": 7,
+              "events": {
+                "dig": 27,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 4,
+                "open": 1,
+                "push": 3,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 70,
+              "seconds": 7,
+              "points": 7,
+              "events": {
+                "dig": 27,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 4,
+                "open": 1,
+                "push": 3,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 7,
+          "hash": "07438f9f"
+        },
+        {
+          "name": "repairUpper",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 54,
+              "seconds": 5.4,
+              "points": 5,
+              "events": {
+                "dig": 23,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 55,
+              "seconds": 5.5,
+              "points": 5,
+              "events": {
+                "dig": 23,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 56,
+              "seconds": 5.6,
+              "points": 5,
+              "events": {
+                "dig": 23,
+                "diamond": 1,
+                "impact": 2,
+                "emerald": 2,
+                "open": 1,
+                "push": 2,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 6,
+          "hash": "637658cf"
+        },
+        {
+          "name": "upperReverse",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 62,
+              "seconds": 6.2,
+              "points": 5,
+              "events": {
+                "dig": 31,
+                "diamond": 1,
+                "impact": 1,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 63,
+              "seconds": 6.3,
+              "points": 5,
+              "events": {
+                "dig": 31,
+                "diamond": 1,
+                "impact": 1,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 64,
+              "seconds": 6.4,
+              "points": 5,
+              "events": {
+                "dig": 31,
+                "diamond": 1,
+                "impact": 1,
+                "push": 3,
+                "emerald": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 7,
+          "hash": "d62391f1"
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "name": "Der richtige Riss",
+      "hash": "51e056df",
+      "timeLimitSeconds": 120,
+      "quota": 6,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 17,
+          "hash": "49947b88"
+        },
+        {
+          "name": "west",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 6,
+              "events": {
+                "dig": 21,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 17,
+          "hash": "49947b88"
+        },
+        {
+          "name": "east",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 133,
+              "seconds": 13.3,
+              "points": 6,
+              "events": {
+                "dig": 30,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 133,
+              "seconds": 13.3,
+              "points": 6,
+              "events": {
+                "dig": 30,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 133,
+              "seconds": 13.3,
+              "points": 6,
+              "events": {
+                "dig": 30,
+                "switch": 1,
+                "explode": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 14,
+          "hash": "903bbeaf"
+        },
+        {
+          "name": "westRepair",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 181,
+              "seconds": 18.1,
+              "points": 6,
+              "events": {
+                "dig": 17,
+                "switch": 2,
+                "explode": 1,
+                "impact": 2,
+                "push": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 181,
+              "seconds": 18.1,
+              "points": 6,
+              "events": {
+                "dig": 17,
+                "switch": 2,
+                "explode": 1,
+                "impact": 2,
+                "push": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 181,
+              "seconds": 18.1,
+              "points": 6,
+              "events": {
+                "dig": 17,
+                "switch": 2,
+                "explode": 1,
+                "impact": 2,
+                "push": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 19,
+          "hash": "2380d819"
+        }
+      ]
+    },
+    {
+      "id": "93",
+      "name": "Der letzte Förderstein",
+      "hash": "7ab23714",
+      "timeLimitSeconds": 120,
+      "quota": 4,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 106,
+              "seconds": 10.6,
+              "points": 4,
+              "events": {
+                "dig": 34,
+                "push": 7,
+                "transmute": 2,
+                "impact": 2,
+                "switch": 1,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 107,
+              "seconds": 10.7,
+              "points": 4,
+              "events": {
+                "dig": 34,
+                "push": 7,
+                "transmute": 2,
+                "impact": 2,
+                "switch": 1,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 108,
+              "seconds": 10.8,
+              "points": 4,
+              "events": {
+                "dig": 34,
+                "push": 7,
+                "transmute": 2,
+                "impact": 2,
+                "switch": 1,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 2,
+          "hash": "c737b75e"
+        }
+      ]
+    },
+    {
+      "id": "94",
+      "name": "Zwei Schlüssel, drei Türen",
+      "hash": "5c6a35eb",
+      "timeLimitSeconds": 150,
+      "quota": 6,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 15,
+          "hash": "1c0e31e7"
+        },
+        {
+          "name": "west",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 144,
+              "seconds": 14.4,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 36,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 15,
+          "hash": "1c0e31e7"
+        },
+        {
+          "name": "east",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 148,
+              "seconds": 14.8,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 31,
+                "key": 2,
+                "unlock": 2,
+                "push": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 148,
+              "seconds": 14.8,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 31,
+                "key": 2,
+                "unlock": 2,
+                "push": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 148,
+              "seconds": 14.8,
+              "points": 6,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 31,
+                "key": 2,
+                "unlock": 2,
+                "push": 1,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 15,
+          "hash": "b10e9257"
+        },
+        {
+          "name": "crossSeam",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 9,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 55,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 3,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 9,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 55,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 3,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 9,
+              "events": {
+                "explode": 2,
+                "key-drop": 2,
+                "dig": 55,
+                "key": 2,
+                "unlock": 2,
+                "diamond": 3,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 19,
+          "hash": "752143f3"
+        }
+      ]
+    },
+    {
+      "id": "95",
+      "name": "Unter dem Edelsteinregen",
+      "hash": "f4ec2977",
+      "timeLimitSeconds": 50,
+      "quota": 4,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 70,
+              "seconds": 7,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 71,
+              "seconds": 7.1,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 72,
+              "seconds": 7.2,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 7,
+          "hash": "1c3d8e1f"
+        },
+        {
+          "name": "sideFirst",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 94,
+              "seconds": 9.4,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 95,
+              "seconds": 9.5,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 96,
+              "seconds": 9.6,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "diamond": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 10,
+          "hash": "25d06c46"
+        },
+        {
+          "name": "broadFirst",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 96,
+              "seconds": 9.6,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 97,
+              "seconds": 9.7,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 98,
+              "seconds": 9.8,
+              "points": 4,
+              "events": {
+                "switch": 2,
+                "impact": 4,
+                "emerald": 1,
+                "push": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 10,
+          "hash": "d205888e"
+        }
+      ]
+    },
+    {
+      "id": "96",
+      "name": "Der zweite Durchbruch",
+      "hash": "3d9bb75c",
+      "timeLimitSeconds": 75,
+      "quota": 7,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 204,
+              "seconds": 20.4,
+              "points": 7,
+              "events": {
+                "switch": 3,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 204,
+              "seconds": 20.4,
+              "points": 7,
+              "events": {
+                "switch": 3,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 204,
+              "seconds": 20.4,
+              "points": 7,
+              "events": {
+                "switch": 3,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 21,
+          "hash": "8b20746d"
+        },
+        {
+          "name": "catchPocket",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 216,
+              "seconds": 21.6,
+              "points": 7,
+              "events": {
+                "switch": 1,
+                "spawn": 1,
+                "bore": 3,
+                "emerald": 4,
+                "dig": 2,
+                "crush": 1,
+                "impact": 5,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 216,
+              "seconds": 21.6,
+              "points": 7,
+              "events": {
+                "switch": 1,
+                "spawn": 1,
+                "bore": 3,
+                "emerald": 4,
+                "dig": 2,
+                "crush": 1,
+                "impact": 5,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 216,
+              "seconds": 21.6,
+              "points": 7,
+              "events": {
+                "switch": 1,
+                "spawn": 1,
+                "bore": 3,
+                "emerald": 4,
+                "dig": 2,
+                "crush": 1,
+                "impact": 5,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 22,
+          "hash": "fc39f3bd"
+        }
+      ]
+    },
+    {
+      "id": "97",
+      "name": "Ein Stellplatz für zwei",
+      "hash": "2d5c44f2",
+      "timeLimitSeconds": 45,
+      "quota": 6,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 18,
+              "seconds": 1.8,
+              "points": 6,
+              "events": {
+                "push": 7,
+                "teleport": 3,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 19,
+              "seconds": 1.9,
+              "points": 6,
+              "events": {
+                "push": 7,
+                "teleport": 3,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 20,
+              "seconds": 2,
+              "points": 6,
+              "events": {
+                "push": 7,
+                "teleport": 3,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 2,
+          "hash": "b678e322"
+        },
+        {
+          "name": "restoreSecondRock",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 14,
+              "seconds": 1.4,
+              "points": 6,
+              "events": {
+                "push": 6,
+                "teleport": 2,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 15,
+              "seconds": 1.5,
+              "points": 6,
+              "events": {
+                "push": 6,
+                "teleport": 2,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 16,
+              "seconds": 1.6,
+              "points": 6,
+              "events": {
+                "push": 6,
+                "teleport": 2,
+                "impact": 1,
+                "diamond": 2,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 2,
+          "hash": "5cdacfb2"
+        }
+      ]
+    },
+    {
+      "id": "98",
+      "name": "Begegnung auf dem Heimweg",
+      "hash": "bc9e812e",
+      "timeLimitSeconds": 90,
+      "quota": 5,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 137,
+              "seconds": 13.7,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 137,
+              "seconds": 13.7,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 137,
+              "seconds": 13.7,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 14,
+          "hash": "0bf9ff79"
+        },
+        {
+          "name": "missedCircuit",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 185,
+              "seconds": 18.5,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 19,
+          "hash": "660e8663"
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "name": "Lass ihn liegen",
+      "hash": "46816e60",
+      "timeLimitSeconds": 60,
+      "quota": 6,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 19,
+              "seconds": 1.9,
+              "points": 6,
+              "events": {
+                "dig": 5,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 20,
+              "seconds": 2,
+              "points": 6,
+              "events": {
+                "dig": 5,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 21,
+              "seconds": 2.1,
+              "points": 6,
+              "events": {
+                "dig": 5,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 2,
+          "hash": "d43012c5"
+        },
+        {
+          "name": "eastFirst",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 27,
+              "seconds": 2.7,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 28,
+              "seconds": 2.8,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 29,
+              "seconds": 2.9,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 3,
+          "hash": "ef6e21c0"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "name": "Das Herz des Berges",
+      "hash": "fba42eb3",
+      "timeLimitSeconds": 180,
+      "quota": 10,
+      "routes": [
+        {
+          "name": "main",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 10,
+              "events": {
+                "dig": 40,
+                "push": 6,
+                "switch": 3,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 10,
+              "events": {
+                "dig": 40,
+                "push": 6,
+                "switch": 3,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 163,
+              "seconds": 16.3,
+              "points": 10,
+              "events": {
+                "dig": 40,
+                "push": 6,
+                "switch": 3,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 17,
+          "hash": "69147563"
+        },
+        {
+          "name": "drainedReturn",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 151,
+              "seconds": 15.1,
+              "points": 10,
+              "events": {
+                "dig": 25,
+                "push": 6,
+                "switch": 2,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 151,
+              "seconds": 15.1,
+              "points": 10,
+              "events": {
+                "dig": 25,
+                "push": 6,
+                "switch": 2,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 151,
+              "seconds": 15.1,
+              "points": 10,
+              "events": {
+                "dig": 25,
+                "push": 6,
+                "switch": 2,
+                "bore": 3,
+                "awaken": 1,
+                "explode": 1,
+                "key-drop": 1,
+                "grow": 2,
+                "petrify": 1,
+                "diamond": 3,
+                "key": 1,
+                "unlock": 1,
+                "transmute": 1,
+                "impact": 1,
+                "emerald": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 16,
+          "hash": "ecf7ba13"
+        }
+      ]
+    }
+  ]
+}

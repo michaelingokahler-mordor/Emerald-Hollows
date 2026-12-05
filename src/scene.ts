@@ -1,6 +1,12 @@
+import {SliderView} from './slider-view';
 import {SilkView,createSilkTextures} from './silk-view';
+import {createHydrologyTextures, liquidOrSandTexture} from './hydrology-view';
+import {CorruptionView} from './corruption-view';
+import {MagicView} from './magic-view';
+import {QUICKSAND_TICKS} from './core/hydrology';
 import {MiningView} from './mining-view';
 import Phaser from 'phaser';
+import {CanvasBeetleShells} from './beetle-canvas';
 import {PassageView} from './passage-view';
 import {MechanismView} from './mechanism-view';
 import type {ViewRoom} from './core/types';
@@ -25,11 +31,17 @@ export class CaveScene extends Phaser.Scene {
   track=0;lastBeat=-1;dangerUntil=0;dangerMix=0;musicStarted=false;
   heroAnimationMs=0;
   warningAnimationMs=0;
+  canvasShells?:CanvasBeetleShells;
   silk?:SilkView;
+  roots?:CorruptionView;
+  magic?:MagicView;
   passages?:PassageView;
   mining?:MiningView;
   rig?:MechanismView;
+  sliders?:SliderView;
   activeView?:ViewRoom; viewport={width:1280,height:720,dpr:1};
+  private lookout?:ViewRoom;
+  private lookoutTime=0;
   constructor(bridge:SceneBridge){super('cave');this.bridge=bridge;}
   preload():void{
     const base=import.meta.env.BASE_URL+'assets/';
@@ -41,6 +53,8 @@ export class CaveScene extends Phaser.Scene {
     for(const key of ['dig','emerald','diamond','push','impact','death','open','win','music-calm','music-brisk'])this.load.audio(key,base+key+'.ogg');
   }
   create():void{
+    if(this.game.renderer.type!==Phaser.WEBGL){this.canvasShells=new CanvasBeetleShells(this);this.events.once(Phaser.Scenes.Events.SHUTDOWN,()=>this.canvasShells?.clear());}
+    createHydrologyTextures(this);
     createSilkTextures(this);this.loaded=true;this.player=this.add.image(0,0,'hero',8).setDisplaySize(CELL,CELL).setDepth(5);
     this.player.setVisible(false);this.cameras.main.setBackgroundColor('#101b20');
     this.music=this.sound.add('music-calm',{volume:this.bridge.volume().music});
@@ -51,17 +65,24 @@ export class CaveScene extends Phaser.Scene {
     if(!this.loaded)return;
     const sim=this.bridge.simulation();if(!sim)return;
     this.silk?.destroy();this.silk=new SilkView(this,sim.level);
+    this.roots?.destroy();this.roots=sim.state.roots ? new CorruptionView(this) : undefined;
+    this.magic?.destroy();this.magic=sim.level.magic ? new MagicView(this,sim.level) : undefined;
     this.mining?.destroy();this.mining=new MiningView(this,sim.level);
     this.passages?.destroy();this.passages=new PassageView(this,sim.level);
+    this.sliders?.destroy();this.sliders=sim.level.sliders ? new SliderView(this,sim.level) : undefined;
     this.rig?.destroy();this.rig=new MechanismView(this,sim.level);this.activeView=undefined;
+    this.lookout=undefined;this.lookoutTime=0;
     for(const rows of this.grounds)for(const tile of rows)tile.destroy();
     for(const obj of this.entities.values())obj.destroy();this.entities.clear();for(const badge of this.badges.values())badge.destroy();this.badges.clear();
+    this.canvasShells?.clear();
     // Floor sprites share the same lifetime as terrain through a dedicated container.
     this.children.getByName('floors')?.destroy();
     const floors=this.add.container(0,0).setName('floors').setDepth(-1);
     this.grounds=sim.state.terrain.map((line,y)=>line.map((terrain,x)=>{
       floors.add(this.add.image(x*CELL+CELL/2,y*CELL+CELL/2,'tiles','floor').setDisplaySize(CELL,CELL));
-      const frame=terrain==='earth'?((x+y)%3===0?'earth-alt':'earth'):terrain==='exit'?'exit-closed':terrain==='empty'?'floor':terrain==='bedrock'?'wall':terrain;
+      const material = liquidOrSandTexture(terrain,sim.state.terrain[y-1]?.[x]);
+      if (material) return this.add.image((x+.5)*CELL,(y+.5)*CELL,material).setDisplaySize(CELL,CELL);
+      const frame=terrain==='earth'?((x+y)%3===0?'earth-alt':'earth'):terrain==='exit'?'exit-closed':['empty','root','crust'].includes(terrain)?'floor':['bedrock','magic-wall'].includes(terrain)?'wall':terrain;
       return this.add.image(x*CELL+CELL/2,y*CELL+CELL/2,'tiles',frame).setDisplaySize(CELL,CELL).setDepth(terrain==='exit'?2:0).setTint(terrain==='bedrock'?0xc3a47c:0xffffff);
     }));
     this.children.getByName('enclosures')?.destroy();
@@ -111,7 +132,15 @@ export class CaveScene extends Phaser.Scene {
     if(v&&(p.x<v.x||p.y<v.y||p.x>=v.x+v.width||p.y>=v.y+v.height))this.activeView=undefined;
     const {width,height,dpr}=this.viewport;
     const normalZoom=width<600?.65:width>=1600?1:.875;
-    const room=this.activeView;
+    const lookout=sim.level.lookouts?.find(site=>site.at.x===p.x&&site.at.y===p.y)?.room;
+    // Keep a rune apparatus framed while the miner works inside it. A moving
+    // shipment must not leave the screen as soon as its lookout is crossed.
+    if((sim.level.magic||sim.level.sliders)&&lookout)this.activeView=lookout;
+    if(lookout!==this.lookout){this.lookout=lookout;this.lookoutTime=0;}
+    // Holding a direction crosses a tile every 100 ms. Only frame the room
+    // when the miner actually stops to look, avoiding a zoom flash in transit.
+    if(lookout)this.lookoutTime+=Math.min(delta,100);
+    const room=(this.lookoutTime>=200?lookout:undefined)??this.activeView;
     cam.setZoom(dpr*(room?Math.min(normalZoom,width/(room.width*CELL+24),height/(room.height*CELL+24)):normalZoom));
     if(room){cam.centerOn((room.x+room.width/2)*CELL,(room.y+room.height/2)*CELL);return;}
     const desired=cam.getScroll(this.player.x,this.player.y);
@@ -130,14 +159,21 @@ export class CaveScene extends Phaser.Scene {
     }
   }
   renderState(s:GameState,alpha:number):void{
+    this.sliders?.update(s);
+    this.roots?.update(s);
+    this.magic?.update(s);
     this.silk?.update(s,alpha);this.rig?.update(s);this.passages?.update(s);this.mining?.update(s);
     for(let y=0;y<s.terrain.length;y++)for(let x=0;x<s.terrain[y].length;x++){
       const t=s.terrain[y][x],img=this.grounds[y]?.[x];if(!img)continue;
-      if(t==='empty')img.setVisible(false);
+      if(t==='empty'||t==='root'||t==='crust')img.setVisible(false);
+      else if(t==='water'){
+        const surface=liquidOrSandTexture(t,s.terrain[y-1]?.[x]);
+        if(surface && img.texture.key!==surface)img.setTexture(surface);
+      }
       else if(t==='exit')img.setFrame(s.open?'exit-open':'exit-closed');
     }
     const live=new Set(s.entities.map(e=>e.id));
-    for(const[id,img]of this.entities)if(!live.has(id)){img.destroy();this.entities.delete(id);}
+    for(const[id,img]of this.entities)if(!live.has(id)){img.destroy();this.entities.delete(id);this.canvasShells?.remove(id);}
     for(const e of s.entities){
       let img=this.entities.get(e.id);
       const silkKind=['spider','cocoon','ruby'].includes(e.kind);
@@ -146,7 +182,13 @@ export class CaveScene extends Phaser.Scene {
       const p=this.previous.get(e.id)??e;img.clearTint().setAlpha(1).setAngle(0).setFlipX(false);
       let shell=img.getData('shell-colour') as Phaser.Filters.ColorMatrix|undefined;
       if(shell)shell.active=false;
-      img.setPosition((Phaser.Math.Linear(p.x,e.x,alpha)+0.5)*CELL,(Phaser.Math.Linear(p.y,e.y,alpha)+0.5)*CELL).setTexture(silkKind?'silk-'+frame:'tiles',silkKind?undefined:frame);
+      img.setPosition((Phaser.Math.Linear(p.x,e.x,alpha)+0.5)*CELL,(Phaser.Math.Linear(p.y,e.y,alpha)+0.5)*CELL).setTexture(silkKind?'silk-'+frame:'tiles',silkKind?undefined:frame).setDisplaySize(CELL,CELL);
+      if(e.sandEnteredTick!==undefined){
+        const sunk=Phaser.Math.Clamp((s.tick-e.sandEnteredTick+alpha)/QUICKSAND_TICKS,0,1);
+        img.y+=sunk*CELL*.22;
+        img.setDisplaySize(CELL*(1-.18*sunk),CELL*(1-.36*sunk)).setAlpha(.92-.18*sunk);
+        if(sunk>.6 && sunk<1)img.x+=2*Math.sin(sunk*Math.PI*8);
+      }
       if(e.kind==='spider')img.setAngle(e.direction==='up'?180:e.direction==='left'?90:e.direction==='right'?-90:0);
       if(isCrawler(e.kind)){
         const base=e.kind==='crystal-crawler'?0xf3f4ff:e.kind==='key-crawler'?0xffd45d:e.kind==='digger'?0xffb353:e.kind==='purple-crawler'?0xc78beb:0x8abbe9;
@@ -160,7 +202,12 @@ export class CaveScene extends Phaser.Scene {
         else img.setAlpha(1);
         // Recolour luminance, rather than multiplying the painted blue shell:
         // multiplication made gold olive and the red warning too dark on phones.
-        if(e.kind==='crystal-crawler'||e.kind==='key-crawler'||b?.trapTicks){
+        if(this.canvasShells){
+          const light=e.kind==='crystal-crawler'&&!b?.trapTicks?2:2.4;
+          img.setTexture(this.canvasShells.paint(e.id,frame,colour,light)).setDisplaySize(CELL,CELL).clearTint();
+        }
+        // Canvas has neither filter controllers nor sprite tint support.
+        if(this.game.renderer.type===Phaser.WEBGL&&(e.kind==='crystal-crawler'||e.kind==='key-crawler'||b?.trapTicks)){
           if(!shell){img.enableFilters();shell=img.filters!.internal.addColorMatrix();img.setData('shell-colour',shell);}
           const c=Phaser.Display.Color.ValueToColor(colour),light=e.kind==='crystal-crawler'&&!b?.trapTicks?2:2.4;
           const values=[c.red,c.green,c.blue].flatMap(v=>[.2126*v/255*light,.7152*v/255*light,.0722*v/255*light,0,0]);
@@ -168,7 +215,7 @@ export class CaveScene extends Phaser.Scene {
         }
         img.setFlipX(e.direction==='left');img.setAngle(e.direction==='up'?-90:e.direction==='down'?90:0);
         if(e.key){let mark=this.badges.get(e.id);if(!mark){mark=this.add.text(0,0,e.key.seal==='sun'?'☀':'☾',{fontFamily:'Arial',fontSize:'23px',color:'#fff4bc',stroke:'#302211',strokeThickness:4}).setOrigin(.5).setDepth(4);this.badges.set(e.id,mark);}mark.setPosition(img.x,img.y-13);}
-      }
+      }else this.canvasShells?.remove(e.id);
     }
     for(const [id,badge]of this.badges)if(!s.entities.some(e=>e.id===id&&e.key)){badge.destroy();this.badges.delete(id);}
     const moving=this.prevPlayer.x!==s.player.x||this.prevPlayer.y!==s.player.y;
@@ -180,6 +227,11 @@ export class CaveScene extends Phaser.Scene {
   }
   effects(events:GameEvent[]):void{
     for(const event of events){
+      if(event.type==='blocked'&&this.bridge.simulation()?.state.terrain[event.y-1]?.[event.x]==='magic-wall'){
+        const flash=this.add.rectangle((event.x+.5)*CELL,(event.y+.5)*CELL,CELL-4,CELL-4,0xff956b,.65).setDepth(6);
+        this.tweens.add({targets:flash,alpha:0,duration:450,onComplete:()=>flash.destroy()});
+        this.sound.play('impact',{volume:this.bridge.volume().sfx*.7});
+      }
       const key=event.type==='feed'?'impact':event.type==='hatch'?'impact':event.type==='ruby'?'diamond':event.type==='ignite'?'impact':event.type==='torch'?'open':event.type==='rescue'?'open':event.type==='equip'?'push':event.type==='explode'?'impact':event.type==='morph'?'diamond':event.type==='key-drop'?'emerald':event.type==='bore'?'dig':event.type==='spawn'?'impact':event.type==='key'?'emerald':event.type==='unlock'||event.type==='teleport'?'open':event.type==='crush'||event.type==='release'?'impact':event.type==='transmute'||event.type==='fusion'?'diamond':event.type==='switch'?'push':event.type;
       const now=performance.now();
       if(this.cache.audio.exists(key)&&now-(this.lastSfx.get(key)??-1000)>70){this.sound.play(key,{volume:this.bridge.volume().sfx*(key==='dig'?0.5:key==='impact'?0.7:1)});this.lastSfx.set(key,now);}

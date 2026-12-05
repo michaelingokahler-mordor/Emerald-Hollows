@@ -1,0 +1,63 @@
+[
+  {
+    "id": "51",
+    "ban": "push",
+    "outcome": "exhausted",
+    "examined": 4,
+    "discovered": 4
+  },
+  {
+    "id": "52",
+    "ban": "sluice",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 16259
+  },
+  {
+    "id": "52",
+    "ban": "push",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 17122
+  },
+  {
+    "id": "53",
+    "ban": "push",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 16134
+  },
+  {
+    "id": "54",
+    "ban": "push",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 17758
+  },
+  {
+    "id": "60",
+    "ban": "push",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 21138
+  },
+  {
+    "id": "60",
+    "ban": "sluice",
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 20822
+  },
+  {
+    "id": "58",
+    "ban": "portal",
+    "outcome": "exit disconnected with all gates and doors open",
+    "reachableCells": 66
+  },
+  {
+    "id": "54",
+    "ban": "sluice",
+    "outcome": "won on east route",
+    "tick": 74
+  }
+]

@@ -1,10 +1,16 @@
+import websiteFeedback from './levels-website-feedback.json';
+import {CHAPTER_FIVE as originalSilkCaves} from './chapter-five-original';
+import {CAVES_A as originalWestCaves} from './chapter-six-a';
+import {CAVES_B as originalEastCaves} from './chapter-six-b';
 import version010 from './levels-v010.json';
-import feedbackPrevious from './levels-v011-feedback.json';
+import publishedV012 from './levels-v012-published.json';
+import {LEVELS,LEVELS_V011} from './levels';
+import {levelHash} from './core/simulation';
 import type { LevelDefinition } from './core/types';
 import previousTimers from './levels-v09.json';
 import {CHAPTER_TWO as CHAPTER_TWO_V06} from './chapter-two-v06';
 // Retained only to verify outstanding older runs and keep historical records. Not selectable.
-export const LEGACY_LEVELS:LevelDefinition[]=[...(feedbackPrevious as LevelDefinition[]),...(version010 as LevelDefinition[]),
+export const LEGACY_LEVELS:LevelDefinition[]=[...originalWestCaves,...originalEastCaves,...(websiteFeedback as LevelDefinition[]),...originalSilkCaves.filter(old=>levelHash(old)!==levelHash(LEVELS.find(current=>current.id===old.id)!)),...LEVELS_V011.filter((l,i)=>levelHash(l)!==levelHash(LEVELS[i])),...(version010 as LevelDefinition[]),
   {
     "id": "06",
     "name": "Das Herz der alten Mine",
@@ -169,3 +175,8 @@ import {REVISED_CAVES as CHAPTER_TWO_V08} from './chapter-two-v08';
 LEGACY_LEVELS.push(...CHAPTER_TWO_V08.filter(l=>['15','16','18','19'].includes(l.id)));
 // Exact pre-timing-release definitions for queued offline replays.
 LEGACY_LEVELS.push(...previousTimers as LevelDefinition[]);
+// First integrated IX maps remain verifiable for already queued local runs.
+import initialNineMaps from './chapter-nine-history.json';
+LEGACY_LEVELS.push(...initialNineMaps as LevelDefinition[]);
+// Published GitHub v0.12 maps remain available to queued offline proofs.
+LEGACY_LEVELS.push(...publishedV012 as LevelDefinition[]);

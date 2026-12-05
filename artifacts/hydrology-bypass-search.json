@@ -1,0 +1,131 @@
+[
+  {
+    "id": "51",
+    "ban": "push",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 6,
+    "discovered": 6
+  },
+  {
+    "id": "51",
+    "ban": {
+      "keepRock": [
+        5,
+        7
+      ]
+    },
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 7,
+    "discovered": 7
+  },
+  {
+    "id": "52",
+    "ban": "sluice",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 83,
+    "discovered": 83
+  },
+  {
+    "id": "53",
+    "ban": "push",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 631,
+    "discovered": 631
+  },
+  {
+    "id": "53",
+    "ban": {
+      "avoidSand": [
+        8,
+        4
+      ]
+    },
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 631,
+    "discovered": 631
+  },
+  {
+    "id": "54",
+    "ban": "sluice",
+    "expectedWin": true,
+    "outcome": "won",
+    "examined": 774,
+    "discovered": 775,
+    "tick": 32
+  },
+  {
+    "id": "55",
+    "ban": {
+      "lever": "sort"
+    },
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 1220,
+    "discovered": 1220
+  },
+  {
+    "id": "55",
+    "ban": {
+      "lever": "dump"
+    },
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 779,
+    "discovered": 779
+  },
+  {
+    "id": "55",
+    "ban": {
+      "lever": "jewels"
+    },
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 997,
+    "discovered": 997
+  },
+  {
+    "id": "58",
+    "ban": "sluice",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 1850,
+    "discovered": 1850
+  },
+  {
+    "id": "58",
+    "ban": "portal",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 180,
+    "discovered": 180
+  },
+  {
+    "id": "58",
+    "ban": "push",
+    "expectedWin": false,
+    "outcome": "exhausted",
+    "examined": 4546,
+    "discovered": 4546
+  },
+  {
+    "id": "60",
+    "ban": "push",
+    "expectedWin": false,
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 17080
+  },
+  {
+    "id": "60",
+    "ban": "sluice",
+    "expectedWin": false,
+    "outcome": "search limit",
+    "examined": 15000,
+    "discovered": 17415
+  }
+]

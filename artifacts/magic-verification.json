@@ -1,0 +1,711 @@
+{
+  "tickMs": 100,
+  "startOffsets": [
+    0,
+    1,
+    2
+  ],
+  "mode": "timed",
+  "humanRuns": 0,
+  "levels": [
+    {
+      "id": "71",
+      "hash": "7a64720d",
+      "quota": 3,
+      "limitSeconds": 90,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 16
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            3.6,
+            3.7,
+            3.8
+          ],
+          "points": 3,
+          "converted": 1,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "0fcd0463"
+        },
+        {
+          "name": "reserve",
+          "seconds": [
+            5.3,
+            5.4,
+            5.5
+          ],
+          "points": 3,
+          "converted": 1,
+          "lost": 1,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "bfe2db48"
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "hash": "28e11d12",
+      "quota": 8,
+      "limitSeconds": 110,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 24
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            15.9,
+            16,
+            16.1
+          ],
+          "points": 9,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "bfd49860"
+        },
+        {
+          "name": "eastFirst",
+          "seconds": [
+            13,
+            13.1,
+            13.2
+          ],
+          "points": 9,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "304947da"
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "hash": "7e0fa354",
+      "quota": 6,
+      "limitSeconds": 110,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 30
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            8.8,
+            8.8,
+            8.8
+          ],
+          "points": 6,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "719ddd72"
+        },
+        {
+          "name": "stream",
+          "seconds": [
+            4.9,
+            4.9,
+            4.9
+          ],
+          "points": 6,
+          "converted": 5,
+          "lost": 1,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "708f8a3f"
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "hash": "2b3802a9",
+      "quota": 10,
+      "limitSeconds": 160,
+      "windows": [
+        {
+          "id": "W",
+          "seconds": 30
+        },
+        {
+          "id": "O",
+          "seconds": 30
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            18.2,
+            18.3,
+            18.4
+          ],
+          "points": 11,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "W:sleeping",
+            "O:sleeping",
+            "W:first",
+            "W:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "7d1cc7f4"
+        },
+        {
+          "name": "lateSwitch",
+          "seconds": [
+            55.4,
+            55.5,
+            55.6
+          ],
+          "points": 12,
+          "converted": 8,
+          "lost": 0,
+          "checkpoints": [
+            "W:sleeping",
+            "O:sleeping",
+            "W:first",
+            "W:active",
+            "W:last",
+            "W:spent",
+            "O:first",
+            "O:active"
+          ],
+          "serverChunks": 6,
+          "stateHash": "537af14b"
+        },
+        {
+          "name": "east",
+          "seconds": [
+            22.7,
+            22.8,
+            22.9
+          ],
+          "points": 10,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "W:sleeping",
+            "O:sleeping",
+            "O:first",
+            "O:active"
+          ],
+          "serverChunks": 3,
+          "stateHash": "86f11c5b"
+        },
+        {
+          "name": "mixed",
+          "seconds": [
+            23.6,
+            23.7,
+            23.8
+          ],
+          "points": 12,
+          "converted": 8,
+          "lost": 0,
+          "checkpoints": [
+            "W:sleeping",
+            "O:sleeping",
+            "W:first",
+            "W:active",
+            "O:first",
+            "O:active"
+          ],
+          "serverChunks": 3,
+          "stateHash": "4cdb394c"
+        }
+      ]
+    },
+    {
+      "id": "75",
+      "hash": "4b52cf19",
+      "quota": 5,
+      "limitSeconds": 150,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 30
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            8.1,
+            8.2,
+            8.3
+          ],
+          "points": 5,
+          "converted": 3,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "a86051dc"
+        },
+        {
+          "name": "extra",
+          "seconds": [
+            13.6,
+            13.7,
+            13.8
+          ],
+          "points": 8,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "d8278570"
+        },
+        {
+          "name": "antechamber",
+          "seconds": [
+            13.4,
+            13.5,
+            13.6
+          ],
+          "points": 5,
+          "converted": 3,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "acaf6df0"
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "hash": "9a85846d",
+      "quota": 9,
+      "limitSeconds": 100,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 18
+        },
+        {
+          "id": "B",
+          "seconds": 18
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            7.9,
+            8,
+            8.1
+          ],
+          "points": 9,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "0b684cbf"
+        },
+        {
+          "name": "twoDiamonds",
+          "seconds": [
+            8,
+            8.1,
+            8.2
+          ],
+          "points": 11,
+          "converted": 7,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "ecbb055a"
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "hash": "a8f1afa2",
+      "quota": 8,
+      "limitSeconds": 100,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 18
+        },
+        {
+          "id": "B",
+          "seconds": 18
+        },
+        {
+          "id": "C",
+          "seconds": 18
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            10.8,
+            10.8,
+            10.8
+          ],
+          "points": 9,
+          "converted": 3,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "b80b8c46"
+        },
+        {
+          "name": "spareDiamond",
+          "seconds": [
+            13.2,
+            13.2,
+            13.2
+          ],
+          "points": 12,
+          "converted": 5,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "ee852546"
+        },
+        {
+          "name": "missedShotRecovery",
+          "seconds": [
+            22.8,
+            22.8,
+            22.8
+          ],
+          "points": 9,
+          "converted": 6,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active",
+            "A:last",
+            "A:spent",
+            "B:last",
+            "B:spent",
+            "C:last",
+            "C:spent"
+          ],
+          "serverChunks": 3,
+          "stateHash": "0dc731ff"
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "hash": "f807a2d6",
+      "quota": 10,
+      "limitSeconds": 100,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 5
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            16.7,
+            16.8,
+            16.9
+          ],
+          "points": 12,
+          "converted": 10,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active",
+            "A:last",
+            "A:spent"
+          ],
+          "serverChunks": 2,
+          "stateHash": "0f7f458a"
+        },
+        {
+          "name": "wholeSlowShipment",
+          "seconds": [
+            19.7,
+            19.8,
+            19.9
+          ],
+          "points": 12,
+          "converted": 10,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "A:first",
+            "A:active",
+            "A:last",
+            "A:spent"
+          ],
+          "serverChunks": 2,
+          "stateHash": "05051f1e"
+        }
+      ]
+    },
+    {
+      "id": "79",
+      "hash": "5ef16d63",
+      "quota": 7,
+      "limitSeconds": 100,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 24
+        },
+        {
+          "id": "B",
+          "seconds": 24
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            7.5,
+            7.6,
+            7.7
+          ],
+          "points": 8,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "106fa221"
+        },
+        {
+          "name": "patrolHarvest",
+          "seconds": [
+            6.7,
+            6.8,
+            6.9
+          ],
+          "points": 8,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active"
+          ],
+          "serverChunks": 1,
+          "stateHash": "b4bb9dae"
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "hash": "22dc81e7",
+      "quota": 12,
+      "limitSeconds": 100,
+      "windows": [
+        {
+          "id": "A",
+          "seconds": 30
+        },
+        {
+          "id": "B",
+          "seconds": 30
+        },
+        {
+          "id": "C",
+          "seconds": 30
+        },
+        {
+          "id": "D",
+          "seconds": 30
+        }
+      ],
+      "routes": [
+        {
+          "name": "main",
+          "seconds": [
+            18.5,
+            18.6,
+            18.7
+          ],
+          "points": 12,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "D:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active",
+            "D:first",
+            "D:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "a74f485d"
+        },
+        {
+          "name": "homeOreFirst",
+          "seconds": [
+            21.9,
+            22,
+            22.1
+          ],
+          "points": 12,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "D:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active",
+            "D:first",
+            "D:active"
+          ],
+          "serverChunks": 3,
+          "stateHash": "c7ab9933"
+        },
+        {
+          "name": "batchHarvest",
+          "seconds": [
+            12.1,
+            12.2,
+            12.3
+          ],
+          "points": 12,
+          "converted": 4,
+          "lost": 0,
+          "checkpoints": [
+            "A:sleeping",
+            "B:sleeping",
+            "C:sleeping",
+            "D:sleeping",
+            "A:first",
+            "A:active",
+            "B:first",
+            "B:active",
+            "C:first",
+            "C:active",
+            "D:first",
+            "D:active"
+          ],
+          "serverChunks": 2,
+          "stateHash": "a70e1278"
+        }
+      ]
+    }
+  ]
+}

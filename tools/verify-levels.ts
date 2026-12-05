@@ -1,2 +1,6 @@
-// Compatibility entry point: current maps and routes live in the v0.11 verifier.
-import './verify-beetles';
+// Compatibility entry point for the active campaign.
+await import('./verify-campaign-v012');
+await import('./verify-spiders');
+await import('./verify-hydrology');
+await import('./check-hydrology-bypasses');
+export {};

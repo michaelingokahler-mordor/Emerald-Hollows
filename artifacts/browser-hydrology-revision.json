@@ -1,0 +1,669 @@
+{
+  "browser": "Microsoft Edge (Chromium)",
+  "source": "Lokale Vite-Fassung, separate Browserprofile",
+  "physicalPhone": false,
+  "reports": [
+    {
+      "device": "desktop",
+      "language": "de",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "chapter": "VI · Die giftigen Tiefen",
+      "unlockChecked": true,
+      "progressPreserved": true,
+      "results": [
+        {
+          "id": 51,
+          "variant": "main",
+          "ticks": 66,
+          "points": 6,
+          "levelHash": "1af67d0f",
+          "stateHash": "e1544ace"
+        },
+        {
+          "id": 51,
+          "variant": "veinFirst",
+          "ticks": 38,
+          "points": 6,
+          "levelHash": "1af67d0f",
+          "stateHash": "baa6415a"
+        },
+        {
+          "id": 52,
+          "variant": "main",
+          "ticks": 124,
+          "points": 5,
+          "levelHash": "30083858",
+          "stateHash": "4ffbf874"
+        },
+        {
+          "id": 52,
+          "variant": "patient",
+          "ticks": 120,
+          "points": 5,
+          "levelHash": "30083858",
+          "stateHash": "95287ace"
+        },
+        {
+          "id": 53,
+          "variant": "main",
+          "ticks": 138,
+          "points": 14,
+          "levelHash": "90b12e3f",
+          "stateHash": "5bdfd64f"
+        },
+        {
+          "id": 53,
+          "variant": "late",
+          "ticks": 115,
+          "points": 14,
+          "levelHash": "90b12e3f",
+          "stateHash": "ac2f1c39"
+        },
+        {
+          "id": 54,
+          "variant": "main",
+          "ticks": 130,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "ae0f436a"
+        },
+        {
+          "id": 54,
+          "variant": "east",
+          "ticks": 74,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "d29f7f46"
+        },
+        {
+          "id": 54,
+          "variant": "recovery",
+          "ticks": 138,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "7e7cb0c3"
+        },
+        {
+          "id": 55,
+          "variant": "main",
+          "ticks": 184,
+          "points": 10,
+          "levelHash": "a2d1715d",
+          "stateHash": "a8d61791"
+        },
+        {
+          "id": 55,
+          "variant": "diamondsFirst",
+          "ticks": 188,
+          "points": 10,
+          "levelHash": "a2d1715d",
+          "stateHash": "a03f459a"
+        },
+        {
+          "id": 56,
+          "variant": "main",
+          "ticks": 120,
+          "points": 6,
+          "levelHash": "3104dcf4",
+          "stateHash": "1d92db1a"
+        },
+        {
+          "id": 56,
+          "variant": "follow",
+          "ticks": 180,
+          "points": 6,
+          "levelHash": "3104dcf4",
+          "stateHash": "6ce14412"
+        },
+        {
+          "id": 57,
+          "variant": "main",
+          "ticks": 92,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "a9b40f3d"
+        },
+        {
+          "id": 57,
+          "variant": "safeShot",
+          "ticks": 87,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "cc87bc31"
+        },
+        {
+          "id": 57,
+          "variant": "recovery",
+          "ticks": 87,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "11ffc1f1"
+        },
+        {
+          "id": 58,
+          "variant": "main",
+          "ticks": 160,
+          "points": 14,
+          "levelHash": "ecc0b93e",
+          "stateHash": "bfc1992f"
+        },
+        {
+          "id": 58,
+          "variant": "detour",
+          "ticks": 140,
+          "points": 14,
+          "levelHash": "ecc0b93e",
+          "stateHash": "2b2e88f0"
+        },
+        {
+          "id": 59,
+          "variant": "main",
+          "ticks": 174,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "895aef19"
+        },
+        {
+          "id": 59,
+          "variant": "lowerFirst",
+          "ticks": 167,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "c215d5d6"
+        },
+        {
+          "id": 59,
+          "variant": "sideCatch",
+          "ticks": 148,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "085bf2c6"
+        },
+        {
+          "id": 60,
+          "variant": "main",
+          "ticks": 524,
+          "points": 14,
+          "levelHash": "eb7a28b9",
+          "stateHash": "7f38356a"
+        },
+        {
+          "id": 60,
+          "variant": "earlyDrain",
+          "ticks": 463,
+          "points": 14,
+          "levelHash": "eb7a28b9",
+          "stateHash": "a4be2a36"
+        }
+      ],
+      "captures": [
+        {
+          "id": 51,
+          "target": "acid",
+          "x": 12,
+          "y": 6,
+          "texture": "mine-acid",
+          "tick": 1
+        },
+        {
+          "id": 52,
+          "target": "waterline",
+          "x": 5,
+          "y": 4,
+          "texture": "mine-water-surface",
+          "tick": 1
+        },
+        {
+          "id": 52,
+          "target": "lowered",
+          "x": 5,
+          "y": 5,
+          "texture": "mine-water-surface",
+          "tick": 31
+        },
+        {
+          "id": 52,
+          "target": "shaft-choice",
+          "x": 8,
+          "y": 3,
+          "tick": 5
+        },
+        {
+          "id": 53,
+          "target": "west-crossing",
+          "x": 6,
+          "y": 4,
+          "tick": 17
+        },
+        {
+          "id": 53,
+          "target": "sinking",
+          "x": 8,
+          "y": 4,
+          "texture": "mine-quicksand",
+          "age": 2,
+          "height": 54.784,
+          "tick": 20
+        },
+        {
+          "id": 53,
+          "target": "east-crossing",
+          "x": 15,
+          "y": 5,
+          "tick": 48
+        },
+        {
+          "id": 55,
+          "target": "sorting-window",
+          "x": 9,
+          "y": 23,
+          "tick": 46
+        },
+        {
+          "id": 55,
+          "target": "west-bench",
+          "x": 3,
+          "y": 6,
+          "tick": 83
+        },
+        {
+          "id": 55,
+          "target": "east-bench",
+          "x": 16,
+          "y": 6,
+          "tick": 111
+        },
+        {
+          "id": 57,
+          "target": "western-release",
+          "x": 8,
+          "y": 5,
+          "tick": 30
+        },
+        {
+          "id": 57,
+          "target": "eastern-release",
+          "x": 19,
+          "y": 3,
+          "tick": 21
+        },
+        {
+          "id": 58,
+          "target": "crown",
+          "x": 22,
+          "y": 3,
+          "tick": 55
+        },
+        {
+          "id": 58,
+          "target": "repair-rock",
+          "x": 12,
+          "y": 3,
+          "tick": 19
+        },
+        {
+          "id": 59,
+          "target": "east-pillar",
+          "x": 21,
+          "y": 6,
+          "tick": 142
+        },
+        {
+          "id": 60,
+          "target": "upper-catch",
+          "x": 6,
+          "y": 4,
+          "tick": 18
+        },
+        {
+          "id": 60,
+          "target": "lower-catch",
+          "x": 9,
+          "y": 15,
+          "tick": 193
+        }
+      ],
+      "liveSluice": {
+        "opened": true,
+        "current": 27,
+        "next": 31
+      },
+      "restoredCheckpoint": "77c011c7",
+      "errors": []
+    },
+    {
+      "device": "touch",
+      "language": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "chapter": "VI · The Toxic Depths",
+      "unlockChecked": true,
+      "progressPreserved": true,
+      "results": [
+        {
+          "id": 51,
+          "variant": "main",
+          "ticks": 66,
+          "points": 6,
+          "levelHash": "1af67d0f",
+          "stateHash": "e1544ace"
+        },
+        {
+          "id": 51,
+          "variant": "veinFirst",
+          "ticks": 38,
+          "points": 6,
+          "levelHash": "1af67d0f",
+          "stateHash": "baa6415a"
+        },
+        {
+          "id": 52,
+          "variant": "main",
+          "ticks": 124,
+          "points": 5,
+          "levelHash": "30083858",
+          "stateHash": "4ffbf874"
+        },
+        {
+          "id": 52,
+          "variant": "patient",
+          "ticks": 120,
+          "points": 5,
+          "levelHash": "30083858",
+          "stateHash": "95287ace"
+        },
+        {
+          "id": 53,
+          "variant": "main",
+          "ticks": 138,
+          "points": 14,
+          "levelHash": "90b12e3f",
+          "stateHash": "5bdfd64f"
+        },
+        {
+          "id": 53,
+          "variant": "late",
+          "ticks": 115,
+          "points": 14,
+          "levelHash": "90b12e3f",
+          "stateHash": "ac2f1c39"
+        },
+        {
+          "id": 54,
+          "variant": "main",
+          "ticks": 130,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "ae0f436a"
+        },
+        {
+          "id": 54,
+          "variant": "east",
+          "ticks": 74,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "d29f7f46"
+        },
+        {
+          "id": 54,
+          "variant": "recovery",
+          "ticks": 138,
+          "points": 5,
+          "levelHash": "1ae19a42",
+          "stateHash": "7e7cb0c3"
+        },
+        {
+          "id": 55,
+          "variant": "main",
+          "ticks": 184,
+          "points": 10,
+          "levelHash": "a2d1715d",
+          "stateHash": "a8d61791"
+        },
+        {
+          "id": 55,
+          "variant": "diamondsFirst",
+          "ticks": 188,
+          "points": 10,
+          "levelHash": "a2d1715d",
+          "stateHash": "a03f459a"
+        },
+        {
+          "id": 56,
+          "variant": "main",
+          "ticks": 120,
+          "points": 6,
+          "levelHash": "3104dcf4",
+          "stateHash": "1d92db1a"
+        },
+        {
+          "id": 56,
+          "variant": "follow",
+          "ticks": 180,
+          "points": 6,
+          "levelHash": "3104dcf4",
+          "stateHash": "6ce14412"
+        },
+        {
+          "id": 57,
+          "variant": "main",
+          "ticks": 92,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "a9b40f3d"
+        },
+        {
+          "id": 57,
+          "variant": "safeShot",
+          "ticks": 87,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "cc87bc31"
+        },
+        {
+          "id": 57,
+          "variant": "recovery",
+          "ticks": 87,
+          "points": 3,
+          "levelHash": "5d065003",
+          "stateHash": "11ffc1f1"
+        },
+        {
+          "id": 58,
+          "variant": "main",
+          "ticks": 160,
+          "points": 14,
+          "levelHash": "ecc0b93e",
+          "stateHash": "bfc1992f"
+        },
+        {
+          "id": 58,
+          "variant": "detour",
+          "ticks": 140,
+          "points": 14,
+          "levelHash": "ecc0b93e",
+          "stateHash": "2b2e88f0"
+        },
+        {
+          "id": 59,
+          "variant": "main",
+          "ticks": 174,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "895aef19"
+        },
+        {
+          "id": 59,
+          "variant": "lowerFirst",
+          "ticks": 167,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "c215d5d6"
+        },
+        {
+          "id": 59,
+          "variant": "sideCatch",
+          "ticks": 148,
+          "points": 19,
+          "levelHash": "c2dfb872",
+          "stateHash": "085bf2c6"
+        },
+        {
+          "id": 60,
+          "variant": "main",
+          "ticks": 524,
+          "points": 14,
+          "levelHash": "eb7a28b9",
+          "stateHash": "7f38356a"
+        },
+        {
+          "id": 60,
+          "variant": "earlyDrain",
+          "ticks": 463,
+          "points": 14,
+          "levelHash": "eb7a28b9",
+          "stateHash": "a4be2a36"
+        }
+      ],
+      "captures": [
+        {
+          "id": 51,
+          "target": "acid",
+          "x": 5,
+          "y": 8,
+          "texture": "mine-acid",
+          "tick": 1
+        },
+        {
+          "id": 52,
+          "target": "waterline",
+          "x": 5,
+          "y": 4,
+          "texture": "mine-water-surface",
+          "tick": 1
+        },
+        {
+          "id": 52,
+          "target": "lowered",
+          "x": 5,
+          "y": 5,
+          "texture": "mine-water-surface",
+          "tick": 31
+        },
+        {
+          "id": 52,
+          "target": "shaft-choice",
+          "x": 8,
+          "y": 3,
+          "tick": 5
+        },
+        {
+          "id": 53,
+          "target": "west-crossing",
+          "x": 6,
+          "y": 4,
+          "tick": 17
+        },
+        {
+          "id": 53,
+          "target": "sinking",
+          "x": 8,
+          "y": 4,
+          "texture": "mine-quicksand",
+          "age": 2,
+          "height": 54.784,
+          "tick": 20
+        },
+        {
+          "id": 53,
+          "target": "east-crossing",
+          "x": 15,
+          "y": 5,
+          "tick": 48
+        },
+        {
+          "id": 55,
+          "target": "sorting-window",
+          "x": 9,
+          "y": 23,
+          "tick": 46
+        },
+        {
+          "id": 55,
+          "target": "west-bench",
+          "x": 3,
+          "y": 6,
+          "tick": 83
+        },
+        {
+          "id": 55,
+          "target": "east-bench",
+          "x": 16,
+          "y": 6,
+          "tick": 111
+        },
+        {
+          "id": 57,
+          "target": "western-release",
+          "x": 8,
+          "y": 5,
+          "tick": 30
+        },
+        {
+          "id": 57,
+          "target": "eastern-release",
+          "x": 19,
+          "y": 3,
+          "tick": 21
+        },
+        {
+          "id": 58,
+          "target": "crown",
+          "x": 22,
+          "y": 3,
+          "tick": 55
+        },
+        {
+          "id": 58,
+          "target": "repair-rock",
+          "x": 12,
+          "y": 3,
+          "tick": 19
+        },
+        {
+          "id": 59,
+          "target": "east-pillar",
+          "x": 21,
+          "y": 6,
+          "tick": 142
+        },
+        {
+          "id": 60,
+          "target": "upper-catch",
+          "x": 6,
+          "y": 4,
+          "tick": 18
+        },
+        {
+          "id": 60,
+          "target": "lower-catch",
+          "x": 9,
+          "y": 15,
+          "tick": 193
+        }
+      ],
+      "liveSluice": {
+        "opened": true,
+        "current": 27,
+        "next": 31
+      },
+      "restoredCheckpoint": "77c011c7",
+      "errors": []
+    }
+  ]
+}

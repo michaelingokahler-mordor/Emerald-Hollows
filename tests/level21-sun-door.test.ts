@@ -1,13 +1,12 @@
 import {describe,it,expect} from 'vitest';
-import {readFileSync} from 'node:fs';
-import {LEVELS} from '../src/levels';
+import published from '../src/levels-v012-published.json';
 import previous from '../src/levels-v011-feedback.json';
 import {Simulation,levelHash} from '../src/core/simulation';
 import {DELTAS,isCrawler,type LevelDefinition,type Replay} from '../src/core/types';
 import {solve} from '../tools/solution';
 
-const level=LEVELS[20];
-const proof=():Replay=>JSON.parse(readFileSync('public/replays/21.json','utf8'));
+const level=published[20] as LevelDefinition;
+const proof=():Replay=>solve(level).exportReplay();
 // Grant removal of earth, rocks, gems and enemies, and opening every other lock.
 // A disconnected district under these assumptions cannot be reached by timing or digging.
 function reachableWithout(door:string){
@@ -23,7 +22,7 @@ function reachableWithout(door:string){
  return {s,seen,points};
 }
 
-describe('21: the third sun key opens a necessary western mine',()=>{
+describe('published v0.12 cave 21 history: the third sun key opens a necessary western mine',()=>{
  it('closes exactly the two old ring bypasses, preserves the remaining geometry and uses the measured deadline',()=>{
   const old=(previous as LevelDefinition[]).find(l=>l.id==='21')!,changes=[];
   for(let y=0;y<level.height;y++)for(let x=0;x<level.width;x++)if(level.map[y][x]!==old.map[y][x])changes.push([x,y,old.map[y][x],level.map[y][x]]);

@@ -1,0 +1,43 @@
+{
+  "command": "npx --yes --package @playwright/cli playwright-cli --session runes-live run-code --filename tools/browser-magic-live.js",
+  "origin": "http://127.0.0.1:5188",
+  "physicalPhoneTest": false,
+  "clockControl": "One budgeted clock.advance(100, callback) per input frame; no direct simulation steps",
+  "profile": "Isolated browser context per device; training records through cave70; no account or external writes",
+  "results": [
+    {
+      "device": "desktop-keyboard",
+      "liveInputs": true,
+      "inputFramesBeforePause": 15,
+      "digFrames": [5, 13],
+      "pauseControl": "Escape",
+      "restartControl": "R",
+      "touchContacts": 0,
+      "activation": {"tick": 15, "startedAt": 15, "converted": 1, "lost": 0},
+      "pauseSavedAt": 15,
+      "saveInputs": 15,
+      "reloadStateIdentical": true,
+      "resumed": {"tick": 16, "startedAt": 15, "converted": 1, "lost": 0},
+      "restarted": {"tick": 0, "magic": {"groups": {"A": {}}, "converted": 0, "lost": 0}},
+      "blockedRequests": [],
+      "errors": []
+    },
+    {
+      "device": "touch-emulation",
+      "liveInputs": true,
+      "inputFramesBeforePause": 15,
+      "digFrames": [5, 13],
+      "pauseControl": "DOM button tap",
+      "restartControl": "DOM button tap",
+      "touchContacts": 16,
+      "activation": {"tick": 15, "startedAt": 15, "converted": 1, "lost": 0},
+      "pauseSavedAt": 15,
+      "saveInputs": 15,
+      "reloadStateIdentical": true,
+      "resumed": {"tick": 16, "startedAt": 15, "converted": 1, "lost": 0},
+      "restarted": {"tick": 0, "magic": {"groups": {"A": {}}, "converted": 0, "lost": 0}},
+      "blockedRequests": [],
+      "errors": []
+    }
+  ]
+}

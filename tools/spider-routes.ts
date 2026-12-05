@@ -1,6 +1,18 @@
 import {CHAPTER_FIVE} from '../src/chapter-five';
+import {routesSilkStart} from './routes-silk-start';
+import {routesSilkMiddle} from './routes-silk-middle';
+
+import {routesSilkEnd} from './routes-silk-end';
+
 export function spiderRoutes(id:string):Record<string,string>{
- const main=CHAPTER_FIVE.find(l=>l.id===id)!.route;
+ const cave=CHAPTER_FIVE.find(level=>level.id===id)!;
+ const original=originalRoutes(id,cave.route);
+ if(Number(id)<=44)return routesSilkStart(cave,original);
+ if(Number(id)<=47)return routesSilkMiddle(cave,original);
+ return routesSilkEnd(cave,original);
+}
+
+function originalRoutes(id:string,main:string):Record<string,string>{
  if(id==='42')return {main,rescue:main.replace('walk 14 6; use down;', 'walk 14 6; use down; rescue;'),hatch:main.replace('walk 20 17;', 'walk 3 4; wait 150; walk 20 17;')};
  if(id==='43')return {main,blast:main.replace('walk 7 3;', 'walk 12 5; blast beetle down; walk 7 3; wait 50; walk 7 3;')};
  if(id==='44')return {main,west:"walk 8 10; harvest 19 3 8 6; walk 16 22; walk 23 22; equip; snap right; walk 21 22; cool; equip; harvest 22 19 14 6; walk 37 4",east:"walk 8 10; walk 26 13; walk 27 13; equip; snap right; walk 25 13; cool; equip; harvest 28 10 9 7; walk 16 22; walk 23 22; equip; snap right; walk 21 22; cool; equip; harvest 22 19 14 6; walk 37 4"};
