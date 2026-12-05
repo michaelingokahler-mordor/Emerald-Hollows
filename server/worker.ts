@@ -70,7 +70,7 @@ async function handle(request:Request,env:Env):Promise<Response>{
     await env.DB.prepare('INSERT INTO profiles(id,nickname,token_hash,created_at) VALUES(?,?,?,?)').bind(id,nickname,await sha(token),Date.now()).run();
     return json({id,token,nickname},201);
   }
-  const levelMatch=/^\/leaderboard\/([0-9]{2})$/.exec(path);
+  const levelMatch=/^\/leaderboard\/([0-9]{2,3})$/.exec(path);
   if(request.method==='GET'&&levelMatch){
     const level=LEVELS.find(l=>l.id===levelMatch[1]);if(!level)return json({error:'level'},404);
     const hashes=compatibleHashes(level);
