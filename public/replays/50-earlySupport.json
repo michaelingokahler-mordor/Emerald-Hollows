@@ -500,10 +500,7 @@
     {
       "direction": "down"
     },
-    {
-      "direction": "left",
-      "snap": true
-    },
+    {},
     {},
     {
       "direction": "up"
@@ -580,6 +577,12 @@
     {},
     {},
     {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
     {
       "direction": "up"
     },
@@ -668,12 +671,6 @@
     {
       "direction": "up"
     },
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
     {},
     {},
     {},
@@ -1679,5 +1676,5 @@
       "direction": "up"
     }
   ],
-  "expectedHash": "adc4b35c"
+  "expectedHash": "4095c091"
 }

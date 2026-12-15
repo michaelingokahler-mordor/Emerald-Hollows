@@ -588,10 +588,7 @@
     {
       "direction": "down"
     },
-    {
-      "direction": "left",
-      "snap": true
-    },
+    {},
     {},
     {
       "direction": "up"

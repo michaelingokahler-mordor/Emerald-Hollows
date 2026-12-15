@@ -38,8 +38,8 @@ describe('timed heart caves 98–99',()=>{
 describe('98 · collection opens patrols and fusion supplies the missing quota',()=>{
  const l=level('98');
  it('requires both collected plugs before fusion, then the sole rock and resulting diamond',()=>{
-   const main=trace(l),late=trace(l,HEART_ALTERNATES_C['98'].missedCircuit);
-   for(const r of [main,late]){
+   const main=trace(l),immediate=trace(l,HEART_ALTERNATES_C['98'].immediate),late=trace(l,HEART_ALTERNATES_C['98'].missedCircuit);
+   for(const r of [main,immediate,late]){
      const emeralds=r.events.filter(e=>e.type==='emerald'),fusion=r.events.filter(e=>e.type==='fusion'),hit=r.events.filter(e=>e.type==='transmute');
      expect(emeralds.map(e=>[e.x,e.y])).toEqual([[7,6],[13,6]]);
      expect(fusion).toHaveLength(1);expect(hit).toHaveLength(1);
@@ -49,9 +49,11 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
      expect(r.s.state.points).toBe(5);expect(r.s.state.entities).toEqual([]);
      expect(l.objective).toBeUndefined();
    }
-   expect(main.events.find(e=>e.type==='transmute')!.tick).toBe(109);
-   expect(late.events.find(e=>e.type==='transmute')!.tick).toBe(157);
-   expect(late.s.state.tick).toBe(185);
+   expect(immediate.events.find(e=>e.type==='transmute')!.tick).toBe(109);
+   expect(main.events.find(e=>e.type==='transmute')!.tick).toBe(124);
+   expect(late.events.find(e=>e.type==='transmute')!.tick).toBe(172);
+   expect(late.s.state.tick).toBe(200);
+   for(const delay of [5,10,12,20,40])expect(solve(l,delay).state.status).toBe('won');
  });
  it('keeps the initial loops separated even after granting all earth passages and removing either other plug',()=>{
    for(const retained of [7,13]){
@@ -84,9 +86,9 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
      expect(s.state.entities.filter(e=>isCrawler(e.kind)).every(e=>e.kind==='crawler'||e.kind==='purple-crawler')).toBe(true);
    }
    expect(changes).toBeGreaterThan(4);expect(s.state.mechanisms!.fusions).toBe(0);
-   // A delayed full route also succeeds after four real colour changes.
+   // A delayed full route also succeeds after six real colour changes.
    const delayed=solve(l,120);expect(delayed.state.status).toBe('won');
-   expect(delayed.state.beetles!.changes).toBe(4);
+   expect(delayed.state.beetles!.changes).toBe(6);
  });
 });
 

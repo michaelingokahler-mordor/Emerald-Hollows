@@ -45,6 +45,7 @@ export interface LevelDefinition {
   hydrology?:{sluice:string};
   magic?:MagicDefinition;
   english?:{name:string;subtitle:string;hint:string};
+  followUpHint?: {de:string; en:string};
   /** Observation tiles affect framing only and never invalidate a timed record. */
   lookouts?:Array<{at:Point; room:ViewRoom}>;
 }

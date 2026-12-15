@@ -35,7 +35,7 @@ describe('timed Runengalerien 76–80',()=>{
 
 describe('76 · harvest now or refine',()=>{
   it('cannot pay the quota from every upper emerald and both fixed finds',()=>{
-    const s=stage('76','walk 3 2; use right; walk 3 3; harvest 3 6 18 2; walk 20 11; move right');
+    const s=stage('76','walk 3 2; use right; walk 3 3; harvest 3 6 18 2; walk 10 12; move down');
     expect(s.state).toMatchObject({points:7,open:false,status:'playing'});
     expect(s.state.magic!.groups.B.startedAt).toBeUndefined();
     expect(s.state.entities).toHaveLength(0);
@@ -44,6 +44,18 @@ describe('76 · harvest now or refine',()=>{
     for(const x of [6,9,12,15,18]){
       expect(reach(open,{x,y:2}).has(x+',9')).toBe(false);
       expect(harvestable(open,reach(open),{x,y:2})).toBe(false);
+    }
+  });
+  it('even both prepared outlets and both side finds cannot pay for skipping the upper harvest',()=>{
+    const l=cave('76');
+    const drop='walk 3 2; use right; walk 3 9; use right; wait 8';
+    for(const prepare of [false,true]){
+      const fallen=stage('76',(prepare?'walk 18 12; snap up; ':'')+drop);
+      const maximum=fallen.state.points+fallen.state.entities.reduce((sum,e)=>sum+(e.kind==='diamond'?3:1),0);
+      expect(maximum).toBe(prepare?8:5);
+      expect(maximum).toBeLessThan(l.quota);
+      expect(fallen.state.magic!.lost).toBe(prepare?0:1);
+      expect(fallen.state.entities.filter(e=>e.kind==='diamond').length).toBe(prepare?2:1);
     }
   });
   it('uses one diamond for exact quota, or two with an extra margin',()=>{

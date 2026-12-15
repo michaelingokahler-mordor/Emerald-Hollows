@@ -45,11 +45,11 @@ function oreBudget(s:Simulation, area:Set<string>) {
 
 describe('chapter I decisions',()=>{
   it('keeps reference caves and camera-only revisions on their existing board and clock',()=>{
-    for (const id of ['01','02','05']) {
+    for (const id of ['01','02']) {
       expect(levelHash(cave(id))).toBe(levelHash(LEVELS_V011.find(l=>l.id===id)!));
     }
-    for(const id of ['07','08','10']) expect(levelHash(cave(id))).toBe(levelHash((published as LevelDefinition[]).find(l=>l.id===id)!));
-    for (const id of ['03','04','06','09']) {
+    for(const id of ['07','10']) expect(levelHash(cave(id))).toBe(levelHash((published as LevelDefinition[]).find(l=>l.id===id)!));
+    for (const id of ['03','04','05','06','08','09']) {
       expect(cave(id).map).not.toEqual(LEVELS_V011.find(l=>l.id===id)!.map);
       expect(cave(id).english?.hint).toBeTruthy();
     }
@@ -180,7 +180,7 @@ describe('chapter I decisions',()=>{
   });
 
   it('05 can observe a colour change and still cross, and 07 can wait through a full patrol before the natural drop',()=>{
-    const a = trace('05',cave('05').route.replace('strike crawler right','wait 54'));
+    const a = trace('05',ROUTES_V012['05'].observe);
     expect(a.events.some(e=>e.type==='morph')).toBe(true);
     const b = trace('07',routesOne['07'].observed);
     const views = b.states.filter(p=>key(p.player)==='16,5').map(p=>p.beetle);

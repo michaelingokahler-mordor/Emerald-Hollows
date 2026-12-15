@@ -42,12 +42,13 @@ describe('the last chapter gives the worker and the freight distinct jobs',()=>{
     expect(Math.abs(s.state.player.y-y)+Math.abs(s.state.player.x-s.level.map[y].indexOf('E'))).toBeLessThanOrEqual(3);
     expect(s.level.mining!.pits[0].stock).toBe(1);
   });
-  it('38 spends the sun key at the transfer to P2, separately from the moon lock',()=>{
+  it('38 spends its only key at the transfer that also releases the cargo',()=>{
     const level=LEVELS[37],doors=level.passages!.doors;
     const control=level.mechanisms!.levers.find(l=>l.id==='stop1')!;
-    const sun=doors.find(d=>d.seal==='sun')!,moon=doors.find(d=>d.seal==='moon')!;
+    const sun=doors.find(d=>d.seal==='sun')!;
     expect(Math.abs(sun.x-control.x)+Math.abs(sun.y-control.y)).toBe(1);
-    expect(Math.abs(sun.x-moon.x)+Math.abs(sun.y-moon.y)).toBeGreaterThan(10);
+    expect(doors).toHaveLength(1);
+    expect(control.gates).toEqual(expect.arrayContaining(['PARK','FALL','BAY']));
   });
   for(const id of ['31','32'])it(id+' cannot reach the exit with unmined bedrock, even with all gates open and the quota fulfilled',()=>{
     const l=cave(id),s=new Simulation(l);
@@ -120,7 +121,7 @@ describe('the last chapter gives the worker and the freight distinct jobs',()=>{
     solution.state.entities=solution.state.entities.filter(e=>!isCrawler(e.kind));
     expect(containmentDone(l,solution.state)).toBe(false);
   });
-  it('38 requires each seam, the sun handover, opening RET2 and the moon lock',()=>{
+  it('38 requires both seams, the sun handover and RET2 even if loose objects disappear',()=>{
     const l=cave('38'),s=new Simulation(l);
     expect(reachable(s).has('38,9')).toBe(false);
     for(let x=16;x<=25;x++)s.state.terrain[12][x]='empty';
@@ -130,14 +131,34 @@ describe('the last chapter gives the worker and the freight distinct jobs',()=>{
     for(let y=25;y<=29;y++)s.state.terrain[y][45]='empty';
     expect(reachable(s).has('39,28')).toBe(true);
     expect(reachable(s).has('22,35')).toBe(false);
-    s.state.terrain[34][22]='empty';expect(reachable(s).has('22,35')).toBe(false);
+    // Even a player returning to the upper workings cannot descend the
+    // cargo shafts: their entrance closes whenever their floor opens.
+    for(const g of l.mechanisms!.gates)if(['BAY','PARK','FALL','RET1'].includes(g.id))
+      s.state.terrain[g.y][g.x]=g.open?'wall':'empty';
+    expect(reachable(s).has('22,35')).toBe(false);
     s.state.terrain[33][25]='empty';expect(reachable(s).has('22,35')).toBe(true);
     for(const lever of l.mechanisms!.levers){
       expect(replayWithout(l,(_s,x,y,snap)=>snap&&x===lever.x&&y===lever.y).state.status).not.toBe('won');
     }
-    const result=solve(l);expect(result.state.passages!.doors).toEqual(['sun-lock','moon-lock']);
+    const result=solve(l);expect(result.state.passages!.doors).toEqual(['sun-lock']);
     expect(result.state.mining!.pits.P2.spawned).toBe(1);
     expect(containmentDone(l,result.state)).toBe(true);
+  });
+  it('38 transfers the load from the first district and permits a two-stage repair at the exit',()=>{
+    const l=cave('38'),rock=new Simulation(l).entityAt(23,30)!.id;
+    for(const [route,parked] of [[l.route,false],[routesFour['38'].park,true]] as const){
+      const game=new Simulation(l),shoves:string[]=[];
+      for(const frame of solve({...l,route}).inputs){
+        for(const e of game.step(frame))if(e.type==='push')shoves.push(e.x+','+e.y);
+      }
+      expect(shoves).toEqual(parked?['23,30']:['23,33','22,34']);
+      expect(game.entityAt(parked?24:21,parked?31:34)?.id).toBe(rock);
+      expect(game.state.status).toBe('won');
+    }
+    const blocked=solve({...l,route:l.route.split('; walk 24 33')[0]+'; walk 24 33'},0,false);
+    expect(blocked.entityAt(23,33)?.id).toBe(rock);
+    expect(blocked.terrainAt(23,34)).toBe('earth');
+    expect(blocked.state.open).toBe(true);
   });
   it('39 needs the released harvest, while the two upper pushes are optional',()=>{
     const l=cave('39'),s=new Simulation(l);

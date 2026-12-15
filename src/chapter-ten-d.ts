@@ -6,22 +6,29 @@ const make=(id:string,c:CaveDesign,quota:number,timeSeconds:number,name:string,h
   hint,solution:hint,english:{name:enName,subtitle:'The Heart of the Mountain',hint:enHint},route,rulesVersion:MAGIC_RULES_VERSION,...(m?{mechanisms:m}:{})
 });
 
-// Two rocks share one runway. The left shaft consumes one in the rune;
-// the second must reach the separately controlled drop over the crystal crawler.
+// The first product is the bearing for the lower runway. The second
+// boulder crosses the rune shaft upstairs and drops to the left of it.
 const c93=new CaveDesign(24,16).rect(1,1,22,14,'X');
-c93.rect(6,4,16,4,' ').set(9,4,'R').set(12,4,'R').set(10,4,'P')
-  .rect(6,5,6,6,' ').set(6,7,'#').rect(6,8,6,10,'.')
-  .rect(7,10,12,10,'.').rect(10,5,10,10,'.')
-  .rect(16,5,16,8,' ').rect(14,9,21,9,' ').set(18,9,'C')
-  .rect(21,4,21,12,'.').rect(17,4,21,4,'.')
-  .rect(3,12,21,12,'.').rect(12,10,12,12,'.').set(3,12,'E');
-const m93:MechanismDefinition={dispensers:[],gates:[{id:'shot',label:'B',x:16,y:5,open:false}],levers:[
-  {id:'shot-control',label:'B',x:14,y:3,gates:['shot'],dispensers:[],view:{x:13,y:2,width:10,height:9}}
+c93.rect(3,4,21,4,' ').set(9,4,'R').set(12,4,'R').set(10,4,'P')
+  .rect(6,5,6,6,' ').set(6,7,'#').set(6,8,'.').set(6,9,'.')
+  .rect(4,5,4,8,' ').rect(3,5,3,8,'.').set(5,8,' ')
+  .set(7,8,' ').rect(7,9,16,9,' ').rect(17,9,21,9).rect(10,5,10,8,'.')
+  .rect(16,11,16,12,' ').rect(13,12,21,12,' ').set(16,12,'C')
+  .rect(21,4,21,12,'.').set(21,13,'E');
+const m93:MechanismDefinition={dispensers:[],gates:[{id:'shot',label:'B',x:16,y:10,open:false}],levers:[
+  {id:'shot-control',label:'B',x:14,y:8,gates:['shot'],dispensers:[],view:{x:13,y:7,width:10,height:7}}
 ]};
+const outlet='walk 10 9; walk 6 9; snap up; walk 10 4';
+const rune='move left; move left; move left';
+const overShaft='walk 21 4; walk 13 4; move left; move left; move left; move left; move left; move left; move left; move left';
+const bearing='walk 3 8; move right; move right; wait 2; walk 6 9';
+const crystal='move right; move right; move right; move right; move right; move right; move right; move right; move right; walk 14 9; strike crystal-crawler up; walk 21 12; harvest 13 12 9 1; walk 21 13';
 const l93=make('93',c93,4,120,'Der letzte Förderstein',
-  'Zwei Felsen, zwei Aufgaben: Bereite links den Auslass vor und schiebe einen Fels zur Rune. Der zweite gehört über den Kristallkäfer. Stelle ihn auf B und löse den Abwurf erst, wenn der Käfer darunter entlangläuft. Beide Erträge werden gebraucht.',
-  'The Last Supply Rock','Two rocks have two jobs. Clear the outlet on the left before feeding the rune. Place the other rock on B above the crystal crawler, then time the release. You need both yields.',
-  'walk 10 10; walk 7 10; walk 6 10; walk 6 9; snap up; walk 10 4; move left; move left; move left; walk 11 4; move right; move right; move right; move right; walk 14 4; strike crystal-crawler up; walk 21 9; harvest 14 9 8 1; walk 6 10; harvest 6 8 1 3; walk 3 12',m93);
+  'Räume den Auslass unter der Rune frei. Der erste Smaragd ist ein Lager für den zweiten Fels. Wie weit musst du ihn oben über den Schacht schieben, damit du ihn unten von links erreichst?',
+  'The Last Supply Rock','Clear the rune outlet. The first emerald is a bearing for the second rock. How far past the shaft must you push that rock to reach it from the left below?',
+  [outlet,rune,overShaft,bearing,crystal].join('; '),m93);
+l93.lookouts=[{at:{x:3,y:8},room:{x:2,y:3,width:10,height:8}},{at:{x:7,y:4},room:{x:2,y:3,width:12,height:8}}];
+l93.solution='Den Auslass seitlich räumen, den ersten Fels zur Rune schieben und den Smaragd liegen lassen. Den zweiten von rechts ohne Pause über den Schacht in den linken Fallschacht schieben. Von links über den Smaragd rollen lassen. Erst jetzt den Smaragd nehmen und den Stein auf B schieben. Auf Weiß zielen und unten den Diamanten holen.';
 l93.magic={groups:[{id:'A',label:'A',durationTicks:400,tiles:[{x:6,y:7}]}]};
 
 const c100=new CaveDesign(27,20).rect(1,1,25,18,'X');
@@ -60,7 +67,7 @@ l100.lookouts=[
   {at:{x:20,y:15},room:m100.levers[2].view!},
   {at:{x:11,y:5},room:{x:3,y:1,width:11,height:11}}
 ];
-l93.parTicks=106;l100.parTicks=163;
+l93.parTicks=123;l100.parTicks=163;
 
 export const HEART_CAVES_D:LevelDefinition[]=[l93,l100];
 export const HEART_ALTERNATES_D:Record<string,Record<string,string>>={

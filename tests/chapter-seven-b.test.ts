@@ -131,7 +131,7 @@ describe('67 · the three bay airlocks',()=>{
   });
 });
 
-describe('68 · two bores or a siding',()=>{
+describe('68 · the worker chooses a second face',()=>{
   const level=cave('68');
   it('cannot cross the first seam or snap any load from either accessible approach with the pit idle',()=>{
     const idle=stage(level,'walk 7 5; snap right; wait 130');
@@ -145,9 +145,22 @@ describe('68 · two bores or a siding',()=>{
     expect(idle.state.roots!.colonies[0].awakeAt).toBeUndefined();
     expect(idle.state.points).toBe(0);
   });
-  it('sends the real worker through one or both walls and cuts off the old tunnel even when its hatches reopen',()=>{
+  it('the straight bore cannot reach the deep diamond, even from the far turning loop',()=>{
+    const rush=stage(level,'use right; clear 8 5; wait 16; walk 10 10; walk 8 10; walk 13 10; snap right');
+    expect(rush.terrainAt(14,10)).toBe('bedrock');
+    const deep=rush.entityAt(15,10)!;
+    expect(canHarvest(rush,reach(rush),deep)).toBe(false);
+    expect(canHarvest(rush,reach(rush,{x:20,y:12}),deep)).toBe(false);
+    expect(rush.state.points).toBe(2);
+    const oldRush=new Simulation(level);
+    for(const frame of solve(level).inputs.slice(12))oldRush.step(frame);
+    expect(oldRush.state.points).toBeLessThan(level.quota);
+    expect(oldRush.state.status).not.toBe('won');
+  });
+  it('sends the real worker to two different second bores and cuts off the old tunnel even when its hatches reopen',()=>{
     const diverted=trace(level,level.route),released=trace(level,ROOT_ALTERNATES_B['68'].upperReturn);
-    expect(diverted.events.filter(e=>e.type==='bore').map(key)).toEqual(['8,5']);
+    expect(diverted.events.filter(e=>e.type==='bore').map(key)).toEqual(['8,5','14,10']);
+    expect(diverted.events.filter(e=>e.type==='diamond').map(key)).toEqual(['15,10']);
     expect(diverted.s.terrainAt(16,5)).toBe('bedrock');
     expect(diverted.s.state.roots!.colonies[0].awakeAt).toBeUndefined();
     expect(diverted.steps.filter(p=>key(p)==='8,5')).toHaveLength(2);

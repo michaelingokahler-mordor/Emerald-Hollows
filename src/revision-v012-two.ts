@@ -47,6 +47,9 @@ function patrol(l:LevelDefinition) {
 }
 
 export function reviseTwo(original:LevelDefinition):LevelDefinition {
+  if(original.id==='18') return {...original,
+    hint:'Hältst du Rechts beim Schieben, gelangt der Fels über den ersten Schacht hinweg. So bleibt die direkte Verbindung frei. Der Außenweg hat dafür eine eigene Diamantader. Welche Funde brauchst du auf dem Heimweg noch?',
+    english:{...original.english!,hint:'Hold Right to push the boulder past the first shaft and keep the direct link clear. The outer path has a diamond seam of its own. Which gems will you still need on the way home?'}};
   if (!['11','12','13','15','16','17','19','20'].includes(original.id)) return original;
   const l=structuredClone(original);
   if(l.id==='16') { patrol(l); return l; }
@@ -60,13 +63,14 @@ export function reviseTwo(original:LevelDefinition):LevelDefinition {
     b.rect(3,2,30,6,'X').rect(15,7,28,7,'.');
     b.rect(18,3,18,10,' ').rect(22,4,22,10,' ').set(18,3,'v').set(22,10,'^');
     b.rect(14,5,15,7,'.').set(14,6,' '); // protected observation bay before F
+    b.set(13,15,'.').rect(20,5,20,6,'.').set(20,5,'D');
     const [f,g]=m.gates;
     f.x=16; f.y=7; g.y=23;
     b.set(34,20,'.').set(34,23,'#');
     m.levers[0]={id:'F-lever',label:'F',x:15,y:5,gates:['F','G'],dispensers:[],view:{x:13,y:2,width:11,height:10}};
-    l.route='harvest 2 11 12 13; walk 14 5; use right; walk 15 7; cross right 13; harvest 21 11 13 13; walk 34 24';
-    describe(l,'In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Öffne F und quere die zwei Spuren, wenn zwischen den Käfern Platz ist. Sammle jenseits der Querung bis zur Quote.',
-      'The bay before F overlooks both patrols. While F is closed you can watch as many circuits as you like. Open F and cross the two tracks when you see a gap. Finish collecting on the far side.');
+    l.route='harvest 2 11 12 13; walk 14 5; use right; walk 15 7; cross right 5; walk 20 5; walk 20 7; cross right 8; quota 21 11 13 13; walk 34 24';
+    describe(l,'In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Zwischen den Spuren liegt ein Diamant. Wenn du ihn holst, prüfe die zweite Spur beim Zurückkommen neu.',
+      'The bay before F overlooks both patrols. While F is closed you can watch as many circuits as you like. A diamond lies between the tracks. If you take it, check the second track again on your way back.');
   }
   if(l.id==='13'){
     b.set(10,6,'X').set(11,6,'X').rect(9,8,11,8,'.').set(14,10,'X');

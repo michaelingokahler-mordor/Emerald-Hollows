@@ -39,14 +39,14 @@
     "ban": "push",
     "outcome": "search limit",
     "examined": 15000,
-    "discovered": 21138
+    "discovered": 21510
   },
   {
     "id": "60",
     "ban": "sluice",
     "outcome": "search limit",
     "examined": 15000,
-    "discovered": 20822
+    "discovered": 20816
   },
   {
     "id": "58",

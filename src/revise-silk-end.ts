@@ -58,7 +58,8 @@ function barrierReturn(level:LevelDefinition,map:CaveDesign) {
   ];
   level.hint='G1 lässt den ersten Arbeiter bohren. Du kannst auch P1 im Süden einsetzen. Dort öffnet G2 deinen Nachstieg und das Spinnengehege zugleich. Hinter der Sonnenwache liegt die Hauptader. B führt heim zur Mondtür, doch ein Fels versperrt den einzigen Zugang. Hol seinen grünen Stützkristall von rechts, früh oder erst mit dem Mondschlüssel. Schieb den gefallenen Fels nach links in die Nische und steig zu B auf.';
   level.english!.hint='G1 releases the first worker. You can also use P1 in the south. There G2 opens both your way down and the spider pen. The main vein lies beyond the sun guard. B leads home to the moon door, but a rock blocks the only approach. Take its green support crystal from the right, either early or after fetching the moon key. Push the fallen rock left into the recess and climb to B.';
-  level.route=level.route.replace('key moon-50; walk 6 4','key moon-50; walk 36 29; snap left; wait 1; move left; walk 6 4');
+  // Let the spider pass the junction. G3 can stay in its initial position.
+  level.route=level.route.replace('walk 35 23; use left; ','walk 35 23; wait 2; ').replace('key moon-50; walk 6 4','key moon-50; walk 36 29; snap left; wait 1; move left; walk 6 4');
 }
 
 export function reviseSilkEnd(base:LevelDefinition):LevelDefinition {
@@ -66,7 +67,10 @@ export function reviseSilkEnd(base:LevelDefinition):LevelDefinition {
   const level=structuredClone(base);
   const map=new CaveDesign(level.width,level.height,level);
   if(level.id==='48')haulage(level,map);
-  if(level.id==='49')moonNursery(level,map);
+  if(level.id==='49'){
+    moonNursery(level,map);
+    level.route=level.route.replace('walk 39 16; use up; ','');
+  }
   if(level.id==='50')barrierReturn(level,map);
   level.solution=level.hint;
   level.map=map.map(level.mechanisms);

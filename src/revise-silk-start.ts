@@ -34,13 +34,15 @@ export function reviseSilkStart(level: LevelDefinition): LevelDefinition {
       write(2, 4, 'M.P');
       write(12, 10, '#');
       write(8, 11, 'D..M...D');
+      write(21, 6, 'D');
+      write(21, 7, '.');
       mechanisms = {
         ...mechanisms!,
         gates: [...mechanisms!.gates, {id:'SHELF', label:'G1', x:12, y:10, open:false}],
         levers: mechanisms!.levers.map(lever => lever.id === 'G1' ? {...lever, gates:[...lever.gates, 'SHELF']} : lever),
       };
-      hint = 'G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.';
-      englishHint = 'G1 opens the outer loop, the feeding gate and the ore shelf below the beetle track. You have 15 seconds to free a beetle with the pickaxe and a direction. It stays stunned for three seconds. You can also keep mining on the outer loop while the cocoon matures.';
+      hint = 'G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Über seiner Bahn steckt ein Diamant in der Decke. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.';
+      englishHint = 'G1 opens the outer loop, the feeding gate and the ore shelf below the beetle track. You have 15 seconds to free a beetle with the pickaxe and a direction. It stays stunned for three seconds. Look for a diamond in the ceiling above its path. You can also keep mining on the outer loop while the cocoon matures.';
       break;
     }
     case '43':
@@ -69,8 +71,8 @@ export function reviseSilkStart(level: LevelDefinition): LevelDefinition {
         gates: [...mechanisms!.gates, {id:'GALLERY', label:'G2', x:37, y:18, open:false}],
         levers: [...mechanisms!.levers, {id:'G2', label:'G2', x:26, y:3, gates:['GALLERY'], dispensers:[]}],
       };
-      hint = 'Wähle zwei der drei Adern. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.';
-      englishHint = 'Choose two of the three veins. G2 in the northern diamond cleft opens the outer shaft of the lower rock gallery. This return lets you skip the open web field altogether. With G2 closed, the way home from the gallery runs through the eastern field. Work on the gallery rock supports from the side.';
+      hint = 'Im offenen Netzfeld kannst du dicht an der Spinne vorbei zur Quote kommen. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.';
+      englishHint = 'The open web field lets you reach the quota by slipping past the spider. G2 in the northern diamond cleft opens the outer shaft of the lower rock gallery. This return lets you skip the open web field altogether. With G2 closed, the way home from the gallery runs through the eastern field. Work on the gallery rock supports from the side.';
   }
   return {...level, mechanisms, silk, lookouts, map:rows.map(row => row.join('')), route, hint, solution:hint, english:{...level.english!, hint:englishHint}};
 }

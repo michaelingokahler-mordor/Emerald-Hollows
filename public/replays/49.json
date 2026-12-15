@@ -560,29 +560,6 @@
       "direction": "right"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "up",
-      "snap": true
-    },
-    {},
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
       "direction": "up"
     },
     {
@@ -748,7 +725,13 @@
       "direction": "down"
     },
     {
+      "direction": "right"
+    },
+    {
       "direction": "down"
+    },
+    {
+      "direction": "left"
     },
     {
       "toggleTool": true
@@ -1320,5 +1303,5 @@
       "direction": "down"
     }
   ],
-  "expectedHash": "7c4c1253"
+  "expectedHash": "1ccde4e5"
 }

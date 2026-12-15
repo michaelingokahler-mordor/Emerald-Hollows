@@ -601,39 +601,22 @@
       "direction": "right"
     },
     {
-      "direction": "down"
+      "direction": "up"
     },
     {
-      "direction": "right"
+      "direction": "up"
     },
     {
-      "direction": "right"
+      "direction": "up"
     },
     {
-      "direction": "up",
-      "snap": true
-    },
-    {},
-    {
-      "direction": "left"
+      "direction": "up"
     },
     {
       "direction": "left"
     },
     {
       "direction": "left"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
     },
     {
       "toggleTool": true
@@ -642,8 +625,38 @@
       "direction": "right",
       "snap": true
     },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
     {
-      "direction": "down"
+      "direction": "right"
     },
     {
       "direction": "down"
@@ -657,40 +670,18 @@
     {
       "direction": "left"
     },
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "down"
+    },
+    {
+      "direction": "left"
+    },
     {},
     {
       "toggleTool": true
@@ -1486,5 +1477,5 @@
       "direction": "down"
     }
   ],
-  "expectedHash": "e5d515ee"
+  "expectedHash": "35d8005b"
 }

@@ -59,7 +59,16 @@ export function reviseOne(l: LevelDefinition): LevelDefinition {
     case '02': return {...l, lookouts:[{at:{x:9,y:5},room:{x:7,y:3,width:6,height:10}}]};
     case '03': return reviseWorkshop(l);
     case '04': return reviseGallery(l);
-    case '05': return {...l, lookouts:[{at:{x:12,y:6},room:{x:9,y:4,width:8,height:8}}]};
+    case '05': {
+      const b=new CaveDesign(l.width,l.height,l);
+      b.set(16,6,'.').set(15,7,'.').set(16,8,'D').set(16,9,'X');
+      b.set(24,3,'.').set(21,15,'E');
+      return {...l,map:b.map(),route:l.route.replace('walk 16 6','walk 16 8').replace('walk 24 3','walk 21 15'),
+        lookouts:[{at:{x:12,y:6},room:{x:9,y:4,width:9,height:8}},{at:{x:15,y:6},room:{x:9,y:4,width:9,height:8}}],
+        hint:'Der erste Diamant liegt unten an der Kurve. Beobachte von oben, auf welcher Seite der Käfer abbiegt. Blau hält sich rechts, Lila links. Ein Schimmer kündigt den Wechsel an.',
+        solution:'Über der Abzweigung den Fels rechts auslösen oder eine Lücke abwarten. Bei der ersten Ader hinunter und wieder hinauf, dann mit den drei übrigen Diamanten zum unteren Ausgang.',
+        english:{...l.english!,hint:'The first diamond lies on the bend below. Watch which way the beetle turns from the upper gallery. Blue keeps right, purple keeps left. A shimmer warns of the change.'}};
+    }
     case '06': {
       const b = new CaveDesign(l.width, l.height, l);
       b.set(20, 11, '.').set(10, 8, '.').set(9, 8, 'D');
@@ -70,6 +79,16 @@ export function reviseOne(l: LevelDefinition): LevelDefinition {
         english:{...l.english!,hint:'Push the rock across the entrance when the beetle is at the top of the alcove. Retreat left to the recess. As the beetle pulses red, reach for the diamond there. The masonry breaks after six seconds. Two more diamonds lie beyond it.'}};
     }
     case '07': return {...l, lookouts:[{at:{x:16,y:5},room:{x:6,y:3,width:19,height:10}}]};
+    case '08': {
+      const b=new CaveDesign(l.width,l.height,l);
+      // The lower eastern vein faces back into the hill. Leave a shelf above it.
+      b.rect(24,14,30,18,'.').set(26,19,'.').set(27,19,'.');
+      for(let y=14;y<=17;y++)b.set(26,y,y%2?'D':'M').set(27,y,'R').set(25,y,y===14||y%2?'.':' ');
+      return {...l,map:b.map(),
+        hint:'Im Westen ist rechts Platz zum Ausweichen. Schau dir unten im Osthang die Erdrippen noch einmal an. Auf welcher Seite kann der nächste Fels abrollen?',
+        solution:'Die Westader von rechts abbauen. Im Osten zuerst von links an die untere Schicht gehen. Am Absatz die oberen vier Funde nachrutschen lassen und von unten greifen. Über den unteren Gang zum Ostrand.',
+        english:{...l.english!,hint:'In the west, there is room to escape on the right. Check the ribs of earth again low on the eastern slope. Which way can the next rock roll?'}};
+    }
     case '09': {
       const b = new CaveDesign(l.width, l.height, l);
       b.set(13, 9, '.').rect(16, 12, 19, 12);
@@ -78,7 +97,11 @@ export function reviseOne(l: LevelDefinition): LevelDefinition {
         solution:'Von (13,8) R1 nach rechts auslösen, sobald der Fels den weißen Käfer treffen wird. Unter dem Bedienplatz hinabsteigen, den entstandenen Diamanten aus dem unteren Arenaweg nehmen und durch den neuen Querstollen zu den beiden Smaragden und zum Ausgang gehen.',
         english:{...l.english!,hint:'R1 holds a single rock. Watch the colour at the landing spot. Use Dig and a direction to release the rock so it hits the white beetle. Descend below your post into the arena. From the fallen diamond, the lower passage leads past both emeralds to the exit.'}};
     }
-    case '10': return {...l, lookouts:[{at:{x:26,y:8},room:{x:24,y:4,width:12,height:8}}]};
+    case '10': return {...l,
+      hint:'Denke an den Diamanten oben links. Am Riegel kannst du die Wache einsperren oder von oben treffen. Wie weit kommst du durch den unteren Bogen, solange die Wache noch pulsiert?',
+      solution:'Nach dem zweiten Schub in den unteren Bogen abbiegen. Der Riegel hält die Wache auch vor der Explosion zurück. Alternativ in Deckung warten oder oben abwerfen und den gelandeten Fels wegschieben.',
+      english:{...l.english!,hint:'Remember the upper left diamond. At the barrier, trap the guard or hit it from above. How far can you get around the lower bend while the guard is still pulsing?'},
+      lookouts:[{at:{x:26,y:8},room:{x:24,y:4,width:12,height:8}}]};
     default: return l;
   }
 }

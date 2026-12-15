@@ -4,7 +4,7 @@ import type {LevelDefinition, PassageDefinition} from './core/types';
 
 const sunIntro = 'walk 2 3; walk 2 2; walk 4 2; strike key-first right; key key-first';
 const ringKey = 'walk 26 29; walk 26 27; walk 23 27; strike key-link left; key key-link';
-const patrolKey = 'walk 8 29; walk 8 27; walk 10 27; strike key-hunt right; key key-hunt';
+const patrolKey = 'walk 10 17; strike key-hunt right; key key-hunt';
 const moonBelow = 'walk 36 28; walk 36 26; walk 40 26; strike key-exit right; key key-exit';
 const lift = 'walk 54 26; use left; walk 54 5';
 const frontPush = 'walk 20 20; move right; move right';
@@ -25,7 +25,7 @@ const discover = 'walk 16 17; use down; walk 20 17; move right';
 export const chapterThreeV012Routes: Record<string, Record<string, string>> = {
   '21': {
     main: `${sunIntro}; ${ringKey}; walk 21 15; move left; quota 4 6 36 24; walk 20 14`,
-    westFirst: `${sunIntro}; harvest 4 6 13 17; ${ringKey}; walk 21 15; move left; quota 4 6 36 24; walk 20 14`,
+    westFirst: `${sunIntro}; walk 3 6; harvest 4 6 13 17; ${ringKey}; walk 21 15; move left; quota 4 6 36 24; walk 20 14`,
   },
   '22': {
     main: `${westernDrifts}; walk 8 2; walk 12 2; ${acrossA}; ${easternDrifts}; ${westernPocket}; walk 4 7`,
@@ -38,14 +38,15 @@ export const chapterThreeV012Routes: Record<string, Record<string, string>> = {
   },
   '25': {
     main: `${eastSeam}; walk 9 3`,
-    discovery: `${eastSeam}; ${discover}; walk 9 3`,
+    discovery: `walk 4 13; move down; walk 22 6; move up; ${discover}; harvest 13 5 5 5; walk 9 3`,
   },
   '26': {
     main: `walk 5 11; move right; harvest 14 12 6 1; walk 14 12; move left; walk 5 11; walk 4 8; ${shaft}; walk 14 6`,
     upperFirst: `${shaft}; harvest 3 3 9 2; walk 14 6`,
   },
   '27': {
-    main: `walk 13 14; ${patrolKey}; walk 22 20; until 24 15 crawler; move right; move right; walk 25 18; walk 29 18; walk 29 21; move down; walk 4 3`,
+    main: `${patrolKey}; walk 13 8; walk 22 10; cross right 4; move right; move right; walk 29 11; move down; walk 4 3`,
+    outer: `${patrolKey}; walk 22 10; cross right 4; snap right; walk 25 10; walk 25 13; walk 29 13; move up; walk 4 3`,
   },
   '28': {
     main: `harvest 4 3 47 13; walk 27 19; use left; ${moonBelow}; harvest 4 22 49 16; ${lift}`,
@@ -96,10 +97,12 @@ export function reviseThree(original: LevelDefinition): LevelDefinition {
     restoreSeam(l,b,9,1,16,5);
     l.keyCarriers=l.keyCarriers!.filter(k=>k.id!=='key-second');
     p.doors=p.doors.filter(d=>d.id!=='door-second');
-    b.set(3,2,'.').set(20,14,'E');
-    l.lookouts=[{at:{x:21,y:15},room:{x:15,y:12,width:12,height:7}}];
-    describe(l,'Die erste Sonne öffnet den Zugang zum Ring. Den zweiten Träger findest du hinter dem unteren Außenbogen. Sein Schlüssel öffnet die Querung zur Ausgangsnische. Welche Seitenadern nimmst du schon auf dem langen Hinweg mit?',
-      'The first sun opens the ring entrance. A second carrier patrols beyond the lower outer bend. Its key opens the cross-passage and the exit alcove. Which side seams will you take on the long outward trip?');
+    b.set(3,2,'.').set(20,14,'E').rect(3,4,3,6);
+    p.doors.push({id:'door-west',seal:'sun',x:3,y:5});
+    l.lookouts=[{at:{x:3,y:3},room:{x:1,y:1,width:10,height:7}}];
+    l.lookouts.push({at:{x:21,y:15},room:{x:15,y:12,width:12,height:7}});
+    describe(l,'Zwei Eingänge in den Ring, aber nur eine Sonne am Start. Unten beginnt die Westader, rechts liegt der Zugang zum Ostarm. Schau dir vor dem zweiten Aufschließen die Nische über der Ringmitte an.',
+      'Two entrances to the ring, but only one sun at the start. Go down for the western vein or right for the eastern arm. Before using the second key, check the alcove above the centre of the ring.');
     break;
   case '22':
     b=newGalleries(36,25);
@@ -149,11 +152,12 @@ export function reviseThree(original: LevelDefinition): LevelDefinition {
     m.levers=[{id:'DW-switch',label:'DW',x:16,y:18,gates:['DW'],dispensers:[]}];
     p.secret={x:21,y:17,branch:'twisted-dwarves',available:false};
     p.views=[{x:8,y:4,width:12,height:8}];
-    l.lookouts=[{at:{x:9,y:5},room:{x:8,y:3,width:11,height:8}},{at:{x:17,y:9},room:{x:11,y:3,width:13,height:10}}];
+    l.lookouts=[{at:{x:9,y:5},room:{x:8,y:3,width:11,height:8}},{at:{x:17,y:9},room:{x:11,y:3,width:13,height:10}},
+      {at:{x:20,y:17},room:{x:13,y:3,width:11,height:16}}];
     ore(b,'D',13,6,13,8,17,5); ore(b,'M',10,8,7,11,19,11,21,9);
     l.quota=10;
-    describe(l,'Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. DW öffnet ein Vorzimmer mit versiegeltem Zwergeneingang. Mit der Beute geht es durch B und A nach Hause.',
-      'The bright eastern seam lies behind steel beside the start. After A you see it again from the south. B leads into the seam. DW opens an antechamber with a sealed dwarf entrance. Carry the ore home through B and A.');
+    describe(l,'Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. Aus dem Vorzimmer hinter DW siehst du beide Enden von B und die Rückseite der Ader. Der Zwergeneingang bleibt versiegelt. Mit der Beute geht es durch B und A nach Hause.',
+      'The bright eastern seam lies behind steel beside the start. After A you see it again from the south. B leads into the seam. The room beyond DW overlooks both ends of B and the back of the seam. The dwarf entrance remains sealed. Carry the ore home through B and A.');
     break;
   case '26':
     b=newGalleries(23,17);
@@ -171,19 +175,28 @@ export function reviseThree(original: LevelDefinition): LevelDefinition {
       'Look down from the support to the arrival at A. Before the fall, A reaches two diamonds. The boulder clears the exit and lands on the portal. If the pocket is buried, the upper bend holds enough replacement ore.');
     break;
   case '27':
-    restoreSeam(l,b,32,21,43,29);
-    l.keyCarriers=l.keyCarriers!.filter(k=>k.id==='key-hunt');
-    p.doors=p.doors.filter(d=>d.id==='door-hunt');
-    p.portals=[]; pair(p,'A',29,22,7,3);
-    m.gates=[]; m.levers=[];
-    b.set(4,4,'X').rect(4,3,7,3,'.').set(4,3,'E').set(7,3,' ').set(29,22,' ');
-    b.set(15,8,'.').set(13,24,'.').set(25,20,'X');
-    l.lookouts=[{at:{x:22,y:20},room:{x:20,y:14,width:12,height:10}}];
-    ore(b,'D',25,18,27,18,29,19,29,21);
-    // Ore elsewhere cannot make the exit reachable through the sealed arrival alcove.
-    l.quota=18;
-    describe(l,'Der Sonnenträger bewacht den Zugang zur Patrouille. Öffne seine Tür dauerhaft. Hinter der Querung liegt eine Diamantnische mit A am Ende. A bringt dich zum Ausgang, während der Käfer außen weiterläuft.',
-      'The sun carrier guards access to the patrol. Its lock stays open. Cross to the diamond alcove and reach A at the far end. A takes you to the exit while the crawler continues around the outside.');
+    b=newGalleries(36,22);
+    // Keep the carrier below the approach. Only the sun door opens onto
+    // the patrol, and a single rock can cut the direct path to A.
+    corridor(b,8,19,8,17,11,17);
+    b.set(11,16,'R').set(11,18,' ').rect(9,19,13,19,' ');
+    corridor(b,10,17,10,10,22,10);
+    corridor(b,13,10,13,8);
+    b.set(10,10,'P').set(13,9,'M').set(13,8,'M');
+    l.keyCarriers=[{id:'key-hunt',seal:'sun',x:10,y:19,direction:'right'}];
+    p.doors=[{id:'door-hunt',seal:'sun',x:23,y:10}];
+    b.set(23,10,'.').rect(24,4,33,4,' ').rect(24,15,33,15,' ')
+      .rect(24,4,24,15,' ').rect(33,4,33,15,' ').set(24,4,'>');
+    corridor(b,25,10,29,10,29,13,25,13,25,10);
+    b.set(26,10,'D').set(27,10,'D').set(27,9,'R')
+      .set(27,13,'D').set(28,13,'M').set(25,14,'.');
+    b.rect(4,3,7,3,'.').set(4,3,'E').set(7,3,' ').set(29,12,' ');
+    pair(p,'A',29,12,7,3);
+    p.views=[{x:21,y:6,width:13,height:11}];
+    l.lookouts=[{at:{x:22,y:10},room:p.views[0]},{at:{x:26,y:10},room:p.views[0]}];
+    l.quota=8;
+    describe(l,'Die Sonnentür öffnet den Laufweg der Wache zu deinem Stollen. Zwei Smaragde im Nordwesten und die beiden Diamanten rechts der Tür reichen. Unter dem Fels zählt der Griff. Tritt auf den zweiten Diamanten und geh nach rechts weiter, dann fällt der Fels hinter dir. Nach einem Seitengriff oder bei fehlender Beute führt die untere Bucht an die Rückseite von A.',
+      'The sun door opens your tunnel to the patrol. Two northwestern emeralds and the two diamonds beyond the door are enough. Step onto the second diamond and keep going right to drop the rock behind you. If you grab it from the side or need more ore, the lower bay leads to the back of A.');
     break;
   case '28':
     restoreSeam(l,b,8,6,16,12);

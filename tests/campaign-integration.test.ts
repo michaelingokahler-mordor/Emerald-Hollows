@@ -2,9 +2,13 @@ import {describe,it,expect} from 'vitest';
 import {readFileSync,existsSync} from 'node:fs';
 import {LEVELS} from '../src/levels';
 import {CAMPAIGN,nextLevel,unlockedLevels} from '../src/campaign';
-import {defaultSave,recordWin,serializeSave,parseSave} from '../src/storage';
+import {currentRecord,defaultSave,recordWin,serializeSave,parseSave} from '../src/storage';
 import {checkedReplay} from '../src/core/replay-validation';
-import {runReplay} from '../src/core/simulation';
+import {levelHash,runReplay} from '../src/core/simulation';
+import type {LevelDefinition} from '../src/core/types';
+import {LEGACY_LEVELS} from '../src/legacy-levels';
+import {withPublishedMapRevisions} from '../tools/published-map-revisions';
+import beforeSeven from '../src/levels-before-seven.json';
 import {replayChoices} from '../src/replay-choices';
 
 describe('complete 100-cave campaign integration',()=>{
@@ -29,4 +33,22 @@ describe('complete 100-cave campaign integration',()=>{
   }
   expect(nextLevel('100')).toBeUndefined();expect(nextLevel('unknown')).toBeUndefined();
  });
+});
+
+it('keeps the seven retired maps playable for offline verification and separates their records',()=>{
+  const save=defaultSave();
+  expect(beforeSeven.map(l=>l.id)).toEqual(['27','38','59','60','68','76','90']);
+  for(const old of beforeSeven as LevelDefinition[]){
+    const id=old.id,oldHash=levelHash(old),current=LEVELS.find(l=>l.id===id)!;
+    expect(LEGACY_LEVELS.some(l=>l.id===id&&levelHash(l)===oldHash)).toBe(true);
+    expect(withPublishedMapRevisions({[id]:oldHash})[id]).toBe(levelHash(current));
+    expect(levelHash(current)).not.toBe(oldHash);
+    save.timed[id]={levelHash:oldHash,ticks:100,points:old.quota};
+  }
+  const restored=parseSave(serializeSave(save),true);
+  const unlocked=unlockedLevels(Object.keys(restored.timed));
+  for(const {id} of beforeSeven){
+    expect(currentRecord(restored,id)).toBeUndefined();
+    expect(unlocked.has(nextLevel(id)!)).toBe(true);
+  }
 });

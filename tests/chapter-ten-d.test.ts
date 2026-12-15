@@ -51,18 +51,26 @@ describe('heart material allocation and campaign finale',()=>{
   it('93 cannot trade the reserved shot for another rune emerald or free gems',()=>{
     const l=cave('93'),initial=new Simulation(l);
     expect(initial.state.entities.map(e=>e.kind).sort()).toEqual(['crystal-crawler','rock','rock']);
-    const route='walk 10 10; walk 6 10; walk 6 9; snap up; walk 10 4; move left; move left; move left; walk 12 12; walk 21 12; walk 21 4; walk 13 4; move left; move left; move left; move left; move left; move left; walk 6 10; harvest 6 8 1 3';
-    const allConverted=partial(l,route);
+    const second=l.route.split('; walk 3 8')[0];
+    const bothToRune=second.split('; ').slice(0,-2).join('; ')+'; wait 6; walk 6 9; harvest 6 8 2 2';
+    const allConverted=partial(l,bothToRune);
     expect(allConverted.state.magic?.converted).toBe(2);
     expect(allConverted.state.points).toBe(2);expect(allConverted.state.open).toBe(false);
-    // Both rocks as runes yield 2. A gem used as the shot is consumed, so it
-    // cannot add to the crystal's 3; only one rune + one crystal produces 4.
     expect(l.quota).toBeGreaterThan(3);
   });
-  it('93 loses an uncleared first outlet even after the crystal is harvested',()=>{
-    const l=cave('93');const route=l.route.replace('walk 10 10; walk 7 10; walk 6 10; walk 6 9; snap up; ','').replace('; walk 3 12','');
-    const s=partial(l,route).state;
-    expect(s.magic?.lost).toBe(1);expect(s.points).toBe(3);expect(s.open).toBe(false);
+  it('93 loses the first product at a buried outlet and drops the second rock into an emptied socket',()=>{
+    const l=cave('93');
+    const lost=partial(l,'move left; move left; move left; wait 10');
+    expect(lost.state.magic?.lost).toBe(1);expect(lost.state.open).toBe(false);
+    const roll=l.route.split('; walk 6 9; move right')[0];
+    const supported=partial(l,roll);
+    expect(supported.entityAt(6,9)?.kind).toBe('emerald');
+    expect(supported.entityAt(7,9)?.kind).toBe('rock');
+    const early=partial(l,roll.replace('walk 3 8;', 'walk 6 9; walk 3 8;'));
+    expect(early.state.points).toBe(1);
+    expect(early.entityAt(6,9)?.kind).toBe('rock');
+    expect(early.terrainAt(5,9)).toBe('steel');
+    expect(early.state.open).toBe(false);
   });
   it('100 needs the digger and drained approach even with return-door keys granted',()=>{
     const l=cave('100'),initial=new Simulation(l);

@@ -1,6 +1,6 @@
 // Measured normal-play routes. No human first-play times are included.
 export const V012_TIMES:Record<string,number>={
-  "12": 60,
+  "12": 50,
   "13": 85,
   "15": 155,
   "16": 70,
@@ -11,8 +11,9 @@ export const V012_TIMES:Record<string,number>={
   "22": 35,
   "23": 20,
   "25": 25,
+  "35": 120,
   "26": 10,
-  "27": 35,
+  "27": 20,
   "28": 170,
   "29": 145,
   "30": 270,
@@ -20,9 +21,11 @@ export const V012_TIMES:Record<string,number>={
   "32": 25,
   "33": 60,
   "37": 115,
-  "38": 130,
+  "38": 115,
   "39": 100,
   "03": 10,
+  "05": 15,
+  "08": 35,
   "04": 15,
   "06": 30,
   "09": 10

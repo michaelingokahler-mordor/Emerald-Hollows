@@ -154,7 +154,7 @@
     {
       "id": "84",
       "name": "Zwei Flöze, ein Weg",
-      "hash": "7c8ed0c4",
+      "hash": "eaf6dce6",
       "limit": 210,
       "optimisticConnectionStates": 2,
       "routes": [
@@ -165,7 +165,7 @@
             9,
             9.1
           ],
-          "points": 13,
+          "points": 16,
           "barMoves": {
             "A": 0
           },
@@ -179,19 +179,18 @@
         {
           "name": "mixed",
           "seconds": [
-            9,
-            9.1,
-            9.2
+            7.6,
+            7.7,
+            7.8
           ],
           "points": 12,
           "barMoves": {
-            "A": 1
+            "A": 0
           },
           "keys": [],
           "doors": [],
           "checkpointKinds": [
-            "midpoint",
-            "switch"
+            "midpoint"
           ],
           "server": "confirmed"
         },
@@ -408,16 +407,36 @@
     {
       "id": "88",
       "name": "Die verriegelte Mitte",
-      "hash": "50a5d735",
+      "hash": "261dba8d",
       "limit": 140,
       "optimisticConnectionStates": 6,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            3.9,
-            4,
-            4.1
+            4.1,
+            4.2,
+            4.3
+          ],
+          "points": 3,
+          "barMoves": {
+            "A": 2,
+            "B": 1
+          },
+          "keys": [],
+          "doors": [],
+          "checkpointKinds": [
+            "switch",
+            "midpoint"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "side",
+          "seconds": [
+            4.2,
+            4.3,
+            4.4
           ],
           "points": 3,
           "barMoves": {
@@ -503,16 +522,16 @@
     {
       "id": "90",
       "name": "Das Herz der Anlage",
-      "hash": "bed5a555",
+      "hash": "6fefe582",
       "limit": 230,
       "optimisticConnectionStates": 4,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            13.7,
-            13.7,
-            13.7
+            18.2,
+            18.2,
+            18.2
           ],
           "points": 2,
           "barMoves": {
@@ -522,7 +541,42 @@
           "magic": {
             "groups": {
               "M": {
-                "startedAt": 71
+                "startedAt": 117
+              }
+            },
+            "converted": 2,
+            "lost": 0
+          },
+          "keys": [
+            "key"
+          ],
+          "doors": [
+            "workshop"
+          ],
+          "checkpointKinds": [
+            "switch",
+            "key",
+            "midpoint",
+            "conversion"
+          ],
+          "server": "confirmed"
+        },
+        {
+          "name": "counterweight",
+          "seconds": [
+            18.7,
+            18.7,
+            18.7
+          ],
+          "points": 2,
+          "barMoves": {
+            "A": 1,
+            "B": 1
+          },
+          "magic": {
+            "groups": {
+              "M": {
+                "startedAt": 120
               }
             },
             "converted": 2,

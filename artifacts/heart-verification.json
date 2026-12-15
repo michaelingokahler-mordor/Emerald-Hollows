@@ -69,58 +69,6 @@
           "hash": "afc5882e"
         },
         {
-          "name": "upperMiddle",
-          "phases": [
-            {
-              "offset": 0,
-              "ticks": 38,
-              "seconds": 3.8,
-              "points": 5,
-              "events": {
-                "dig": 16,
-                "diamond": 1,
-                "impact": 2,
-                "emerald": 2,
-                "open": 1,
-                "push": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 1,
-              "ticks": 39,
-              "seconds": 3.9,
-              "points": 5,
-              "events": {
-                "dig": 16,
-                "diamond": 1,
-                "impact": 2,
-                "emerald": 2,
-                "open": 1,
-                "push": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 2,
-              "ticks": 40,
-              "seconds": 4,
-              "points": 5,
-              "events": {
-                "dig": 16,
-                "diamond": 1,
-                "impact": 2,
-                "emerald": 2,
-                "open": 1,
-                "push": 1,
-                "win": 1
-              }
-            }
-          ],
-          "serverChunks": 4,
-          "hash": "afc5882e"
-        },
-        {
           "name": "upperLate",
           "phases": [
             {
@@ -439,58 +387,6 @@
           "hash": "49947b88"
         },
         {
-          "name": "west",
-          "phases": [
-            {
-              "offset": 0,
-              "ticks": 163,
-              "seconds": 16.3,
-              "points": 6,
-              "events": {
-                "dig": 21,
-                "switch": 1,
-                "explode": 1,
-                "impact": 1,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 1,
-              "ticks": 163,
-              "seconds": 16.3,
-              "points": 6,
-              "events": {
-                "dig": 21,
-                "switch": 1,
-                "explode": 1,
-                "impact": 1,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 2,
-              "ticks": 163,
-              "seconds": 16.3,
-              "points": 6,
-              "events": {
-                "dig": 21,
-                "switch": 1,
-                "explode": 1,
-                "impact": 1,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            }
-          ],
-          "serverChunks": 17,
-          "hash": "49947b88"
-        },
-        {
           "name": "east",
           "phases": [
             {
@@ -602,7 +498,7 @@
     {
       "id": "93",
       "name": "Der letzte Förderstein",
-      "hash": "7ab23714",
+      "hash": "67efa2f8",
       "timeLimitSeconds": 120,
       "quota": 4,
       "routes": [
@@ -611,58 +507,58 @@
           "phases": [
             {
               "offset": 0,
-              "ticks": 106,
-              "seconds": 10.6,
+              "ticks": 123,
+              "seconds": 12.3,
               "points": 4,
               "events": {
-                "dig": 34,
-                "push": 7,
+                "dig": 21,
+                "push": 22,
                 "transmute": 2,
-                "impact": 2,
+                "impact": 3,
+                "emerald": 1,
                 "switch": 1,
                 "diamond": 1,
-                "emerald": 1,
                 "open": 1,
                 "win": 1
               }
             },
             {
               "offset": 1,
-              "ticks": 107,
-              "seconds": 10.7,
+              "ticks": 123,
+              "seconds": 12.3,
               "points": 4,
               "events": {
-                "dig": 34,
-                "push": 7,
+                "dig": 21,
+                "push": 22,
                 "transmute": 2,
-                "impact": 2,
+                "impact": 3,
+                "emerald": 1,
                 "switch": 1,
                 "diamond": 1,
-                "emerald": 1,
                 "open": 1,
                 "win": 1
               }
             },
             {
               "offset": 2,
-              "ticks": 108,
-              "seconds": 10.8,
+              "ticks": 123,
+              "seconds": 12.3,
               "points": 4,
               "events": {
-                "dig": 34,
-                "push": 7,
+                "dig": 21,
+                "push": 22,
                 "transmute": 2,
-                "impact": 2,
+                "impact": 3,
+                "emerald": 1,
                 "switch": 1,
                 "diamond": 1,
-                "emerald": 1,
                 "open": 1,
                 "win": 1
               }
             }
           ],
           "serverChunks": 2,
-          "hash": "c737b75e"
+          "hash": "f283d41d"
         }
       ]
     },
@@ -675,61 +571,6 @@
       "routes": [
         {
           "name": "main",
-          "phases": [
-            {
-              "offset": 0,
-              "ticks": 144,
-              "seconds": 14.4,
-              "points": 6,
-              "events": {
-                "explode": 2,
-                "key-drop": 2,
-                "dig": 36,
-                "key": 2,
-                "unlock": 2,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 1,
-              "ticks": 144,
-              "seconds": 14.4,
-              "points": 6,
-              "events": {
-                "explode": 2,
-                "key-drop": 2,
-                "dig": 36,
-                "key": 2,
-                "unlock": 2,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 2,
-              "ticks": 144,
-              "seconds": 14.4,
-              "points": 6,
-              "events": {
-                "explode": 2,
-                "key-drop": 2,
-                "dig": 36,
-                "key": 2,
-                "unlock": 2,
-                "diamond": 2,
-                "open": 1,
-                "win": 1
-              }
-            }
-          ],
-          "serverChunks": 15,
-          "hash": "1c0e31e7"
-        },
-        {
-          "name": "west",
           "phases": [
             {
               "offset": 0,
@@ -1129,6 +970,64 @@
           "hash": "8b20746d"
         },
         {
+          "name": "single",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 180,
+              "seconds": 18,
+              "points": 7,
+              "events": {
+                "switch": 2,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 180,
+              "seconds": 18,
+              "points": 7,
+              "events": {
+                "switch": 2,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 180,
+              "seconds": 18,
+              "points": 7,
+              "events": {
+                "switch": 2,
+                "spawn": 1,
+                "bore": 2,
+                "emerald": 4,
+                "dig": 1,
+                "diamond": 1,
+                "open": 1,
+                "impact": 2,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 18,
+          "hash": "8e3c0673"
+        },
+        {
           "name": "catchPocket",
           "phases": [
             {
@@ -1310,6 +1209,61 @@
           "phases": [
             {
               "offset": 0,
+              "ticks": 152,
+              "seconds": 15.2,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "morph": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 152,
+              "seconds": 15.2,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "morph": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 152,
+              "seconds": 15.2,
+              "points": 5,
+              "events": {
+                "dig": 36,
+                "emerald": 2,
+                "morph": 2,
+                "fusion": 1,
+                "transmute": 1,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 16,
+          "hash": "862a1ca5"
+        },
+        {
+          "name": "immediate",
+          "phases": [
+            {
+              "offset": 0,
               "ticks": 137,
               "seconds": 13.7,
               "points": 5,
@@ -1362,12 +1316,13 @@
           "phases": [
             {
               "offset": 0,
-              "ticks": 185,
-              "seconds": 18.5,
+              "ticks": 200,
+              "seconds": 20,
               "points": 5,
               "events": {
                 "dig": 36,
                 "emerald": 2,
+                "morph": 2,
                 "fusion": 1,
                 "transmute": 1,
                 "diamond": 1,
@@ -1377,12 +1332,13 @@
             },
             {
               "offset": 1,
-              "ticks": 185,
-              "seconds": 18.5,
+              "ticks": 200,
+              "seconds": 20,
               "points": 5,
               "events": {
                 "dig": 36,
                 "emerald": 2,
+                "morph": 2,
                 "fusion": 1,
                 "transmute": 1,
                 "diamond": 1,
@@ -1392,12 +1348,13 @@
             },
             {
               "offset": 2,
-              "ticks": 185,
-              "seconds": 18.5,
+              "ticks": 200,
+              "seconds": 20,
               "points": 5,
               "events": {
                 "dig": 36,
                 "emerald": 2,
+                "morph": 2,
                 "fusion": 1,
                 "transmute": 1,
                 "diamond": 1,
@@ -1406,15 +1363,15 @@
               }
             }
           ],
-          "serverChunks": 19,
-          "hash": "660e8663"
+          "serverChunks": 20,
+          "hash": "963ecb7f"
         }
       ]
     },
     {
       "id": "99",
       "name": "Lass ihn liegen",
-      "hash": "46816e60",
+      "hash": "493ce500",
       "timeLimitSeconds": 60,
       "quota": 6,
       "routes": [
@@ -1423,8 +1380,8 @@
           "phases": [
             {
               "offset": 0,
-              "ticks": 19,
-              "seconds": 1.9,
+              "ticks": 30,
+              "seconds": 3,
               "points": 6,
               "events": {
                 "dig": 5,
@@ -1436,8 +1393,8 @@
             },
             {
               "offset": 1,
-              "ticks": 20,
-              "seconds": 2,
+              "ticks": 31,
+              "seconds": 3.1,
               "points": 6,
               "events": {
                 "dig": 5,
@@ -1449,57 +1406,11 @@
             },
             {
               "offset": 2,
-              "ticks": 21,
-              "seconds": 2.1,
+              "ticks": 32,
+              "seconds": 3.2,
               "points": 6,
               "events": {
                 "dig": 5,
-                "emerald": 3,
-                "diamond": 1,
-                "open": 1,
-                "win": 1
-              }
-            }
-          ],
-          "serverChunks": 2,
-          "hash": "d43012c5"
-        },
-        {
-          "name": "eastFirst",
-          "phases": [
-            {
-              "offset": 0,
-              "ticks": 27,
-              "seconds": 2.7,
-              "points": 6,
-              "events": {
-                "dig": 6,
-                "emerald": 3,
-                "diamond": 1,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 1,
-              "ticks": 28,
-              "seconds": 2.8,
-              "points": 6,
-              "events": {
-                "dig": 6,
-                "emerald": 3,
-                "diamond": 1,
-                "open": 1,
-                "win": 1
-              }
-            },
-            {
-              "offset": 2,
-              "ticks": 29,
-              "seconds": 2.9,
-              "points": 6,
-              "events": {
-                "dig": 6,
                 "emerald": 3,
                 "diamond": 1,
                 "open": 1,
@@ -1508,7 +1419,53 @@
             }
           ],
           "serverChunks": 3,
-          "hash": "ef6e21c0"
+          "hash": "a15b873e"
+        },
+        {
+          "name": "eastFirst",
+          "phases": [
+            {
+              "offset": 0,
+              "ticks": 38,
+              "seconds": 3.8,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 1,
+              "ticks": 39,
+              "seconds": 3.9,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            },
+            {
+              "offset": 2,
+              "ticks": 40,
+              "seconds": 4,
+              "points": 6,
+              "events": {
+                "dig": 6,
+                "emerald": 3,
+                "diamond": 1,
+                "open": 1,
+                "win": 1
+              }
+            }
+          ],
+          "serverChunks": 4,
+          "hash": "7a9d31a8"
         }
       ]
     },

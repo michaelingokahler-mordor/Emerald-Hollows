@@ -1,3 +1,5 @@
+import beforePolish from "./levels-before-polish.json";
+import beforeSeven from "./levels-before-seven.json";
 import websiteFeedback from './levels-website-feedback.json';
 import {CHAPTER_FIVE as originalSilkCaves} from './chapter-five-original';
 import {CAVES_A as originalWestCaves} from './chapter-six-a';
@@ -180,3 +182,7 @@ import initialNineMaps from './chapter-nine-history.json';
 LEGACY_LEVELS.push(...initialNineMaps as LevelDefinition[]);
 // Published GitHub v0.12 maps remain available to queued offline proofs.
 LEGACY_LEVELS.push(...publishedV012 as LevelDefinition[]);
+// Keep the exact pre-redesign definitions for offline proofs queued on 1f39b57.
+LEGACY_LEVELS.push(...beforeSeven as LevelDefinition[]);
+// 05, 08 and 35 are already retained in LEVELS_V011 or publishedV012.
+LEGACY_LEVELS.push(...beforePolish as LevelDefinition[]);

@@ -1,4 +1,4 @@
-import {withPublishedOpeningRevisions} from './published-opening-hash-revision';
+import {withPublishedMapRevisions} from './published-map-revisions';
 import assert from 'node:assert/strict';
 import {readFile, writeFile} from 'node:fs/promises';
 import {verifyChunk} from '../server/worker';
@@ -42,7 +42,7 @@ function verifyOnServer(proof: Replay) {
   assert.equal(run.status, 'confirmed', proof.levelId + ' server verification');
 }
 
-const original = withPublishedOpeningRevisions(JSON.parse(await readFile('tests/fixtures/pre-hydrology-hashes.json', 'utf8')));
+const original = withPublishedMapRevisions(JSON.parse(await readFile('tests/fixtures/pre-hydrology-hashes.json', 'utf8')));
 assert.deepEqual(Object.fromEntries(LEVELS.slice(0,50).map(l => [l.id,levelHash(l)])), original);
 assert.deepEqual(LEVELS.slice(50,60), chapter);
 const write = process.argv.includes('--write');

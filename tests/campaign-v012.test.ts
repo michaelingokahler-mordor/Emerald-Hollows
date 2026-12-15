@@ -12,7 +12,7 @@ import {translate} from '../src/i18n';
 import {verifyChunk} from '../server/worker';
 import previous from './fixtures/replays-v011.json';
 
-const kept=new Set(['01','02','05','11','14','18','24','34','35','36','40']);
+const kept=new Set(['01','02','11','14','18','24','34','36','40']);
 const archived=previous as Record<string,Replay>;
 describe('published campaign, selection and offline history',()=>{
   it('keeps current records only for untouched gameplay revisions and keeps the campaign unlocked',()=>{

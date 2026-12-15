@@ -652,14 +652,14 @@
     },
     {
       "id": "59",
-      "hash": "c2dfb872",
+      "hash": "7da6f650",
       "quota": 19,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 174,
-          "seconds": 17.4,
+          "ticks": 197,
+          "seconds": 19.7,
           "points": 19,
           "checkpoints": [
             "midpoint"
@@ -667,30 +667,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 175
+              "ticks": 198
             },
             {
               "wait": 2,
-              "ticks": 176
+              "ticks": 199
             },
             {
               "wait": 3,
-              "ticks": 177
+              "ticks": 200
             },
             {
               "wait": 4,
-              "ticks": 178
+              "ticks": 201
             },
             {
               "wait": 5,
-              "ticks": 179
+              "ticks": 202
             }
           ]
         },
         {
           "name": "lowerFirst",
-          "ticks": 167,
-          "seconds": 16.7,
+          "ticks": 188,
+          "seconds": 18.8,
           "points": 19,
           "checkpoints": [
             "midpoint"
@@ -698,30 +698,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 168
+              "ticks": 189
             },
             {
               "wait": 2,
-              "ticks": 169
+              "ticks": 190
             },
             {
               "wait": 3,
-              "ticks": 170
+              "ticks": 191
             },
             {
               "wait": 4,
-              "ticks": 171
+              "ticks": 192
             },
             {
               "wait": 5,
-              "ticks": 172
+              "ticks": 193
             }
           ]
         },
         {
           "name": "sideCatch",
-          "ticks": 148,
-          "seconds": 14.8,
+          "ticks": 170,
+          "seconds": 17,
           "points": 19,
           "checkpoints": [
             "midpoint"
@@ -729,23 +729,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 149
+              "ticks": 171
             },
             {
               "wait": 2,
-              "ticks": 150
+              "ticks": 172
             },
             {
               "wait": 3,
-              "ticks": 151
+              "ticks": 173
             },
             {
               "wait": 4,
-              "ticks": 152
+              "ticks": 174
             },
             {
               "wait": 5,
-              "ticks": 153
+              "ticks": 175
             }
           ]
         }
@@ -753,14 +753,14 @@
     },
     {
       "id": "60",
-      "hash": "eb7a28b9",
+      "hash": "c6736d21",
       "quota": 14,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 524,
-          "seconds": 52.4,
+          "ticks": 536,
+          "seconds": 53.6,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -770,30 +770,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 525
+              "ticks": 537
             },
             {
               "wait": 2,
-              "ticks": 526
+              "ticks": 538
             },
             {
               "wait": 3,
-              "ticks": 527
+              "ticks": 539
             },
             {
               "wait": 4,
-              "ticks": 528
+              "ticks": 540
             },
             {
               "wait": 5,
-              "ticks": 529
+              "ticks": 541
             }
           ]
         },
         {
           "name": "earlyDrain",
-          "ticks": 463,
-          "seconds": 46.3,
+          "ticks": 435,
+          "seconds": 43.5,
           "points": 14,
           "checkpoints": [
             "draining",
@@ -803,23 +803,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 464
+              "ticks": 436
             },
             {
               "wait": 2,
-              "ticks": 465
+              "ticks": 437
             },
             {
               "wait": 3,
-              "ticks": 466
+              "ticks": 438
             },
             {
               "wait": 4,
-              "ticks": 467
+              "ticks": 439
             },
             {
               "wait": 5,
-              "ticks": 468
+              "ticks": 440
             }
           ]
         }

@@ -46,13 +46,16 @@ const c84=new CaveDesign(34,24).rect(15,3,18,4).set(16,3,'P').set(18,3,'E')
  .rect(9,6,24,6,' ').rect(10,4,10,5).rect(10,4,16,4).rect(23,4,23,5).rect(18,4,23,4)
  .rect(10,7,10,11).rect(3,11,10,11).rect(3,8,6,11).rect(3,14,11,16).rect(8,11,8,16).rect(3,18,6,21).rect(5,16,5,18)
  .rect(23,7,23,10).rect(20,10,30,12).rect(27,12,30,19).rect(20,18,27,21).rect(20,14,20,18).rect(20,14,23,14).rect(23,12,23,14)
- .set(3,8,'D').set(6,10,'M').set(10,15,'D').set(3,20,'D').set(6,21,'M')
+ // The west diamond supports a load in the crosscut. Its bottom landing
+ // closes the vertical approach but leaves the west stair beside it clear.
+ .rect(9,7,9,11).rect(10,8,23,8).set(10,8,'R').set(10,9,'D')
+ .set(3,8,'D').set(9,7,'M').set(10,15,'D').set(3,20,'D').set(6,21,'M')
  .set(21,10,'D').set(26,11,'D').set(29,15,'D').set(21,20,'D').set(23,21,'M').set(25,20,'M')
  .set(30,13,'R').set(26,10,'R').set(16,4,'M').set(17,4,'M');
-const west84='harvest 2 7 10 15',east84='harvest 20 9 11 13';
+const west84='walk 9 9; snap right; harvest 2 7 10 15',east84='harvest 20 9 11 13';
 const l84=cave('84',c84,12,210,'Zwei Flöze, ein Weg','Two Seams, One Way',
- 'A verbindet den Knoten mit dem Westen oder Osten. Westlich liegen verzweigte Taschen, östlich ein Geröllhang. Jeder Bezirk reicht zusammen mit den zwei Startsmaragden; du darfst auch wechseln.',
- 'A connects the hub to either district. The west has branching pockets, the east a scree slope. Either district plus the two starting emeralds meets the quota; mixed routes work too.',
+ 'A wählt den Zugang. Der Diamant links unter der Schiene trägt eine Last. Wo landet sie, wenn du den Stein von der Westtreppe aus nimmst? Schau am oberen Absatz nach einem Querweg zum Osthang.',
+ 'A selects the entrance. The diamond below the western rail supports a load. Where does it land if you take the gem from the west stair? Look for a crosscut to the eastern slope on the upper landing.',
  [bar('A',22,6,3,9)],[handle('fork',16,2,'A')],
  'harvest 15 4 3 1; '+west84+'; walk 18 3');
 
@@ -89,13 +92,14 @@ const l86=cave('86',c86,9,200,'Die wandernde Wache','The Moving Guard',
 const c88=new CaveDesign(22,17).rect(3,4,6,4).rect(5,4,5,6).set(3,4,'P')
  .rect(4,7,16,7,' ').rect(5,8,5,10).rect(5,10,12,10).rect(11,11,11,12)
  .rect(10,13,18,13,' ').rect(11,14,16,14).rect(16,8,16,14).rect(16,4,16,6).set(16,4,'E')
- .rect(14,8,14,14).rect(14,8,16,8).set(14,14,'D').rect(5,10,5,12).set(5,12,'M').rect(10,13,18,13,' ');
+ .rect(14,8,14,14).rect(14,8,16,8).set(12,10,'X').rect(13,10,13,12).set(14,9,'R').set(14,10,'D').set(15,11,'.').set(15,12,'.').rect(5,10,5,12).set(5,12,'M').rect(10,13,18,13,' ');
 const l88=cave('88',c88,3,140,'Die verriegelte Mitte','The Locked Centre',
- 'Stelle A vom Eingang aus um. In der Werkstatt erreichst du B; dahinter führt die Rückschleife zum zweiten A-Hebel. Erst dort stellst du A zurück. Der Diamant liegt auf dieser Schleife.',
- 'Switch A from the entrance. The workshop gives access to B, whose passage leads to the second A handle. Reset A from that side. The diamond is on the return loop.',
+ 'A gibt den Weg zu B frei. Am zweiten A-Hebel trägt der Diamant einen Fels. Nimmst du ihn von Westen, fällt der Fels auf den linken Bedienplatz. Wo erreichst du den Hebel dann noch?',
+ 'A opens the way to B. The diamond at the second A handle supports a rock. Take it from the west and the rock lands on the left operating spot. Where else can you reach the handle?',
  [bar('A',4,7,3,14),bar('B',10,13,3,16)],
  [handle('start',4,3,'A'),handle('middle',10,9,'B'),handle('finish',15,10,'A')],
- 'walk 4 4; use up; walk 10 10; use up; walk 14 14; walk 14 10; use right; walk 16 4');
+ 'walk 4 4; use up; walk 10 10; use up; walk 14 14; walk 14 10; use right; move down; move right; walk 16 4');
+l88.lookouts=[{at:{x:14,y:11},room:{x:10,y:6,width:9,height:10}}];
 
 const c89=new CaveDesign(27,22).rect(15,4,19,4).set(16,4,'P').rect(16,4,16,7)
  .rect(19,4,19,7).rect(7,8,20,8,' ').set(6,8,' ')
@@ -134,18 +138,25 @@ const c90=new CaveDesign(32,23).rect(3,5,7,7).set(3,6,'P').rect(7,7,7,11)
  .rect(10,8,10,11,' ').rect(13,5,14,5,' ').set(13,5,'R').set(14,5,'R')
  .rect(13,6,17,6,' ').rect(13,7,14,8,' ').rect(13,10,14,11,' ')
  .set(13,9,'#').set(14,9,'#');
-const m90:MechanismDefinition={gates:[],dispensers:[{id:'trap',label:'F',x:10,y:7,stock:1}],levers:[
- {id:'fall',label:'F',x:5,y:5,gates:[],dispensers:['trap'],view:{x:3,y:4,width:25,height:10}},
+// The one shot opens the counterweight hatch as well. The weight
+// fouls B first, then rides A. One extra push decides which shaft it takes.
+c90.rect(7,3,15,3).rect(7,3,7,5).rect(15,3,15,5)
+  .set(16,3,'R').set(16,5,' ').rect(18,6,19,11,' ')
+  .rect(19,13,19,18,'#').rect(18,13,18,18).set(18,18,'E');
+const m90:MechanismDefinition={gates:[{id:'counter',label:'F',x:16,y:4,open:false}],dispensers:[{id:'trap',label:'F',x:10,y:7,stock:1}],levers:[
+ {id:'fall',label:'F',x:5,y:5,gates:['counter'],dispensers:['trap'],view:{x:3,y:2,width:18,height:12}},
  handle('route',5,7,'A'),handle('production',10,16,'B')]};
+const start90='walk 5 6; strike key up; key key; walk 7 3; walk 15 3; walk 15 6; move right; move right';
+const release90='walk 11 16; use left; until 13 12 emerald; harvest 13 12 2 1; walk 5 6; use down';
 const l90=cave('90',c90,2,230,'Das Herz der Anlage','The Heart of the Works',
- 'Beobachte den Schlüsselträger auf der Schiene und löse F passend aus. Der Schlüssel öffnet die Werkstür unten. B gibt zwei Felsen zur Umwandlung frei. Ihre Smaragde landen auf As Fahrbahn. Berge beide, bevor A den Ausgang öffnet. As Ausgangslage sperrt zugleich den Werkzugang.',
- 'Watch the key carrier on the rail and time F. The key opens the workshop door below. B releases two rocks into the magic wall. Their emeralds land on A’s rail. Recover both before A opens the exit. A’s exit position also blocks workshop access.',
+ 'F lässt neben dem Fels für den Schlüsselträger ein Gegengewicht auf Bs Schiene fallen. Schiebe es von oben nach rechts auf A. Hinter der Sonnentür löst B zwei Felsen. Ihre Smaragde liegen auf As Fahrbahn. Wenn A weicht, wo landet dann dein Gegengewicht? Vom Nachbarschacht aus kannst du nachschieben.',
+ 'F drops a rock on the key carrier and a counterweight on B’s rail. Approach from above and push it right onto A. Beyond the sun door B releases two rocks. Their emeralds land on A’s track. Where will the counterweight fall when A moves? You can reach it from the other shaft.',
  [bar('A',18,12,9,6),bar('B',13,6,2,16)],[],
- 'walk 5 6; strike key up; key key; walk 11 16; use left; until 13 12 emerald; harvest 13 12 2 1; walk 5 6; use down; walk 19 18',
+ start90+'; move right; '+release90+'; walk 18 5; walk 18 18',
  {mechanisms:m90,passages:{keys:[],doors:[{id:'workshop',seal:'sun',x:7,y:14}],portals:[]},keyCarriers:[{id:'key',seal:'sun',x:16,y:12,direction:'left'}],
  magic:{groups:[{id:'M',label:'M',durationTicks:200,tiles:[{x:13,y:9},{x:14,y:9}]}]}});
 
-for(const [l,ticks] of [[l81,25],[l82,36],[l83,52],[l84,89],[l85,122],[l86,62],[l87,82],[l88,39],[l89,85],[l90,137]] as const)l.parTicks=ticks;
+for(const [l,ticks] of [[l81,25],[l82,36],[l83,52],[l84,89],[l85,122],[l86,62],[l87,82],[l88,41],[l89,85],[l90,182]] as const)l.parTicks=ticks;
 export const CHAPTER_NINE:LevelDefinition[]=[l81,l82,l83,l84,l85,l86,l87,l88,l89,l90];
 for(const l of CHAPTER_NINE){
  l.lookouts=[];
@@ -160,6 +171,7 @@ for(const l of CHAPTER_NINE){
  }
 }
 export const NINE_ALTERNATES:Record<string,Record<string,string>>={
+ '90':{counterweight:start90+'; wait 5; '+release90+'; walk 19 5; walk 19 12; move left; walk 18 18'},
  '82':{recovery:'walk 9 6; move left; walk 14 9; walk 7 8; snap up; move right; wait 3; walk 6 3; use up; walk 3 10; walk 2 12'},
  '86':{observe:'walk 9 13; harvest 6 10 10 6; walk 3 3'},
  '87':{lower:'walk 9 14; walk 7 10; use up; walk 4 4; use up; walk 5 4; use up; until 10 14 emerald; walk 9 14; snap right; walk 10 17; snap up; snap up; harvest 10 14 2 5; walk 3 3'},
@@ -167,5 +179,6 @@ export const NINE_ALTERNATES:Record<string,Record<string,string>>={
  '81':{pocket:'walk 2 9; '+l81.route},
  '83':{early:'walk 4 4; use up; walk 11 12; harvest 7 9 4 2; walk 16 6'},
  '89':{recovery:'walk 16 6; use left; walk 6 8; walk 7 6; snap right; wait 2; walk 8 3; snap right; harvest 2 4 5 14; walk 6 18; walk 9 8; move left; move left; wait 2; walk 16 6; use left; walk 19 12',quickRepair:'walk 16 6; use left; walk 6 8; walk 8 7; snap up; move down; move right; wait 2; move left; move left; wait 2; walk 8 3; snap right; harvest 2 4 5 14; walk 16 6; use left; walk 19 12'},
- '84':{mixed:'harvest 15 4 3 1; harvest 2 7 6 6; walk 16 3; use up; harvest 20 9 8 4; walk 18 3',east:'harvest 15 4 3 1; walk 16 3; use up; '+east84+'; walk 18 3'},
+ '88':{side:'walk 4 4; use up; walk 10 10; use up; walk 13 10; snap right; walk 13 12; walk 14 12; walk 15 12; walk 16 10; use left; walk 16 4'},
+ '84':{mixed:'harvest 15 4 3 1; walk 9 9; snap right; walk 21 10; walk 25 11; snap right; walk 9 8; walk 9 7; walk 18 3',east:'harvest 15 4 3 1; walk 16 3; use up; '+east84+'; walk 18 3'},
 };

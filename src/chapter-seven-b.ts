@@ -33,15 +33,18 @@ bays.set(5,9,'W').set(6,9,'.').set(6,10,'P').rect(7,9,14,9,' ')
   .rect(11,10,11,24,'.').rect(7,24,11,24,'.').set(9,24,'M').set(8,24,'M').set(7,24,'M')
   .rect(14,10,14,15,'.').rect(14,15,24,15,'.').rect(24,16,24,25,'.').rect(21,25,24,25,'.').set(24,18,'D').set(21,25,'D')
   .rect(4,5,20,5,'.').set(4,5,'M').set(19,5,'M').set(20,5,'E');
-const lockXs=[8,11,14];
+// The eastern ascent can be opened only from below, beyond the last bend.
+bays.rect(24,25,26,25).rect(26,5,26,25).rect(21,5,26,5);
+const lockXs=[8,11,14,26];
 for(const x of lockXs)bays.set(x,7,' ');
 const airlock=(x:number)=>'walk '+x+' 7; use left; walk '+x+' 5';
 const firstBay='walk 6 9; walk 3 17; '+airlock(8)+'; walk 4 5; walk 19 5; walk 20 5';
 const middleBay='walk 6 9; walk 7 24; '+airlock(11)+'; walk 4 5; walk 19 5; walk 20 5';
+const eastLift='walk 6 9; walk 21 25; '+airlock(26)+'; walk 20 5';
 const deepBay='walk 6 9; walk 7 24; walk 21 25; '+airlock(14)+'; walk 20 5';
-const c67=cave('67','Noch eine Bucht','Drei Sackgassen am selben Wurzelgang.',
-  'Am Erdfeld vor dem Kern beginnt dein Vorsprung. Der Westdiamant und beide äußeren Smaragde reichen aus. Weiter innen liegen drei Smaragde in der mittleren Bucht und zwei Diamanten ganz im Osten. Beobachte auf dem Rückweg die Spitze an der Mündung. In jeder Schleuse schließt der Hebel die Tür hinter dir und öffnet die Rücklaufgalerie.',
-  {name:'One More Bay',subtitle:'Three dead ends on one root passage.',hint:'Dig the plug beside the bud to start your lead. The western diamond and both outer emeralds cover the quota. The middle bay holds three emeralds, the deep eastern bay two diamonds. Watch the tip at the mouth as you return. Each airlock switch closes the door behind you and opens the return gallery.'},
+const c67=cave('67','Noch eine Bucht','Drei Buchten und ein versteckter Aufstieg.',
+  'Der Westdiamant und beide äußeren Smaragde reichen aus. An den drei Mündungen wächst die Wurzel. Hinter den beiden Ostdiamanten liegt eine eigene Schleuse. Wie viel Zeit bleibt für die mittlere Bucht?',
+  {name:'One More Bay',subtitle:'Three bays and a hidden ascent.',hint:'The western diamond and both outer emeralds are enough. The root is spreading past the three mouths. Beyond the two eastern diamonds is a separate airlock. How much time can you spare for the middle bay?'},
   bays,5,55,35,firstBay,{mechanisms:{gates:lockXs.flatMap((x,i)=>[gate('I'+(i+1),x,8,true),gate('O'+(i+1),x,6,false)]),
     levers:lockXs.map((x,i)=>lever('L'+(i+1),x-1,7,['I'+(i+1),'O'+(i+1)])),dispensers:[]}});
 
@@ -50,17 +53,20 @@ const c67=cave('67','Noch eine Bucht','Drei Sackgassen am selben Wurzelgang.',
 const drill=new CaveDesign(23,16);
 drill.rect(3,2,4,2,'.').rect(3,2,3,9,'.').rect(3,9,7,9,'.').rect(7,5,7,9,'.')
   .rect(5,5,16,5,' ').set(8,5,'H').set(16,5,'H').set(17,5,'W')
-  .rect(10,6,10,10,'.').rect(8,10,12,10,'.').set(8,10,'M').rect(11,11,11,12,'.').set(11,12,'D').set(12,10,'M')
-  .rect(12,2,12,4,'.').rect(6,2,18,2,'.').rect(18,3,18,4,'.').set(17,4,'.')
+  .rect(10,6,10,10).rect(8,10,13,10).set(8,10,'M').set(12,10,'M')
+  .rect(12,2,12,4).rect(6,2,18,2).rect(18,3,18,4).set(17,4,'.')
   .set(5,2,'E').set(3,7,'P').set(16,6,' ')
-  .rect(14,7,14,13,' ').rect(14,13,20,13,' ').rect(20,9,20,13,' ').rect(16,9,20,9,' ').rect(16,8,16,9,' ');
+  // The straight worker can never drill the deep seam from behind.
+  // Leave a full wall between the two turning loops at x=18.
+  .rect(14,7,14,13,' ').set(14,10,'H').set(15,10,'D').rect(14,12,17,13,' ')
+  .rect(19,11,20,13,' ').rect(20,9,20,10,' ').rect(16,9,20,9,' ').set(16,8,' ');
 const startWorker='walk 3 7; use right; clear 8 5; wait 16';
-const siding='walk 6 9; use up; '+startWorker+'; walk 10 10; harvest 8 10 5 3; walk 7 5; walk 3 2; walk 5 2';
+const siding='walk 6 9; use up; '+startWorker+'; walk 10 10; walk 8 10; clear 14 10; walk 12 10; walk 14 10; snap right; walk 7 5; walk 3 2; walk 5 2';
 const upperReturn=startWorker+'; walk 10 10; harvest 8 10 1 1; harvest 12 10 1 1; walk 12 2; walk 13 2; use up; until 17 5 diamond; walk 17 4; snap down; walk 5 2';
 const c68=cave('68','Der voreilige Bohrer','Ein Bernsteinkäfer zwischen zwei Flözen.',
-  'Mit B rufst du den Bernsteinkäfer. Nur er kann die erste Wand bohren. Stelle Z auf das Nebengleis, wenn du das tiefe Flöz durch den ersten Stollen zurücktragen willst. Lässt du den Käfer geradeaus, öffnet er auch den Wurzelgang. Schließe K am oberen Umgang, sobald er in die Kehre abgetaucht ist. Lass die Erddecke über dem Kern stehen, bis du den Diamanten von oben bergen kannst.',
-  {name:'The Impatient Borer',subtitle:'An amber beetle between two seams.',hint:'B calls the amber beetle. Only it can bore the first wall. Set Z to divert it if you want to carry the lower seam back through its tunnel. Left on course, the beetle also opens the root passage. Shut K from the upper gallery once the beetle has entered the bend. Leave the earth cap above the bud intact until you can dig down and claim its diamond.'},
-  drill,5,89,60,siding,{mechanisms:{gates:[gate('F',15,5,true),gate('Y',14,6,false),gate('K1',16,7,true),gate('H1',12,4,true),gate('B1',7,6,true),gate('B2',10,6,true)],dispensers:[],levers:[
+  'B ruft den einzigen Bohrer. Welche Wand soll er nach dem ersten Durchbruch öffnen? Mit Z lenkst du ihn zum tiefen Diamanten. Geradeaus weckt er die Wurzel. Schließe dann K vom oberen Umgang, sobald der Käfer in der Kehre ist. Lass die Erde über dem Kern stehen, bis du von oben einen Diamanten bergen kannst.',
+  {name:'The Impatient Borer',subtitle:'An amber beetle between two seams.',hint:'B calls the only borer. Which wall should it open after the first breach? Z diverts it to the deep diamond. Straight ahead it wakes the root. In that case, shut K from the upper gallery once the beetle enters the bend. Leave the earth above the bud intact until you can collect a diamond from above.'},
+  drill,5,93,60,siding,{mechanisms:{gates:[gate('F',15,5,true),gate('Y',14,6,false),gate('K1',16,7,true),gate('H1',12,4,true),gate('B1',7,6,true),gate('B2',10,6,true)],dispensers:[],levers:[
     {...lever('B',4,7),pits:['A']},lever('Z',6,8,['F','Y']),lever('K',13,1,['K1','H1','B1','B2'])]},
     mining:{pits:[{id:'A',label:'A',x:4,y:5,direction:'right',delay:1,interval:0,maxAlive:1,stock:1,active:false}]}});
 
@@ -104,6 +110,6 @@ const c70=cave('70','Die Wurzelbrücke','Die westliche Spitze trägt den östlic
 
 export const ROOT_CAVES_B:LevelDefinition[]=[c66,c67,c68,c69,c70];
 export const ROOT_ALTERNATES_B:Record<string,Record<string,string>>={
-  '66':{farBank,rushFarBank},'67':{middleBay,deepBay},'68':{upperReturn},'69':{fullSeam:eyeFull},
+  '66':{farBank,rushFarBank},'67':{middleBay,deepBay,eastLift},'68':{upperReturn},'69':{fullSeam:eyeFull},
   '70':{earlyPump:prepareBridge+'; '+eastPump+'; '+pushBridge+'; walk 15 16; '+eastOre}
 };

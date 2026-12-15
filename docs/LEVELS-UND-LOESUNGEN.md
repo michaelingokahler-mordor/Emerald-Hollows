@@ -200,31 +200,31 @@ walk 20 12
 
 ## 05 – Der Schieferkrabbler
 
-Ein berechenbarer Gegner. 28 × 18 Felder, Quote 12, 10 Sekunden, Schwierigkeit 3/3.
+Ein berechenbarer Gegner. 28 × 18 Felder, Quote 12, 15 Sekunden, Schwierigkeit 3/3.
 
-Beobachte die Verzweigung aus der sicheren oberen Galerie. Blau folgt rechts, Lila links. Nach wiederholten gleichen Runden kündigt ein Schimmer den Wechsel an. Der Felsabwurf bleibt eine Möglichkeit, den Weg zu sichern.
+Über der Abzweigung den Fels rechts auslösen oder eine Lücke abwarten. Bei der ersten Ader hinunter und wieder hinauf, dann mit den drei übrigen Diamanten zum unteren Ausgang.
 
-Hinweis: Beobachte die Verzweigung aus der sicheren oberen Galerie. Blau folgt rechts, Lila links. Nach wiederholten gleichen Runden kündigt ein Schimmer den Wechsel an. Der Felsabwurf bleibt eine Möglichkeit, den Weg zu sichern.
+Hinweis: Der erste Diamant liegt unten an der Kurve. Beobachte von oben, auf welcher Seite der Käfer abbiegt. Blau hält sich rechts, Lila links. Ein Schimmer kündigt den Wechsel an.
 
-Geprüfter Durchlauf: 47 Takte / 4.7 Sekunden, 12 Kristallpunkte, 17 Wertungspunkte. Replay: public/replays/05.json.
+Geprüfter Durchlauf: 62 Takte / 6.2 Sekunden, 12 Kristallpunkte, 17 Wertungspunkte. Replay: public/replays/05.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXX....EXXX
+XXXXXXXXXXXXXXXXXXXX.....XXX
 XXXXXXXXXXXXXXXXXXXX.....XXX
 XXXXXXXXXXXXXRXXXXXX.....XXX
-XXP.............D.D.D.D..XXX
-XX.....RXXXXX·XXXXXXXXXX.XXX
-XX......XXXXX···XXXXXXXX.XXX
+XXP...............D.D.D..XXX
+XX.....RXXXXX·X.XXXXXXXX.XXX
+XX......XXXXX···DXXXXXXX.XXX
 XX......XX···^X·XXXXXXXX.XXX
 XX.XXX..XXXXX···XXXXX.....XX
 XX.XXX..XXXXXXXXXXXXX.....XX
 XX......XXXXXXXXXXXXX.....XX
 XX......XXXXXXXXXXXXX.....XX
 XX......XXXXXXXXXXXXX.....XX
-XXXXXXXXXXXXXXXXXXXXX.....XX
+XXXXXXXXXXXXXXXXXXXXXE....XX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -251,12 +251,12 @@ Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 ```text
 walk 12 6
 strike crawler right
-walk 16 6
+walk 16 8
 walk 18 6
 walk 20 6
 walk 22 6
 walk 24 6
-walk 24 3
+walk 21 15
 ```
 
 ## 06 – Sechs Sekunden bis zum Durchbruch
@@ -397,13 +397,13 @@ walk 6 12
 
 ## 08 – Die schweren Adern
 
-Jeder Fund verändert den Hang. 36 × 25 Felder, Quote 40, 30 Sekunden, Schwierigkeit 3/3.
+Jeder Fund verändert den Hang. 36 × 25 Felder, Quote 40, 35 Sekunden, Schwierigkeit 3/3.
 
-Links der Edelsteinsäulen stehen schwere Felsstapel; rechts ist Platz zum Ausweichen. Kleine Erdrippen halten die Edelsteine anfangs fest. Baue von der freien Seite aus ab und beobachte nach jedem Fund die Auflagen darüber. Entfernte Edelsteine geben die Rollbahn der Felsen frei. Halte dich nicht unter ihnen auf. Unten patrouillieren zwei Käfer.
+Die Westader von rechts abbauen. Im Osten zuerst von links an die untere Schicht gehen. Am Absatz die oberen vier Funde nachrutschen lassen und von unten greifen. Über den unteren Gang zum Ostrand.
 
-Hinweis: Links der Edelsteinsäulen stehen schwere Felsstapel; rechts ist Platz zum Ausweichen. Kleine Erdrippen halten die Edelsteine anfangs fest. Baue von der freien Seite aus ab und beobachte nach jedem Fund die Auflagen darüber. Entfernte Edelsteine geben die Rollbahn der Felsen frei. Halte dich nicht unter ihnen auf. Unten patrouillieren zwei Käfer.
+Hinweis: Im Westen ist rechts Platz zum Ausweichen. Schau dir unten im Osthang die Erdrippen noch einmal an. Auf welcher Seite kann der nächste Fels abrollen?
 
-Geprüfter Durchlauf: 109 Takte / 10.9 Sekunden, 40 Kristallpunkte, 45 Wertungspunkte. Replay: public/replays/08.json.
+Geprüfter Durchlauf: 117 Takte / 11.7 Sekunden, 40 Kristallpunkte, 40 Wertungspunkte. Replay: public/replays/08.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -420,12 +420,12 @@ XXX.XXXX....RM·····X....RM·····XX.XX
 XXX.XXXX....RD.····X....RD.····XX.XX
 XXX.XXXX....RM·····X....RM·····XX.XX
 XXX.XXXX....RD.····X....RD.····XX.XX
-XXX.XXXX....RM·····X....RM·····XX.XX
-XXX.XXXX....RD.····X....RD.····XX.XX
-XXX.XXXX....RM·····X....RM·····XX.XX
-XXX.XXXX....RD.····X....RD.····XX.XX
-XXX.XXXX......·····X......·····XX.XX
-XXX.XXXX......·····X......·····XX.XX
+XXX.XXXX....RM·····X......MR...XX.XX
+XXX.XXXX....RD.····X......DR...XX.XX
+XXX.XXXX....RM·····X.....·MR...XX.XX
+XXX.XXXX....RD.····X......DR...XX.XX
+XXX.XXXX......·····X...........XX.XX
+XXX.XXXX......·····X........···XX.XX
 XXX.XXXX......····<X......····<XX.XX
 XXX...............................XX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -538,9 +538,9 @@ walk 20 16
 
 Am Ende der alten Mine. 40 × 26 Felder, Quote 33, 50 Sekunden, Schwierigkeit 3/3.
 
-Die enge Bucht wird zur Sprengfalle: Schiebe den Riegel, wenn der Käfer oben ist, und ziehe dich vor dem roten Pulsieren zurück. Alternativ nutze den oberen Felsabwurf. Hinter der Wache liegen drei notwendige Diamanten. Ein zusätzlicher Diamant liegt in der oberen linken Kammer. Er gehört zur erhöhten Quote; die drei Diamanten hinter der Wache bleiben nötig.
+Nach dem zweiten Schub in den unteren Bogen abbiegen. Der Riegel hält die Wache auch vor der Explosion zurück. Alternativ in Deckung warten oder oben abwerfen und den gelandeten Fels wegschieben.
 
-Hinweis: Die enge Bucht wird zur Sprengfalle: Schiebe den Riegel, wenn der Käfer oben ist, und ziehe dich vor dem roten Pulsieren zurück. Alternativ nutze den oberen Felsabwurf. Hinter der Wache liegen drei notwendige Diamanten. Ein zusätzlicher Diamant liegt in der oberen linken Kammer. Er gehört zur erhöhten Quote; die drei Diamanten hinter der Wache bleiben nötig.
+Hinweis: Denke an den Diamanten oben links. Am Riegel kannst du die Wache einsperren oder von oben treffen. Wie weit kommst du durch den unteren Bogen, solange die Wache noch pulsiert?
 
 Geprüfter Durchlauf: 217 Takte / 21.7 Sekunden, 33 Kristallpunkte, 38 Wertungspunkte. Replay: public/replays/10.json.
 
@@ -729,13 +729,13 @@ walk 3 19
 
 ## 12 – Die zweite Runde
 
-Beobachten, verbinden, sammeln. 36 × 26 Felder, Quote 22, 60 Sekunden, Schwierigkeit 2/3.
+Beobachten, verbinden, sammeln. 36 × 26 Felder, Quote 22, 50 Sekunden, Schwierigkeit 2/3.
 
-In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Öffne F und quere die zwei Spuren, wenn zwischen den Käfern Platz ist. Sammle jenseits der Querung bis zur Quote.
+In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Zwischen den Spuren liegt ein Diamant. Wenn du ihn holst, prüfe die zweite Spur beim Zurückkommen neu.
 
-Hinweis: In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Öffne F und quere die zwei Spuren, wenn zwischen den Käfern Platz ist. Sammle jenseits der Querung bis zur Quote.
+Hinweis: In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Zwischen den Spuren liegt ein Diamant. Wenn du ihn holst, prüfe die zweite Spur beim Zurückkommen neu.
 
-Geprüfter Durchlauf: 201 Takte / 20.1 Sekunden, 31 Kristallpunkte, 31 Wertungspunkte. Replay: public/replays/12.json.
+Geprüfter Durchlauf: 167 Takte / 16.7 Sekunden, 25 Kristallpunkte, 25 Wertungspunkte. Replay: public/replays/12.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -743,8 +743,8 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXvXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXX·XXX·XXXXXXXXXXXXX
-XXXXXXXXXXXXXX.#XX·XXX·XXXXXXXXXXXXX
-XXXXXXXXXXXXXX·.XX·XXX·XXXXXXXXXXXXX
+XXXXXXXXXXXXXX.#XX·XDX·XXXXXXXXXXXXX
+XXXXXXXXXXXXXX·.XX·X.X·XXXXXXXXXXXXX
 XXXP............#.·...·........XXXXX
 XXX.XXXXXXXXXXXXXX·XXX·XXXXXXX.XXXXX
 XXX.XXXXXXXXXXXXXX·XXX·XXXXXXX.XXXXX
@@ -753,7 +753,7 @@ XXR...........XXXXXXX.....D......RXX
 XX.M.........MXXXXXXXM....X.....M.XX
 XX.X....M....XXXXXXXXX.....M....X.XX
 XX......X.....XXXXXXX......X......XX
-XX..XXXXXXX..DXXXXXXXM.XXXXXXXX...XX
+XX..XXXXXXX...XXXXXXXM.XXXXXXXX...XX
 XX...M......MXXXXXXXXX.M......M...XX
 XX...X......X.XXXXXXX..XD..........X
 XXM.....M.....XXXXXXX...X..M.....M.X
@@ -823,8 +823,11 @@ harvest 2 11 12 13
 walk 14 5
 use right
 walk 15 7
-cross right 13
-harvest 21 11 13 13
+cross right 5
+walk 20 5
+walk 20 7
+cross right 8
+quota 21 11 13 13
 walk 34 24
 ```
 
@@ -1549,7 +1552,7 @@ Verändere den Weg zurück. 48 × 38 Felder, Quote 38, 135 Sekunden, Schwierigke
 
 Ein geschobener Fels fällt erst in einem Takt ohne weiteren Schub. Halte Rechts, um ihn über den ersten Schacht bis in den zweiten zu schieben: Der kurze Rückweg bleibt frei. Fällt er in den ersten Schacht, bleibt der längere Diamantweg außen offen. Am östlichen Fels zuerst die Ablage von unten freigraben. Hinter ihm öffnet A/B/E den Rückweg und schließt den oberen Zugang.
 
-Hinweis: Ein geschobener Fels fällt erst in einem Takt ohne weiteren Schub. Halte Rechts, um ihn über den ersten Schacht bis in den zweiten zu schieben: Der kurze Rückweg bleibt frei. Fällt er in den ersten Schacht, bleibt der längere Diamantweg außen offen. Am östlichen Fels zuerst die Ablage von unten freigraben. Hinter ihm öffnet A/B/E den Rückweg und schließt den oberen Zugang.
+Hinweis: Hältst du Rechts beim Schieben, gelangt der Fels über den ersten Schacht hinweg. So bleibt die direkte Verbindung frei. Der Außenweg hat dafür eine eigene Diamantader. Welche Funde brauchst du auf dem Heimweg noch?
 
 Geprüfter Durchlauf: 418 Takte / 41.8 Sekunden, 52 Kristallpunkte, 52 Wertungspunkte. Replay: public/replays/18.json.
 
@@ -1927,9 +1930,9 @@ walk 40 4
 
 Die Torhallen. 44 × 32 Felder, Quote 48, 130 Sekunden, Schwierigkeit 2/3.
 
-Die erste Sonne öffnet den Zugang zum Ring. Den zweiten Träger findest du hinter dem unteren Außenbogen. Sein Schlüssel öffnet die Querung zur Ausgangsnische. Welche Seitenadern nimmst du schon auf dem langen Hinweg mit?
+Zwei Eingänge in den Ring, aber nur eine Sonne am Start. Unten beginnt die Westader, rechts liegt der Zugang zum Ostarm. Schau dir vor dem zweiten Aufschließen die Nische über der Ringmitte an.
 
-Hinweis: Die erste Sonne öffnet den Zugang zum Ring. Den zweiten Träger findest du hinter dem unteren Außenbogen. Sein Schlüssel öffnet die Querung zur Ausgangsnische. Welche Seitenadern nimmst du schon auf dem langen Hinweg mit?
+Hinweis: Zwei Eingänge in den Ring, aber nur eine Sonne am Start. Unten beginnt die Westader, rechts liegt der Zugang zum Ostarm. Schau dir vor dem zweiten Aufschließen die Nische über der Ringmitte an.
 
 Geprüfter Durchlauf: 468 Takte / 46.8 Sekunden, 51 Kristallpunkte, 61 Wertungspunkte. Replay: public/replays/21.json.
 
@@ -1938,9 +1941,9 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXRXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XX......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XX.P.·X...............XXXXXXXXXXXXXXXXXXXXXX
-XXXXX···XXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX
-XXXX..M..M..M...M........M...M...M...XXXXXXX
+XXX.X···XXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX
+XXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX
+XXX...M..M..M...M........M...M...M...XXXXXXX
 XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX
 XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX
 XXXX...M..M..M..XXXXX.XXX..M..M..M...XXXXXXX
@@ -2011,6 +2014,12 @@ Schlüsselträger:
       "seal": "sun",
       "x": 20,
       "y": 15
+    },
+    {
+      "id": "door-west",
+      "seal": "sun",
+      "x": 3,
+      "y": 5
     }
   ],
   "portals": []
@@ -2408,9 +2417,9 @@ walk 27 3
 
 Die Torhallen. 28 × 20 Felder, Quote 10, 25 Sekunden, Schwierigkeit 3/3.
 
-Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. DW öffnet ein Vorzimmer mit versiegeltem Zwergeneingang. Mit der Beute geht es durch B und A nach Hause.
+Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. Aus dem Vorzimmer hinter DW siehst du beide Enden von B und die Rückseite der Ader. Der Zwergeneingang bleibt versiegelt. Mit der Beute geht es durch B und A nach Hause.
 
-Hinweis: Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. DW öffnet ein Vorzimmer mit versiegeltem Zwergeneingang. Mit der Beute geht es durch B und A nach Hause.
+Hinweis: Die helle Ostader liegt hinter der Stahlwand neben dem Start. Nach A siehst du sie von ihrer Südseite wieder. B führt in die Ader. Aus dem Vorzimmer hinter DW siehst du beide Enden von B und die Rückseite der Ader. Der Zwergeneingang bleibt versiegelt. Mit der Beute geht es durch B und A nach Hause.
 
 Geprüfter Durchlauf: 99 Takte / 9.9 Sekunden, 13 Kristallpunkte, 13 Wertungspunkte. Replay: public/replays/25.json.
 
@@ -2635,53 +2644,37 @@ walk 14 6
 
 ## 27 – Die geöffnete Jagd
 
-Die Torhallen. 52 × 38 Felder, Quote 18, 35 Sekunden, Schwierigkeit 3/3.
+Die Torhallen. 36 × 22 Felder, Quote 8, 20 Sekunden, Schwierigkeit 3/3.
 
-Der Sonnenträger bewacht den Zugang zur Patrouille. Öffne seine Tür dauerhaft. Hinter der Querung liegt eine Diamantnische mit A am Ende. A bringt dich zum Ausgang, während der Käfer außen weiterläuft.
+Die Sonnentür öffnet den Laufweg der Wache zu deinem Stollen. Zwei Smaragde im Nordwesten und die beiden Diamanten rechts der Tür reichen. Unter dem Fels zählt der Griff. Tritt auf den zweiten Diamanten und geh nach rechts weiter, dann fällt der Fels hinter dir. Nach einem Seitengriff oder bei fehlender Beute führt die untere Bucht an die Rückseite von A.
 
-Hinweis: Der Sonnenträger bewacht den Zugang zur Patrouille. Öffne seine Tür dauerhaft. Hinter der Querung liegt eine Diamantnische mit A am Ende. A bringt dich zum Ausgang, während der Käfer außen weiterläuft.
+Hinweis: Die Sonnentür öffnet den Laufweg der Wache zu deinem Stollen. Zwei Smaragde im Nordwesten und die beiden Diamanten rechts der Tür reichen. Unter dem Fels zählt der Griff. Tritt auf den zweiten Diamanten und geh nach rechts weiter, dann fällt der Fels hinter dir. Nach einem Seitengriff oder bei fehlender Beute führt die untere Bucht an die Rückseite von A.
 
-Geprüfter Durchlauf: 133 Takte / 13.3 Sekunden, 20 Kristallpunkte, 25 Wertungspunkte. Replay: public/replays/27.json.
+Geprüfter Durchlauf: 68 Takte / 6.8 Sekunden, 8 Kristallpunkte, 13 Wertungspunkte. Replay: public/replays/27.json.
 
 ```text
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXE..·XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXPXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXX..M..M..M...·XXXXXXX>·M··M··M··M······M··M·XXXXX
-XXXX.XXX.XXXXXXXXXXXXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXX.XXXXXXXXXXXXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXX......XXXXXXXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXX.XXXXXXXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXX.XXXXXXXXXX·XXXXXXXX..M..M..M..M.·XXXXX
-XXXX..M..M..MDXXXXXXXXXX·XXXXXXXX.XXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXXXXXXXXXXXXX·XXXXXXXX.XXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXXXXXXXXXXXXX·XXXXXXXX.XXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXXXXXXXXXXXXX·XXXXXXXXD.M..M..MXXXX·XXXXX
-XXXX.XXXXXXXXXXXXXXXXXXX·D.D..XXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXXXXXXXXXXXXX·XXXXDXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXX..............·XXXX.XXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXX.XXXXXXXXXXXXX·XXXXDXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXX.XXXXXXXXXXXXX·X...·XXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXX.XX·XXXXXXXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXX.XX.XXXXXXXXXX·XXXXXXXXX..M..M..M..M·XXXXX
-XXXX.XXXXX.........XXXXX·XXXXXXXXX.XXXXXXXXXXX·XXXXX
-XXXX.XXXXXXRXXXXXX.XXXXX·XXXXXXXXX.XXXXXXXXXXX·XXXXX
-XXXX.XXX....XXXXXX.XXXXX·XXXXXXXXXD.M..M.XXXXX·XXXXX
-XXXX.XXX.XX·XXXXXX.XXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX..M..M····XXXX.XXXXX·XXXXXXXXXXXXXXXXXXXXX·XXXXX
-XXXX.XXXXXXXXXXXXX.XXXXX··M·····M··M··M··M··M··XXXXX
-XXXX.XXXXXXXXXXXXX.XXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX
-XXXX.XXXXXXXXXXXXX.XXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX
-XXXX..M..M..M..M..DXXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXX..M..M..M..M.MM..M..DXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXE..·XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXX>·········XX
+XXXXXXXXXXXXXXXXXXXXXXXX·XXXXXXXX·XX
+XXXXXXXXXXXXXXXXXXXXXXXX·XXXXXXXX·XX
+XXXXXXXXXXXXXXXXXXXXXXXX·XXXXXXXX·XX
+XXXXXXXXXXXXXMXXXXXXXXXX·XXXXXXXX·XX
+XXXXXXXXXXXXXMXXXXXXXXXX·XXRXXXXX·XX
+XXXXXXXXXXP.............·.DD..XXX·XX
+XXXXXXXXXX.XXXXXXXXXXXXX·.XXX.XXX·XX
+XXXXXXXXXX.XXXXXXXXXXXXX·.XXX·XXX·XX
+XXXXXXXXXX.XXXXXXXXXXXXX·..DM.XXX·XX
+XXXXXXXXXX.XXXXXXXXXXXXX·.XXXXXXX·XX
+XXXXXXXXXX.XXXXXXXXXXXXX··········XX
+XXXXXXXXXX.RXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXX....XXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXX.XX·XXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXX.·····XXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
 In der Karte steht · für einen leeren Gang.
@@ -2693,7 +2686,7 @@ Schlüsselträger:
     "id": "key-hunt",
     "seal": "sun",
     "x": 10,
-    "y": 29,
+    "y": 19,
     "direction": "right"
   }
 ]
@@ -2713,7 +2706,7 @@ Schlüsselträger:
       "id": "door-hunt",
       "seal": "sun",
       "x": 23,
-      "y": 20
+      "y": 10
     }
   ],
   "portals": [
@@ -2721,7 +2714,7 @@ Schlüsselträger:
       "id": "A1",
       "pair": "A",
       "x": 29,
-      "y": 22
+      "y": 12
     },
     {
       "id": "A2",
@@ -2732,10 +2725,10 @@ Schlüsselträger:
   ],
   "views": [
     {
-      "x": 20,
-      "y": 13,
-      "width": 10,
-      "height": 15
+      "x": 21,
+      "y": 6,
+      "width": 13,
+      "height": 11
     }
   ]
 }
@@ -2753,19 +2746,15 @@ Schlüsselträger:
 Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 
 ```text
-walk 13 14
-walk 8 29
-walk 8 27
-walk 10 27
+walk 10 17
 strike key-hunt right
 key key-hunt
-walk 22 20
-until 24 15 crawler
+walk 13 8
+walk 22 10
+cross right 4
 move right
 move right
-walk 25 18
-walk 29 18
-walk 29 21
+walk 29 11
 move down
 walk 4 3
 ```
@@ -3377,11 +3366,11 @@ walk 25 4
 
 Die hungrigen Adern. 28 × 16 Felder, Quote 7, 25 Sekunden, Schwierigkeit 2/3.
 
-Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. An den Einbuchtungen kannst du den Käfer passieren lassen.
+Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. In der oberen Ausweichbucht funkelt ein zusätzlicher Smaragd.
 
-Hinweis: Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. An den Einbuchtungen kannst du den Käfer passieren lassen.
+Hinweis: Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. In der oberen Ausweichbucht funkelt ein zusätzlicher Smaragd.
 
-Geprüfter Durchlauf: 89 Takte / 8.9 Sekunden, 9 Kristallpunkte, 9 Wertungspunkte. Replay: public/replays/32.json.
+Geprüfter Durchlauf: 89 Takte / 8.9 Sekunden, 10 Kristallpunkte, 10 Wertungspunkte. Replay: public/replays/32.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -3389,7 +3378,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXX····XXXXXXXXXXXXXXXXXXX
 XXXXX·XX·XXXXXXXXXXXXXXXXXXX
 XXXXE····HHHHHHHHHHHH···#XXX
-XXXXXXXXXXXX.XXXX.XXXX.XXXXX
+XXXXXXXXXXXX.XXXXMXXXX.XXXXX
 XXXXP..XXXXXXXXXX...M..XXXXX
 XXXX.X#XXXXXXXXXXXXXXX.XXXXX
 XXXX.XXX.D....M.XXXXXX.XXXXX
@@ -3824,13 +3813,13 @@ walk 3 3
 
 ## 35 – Die Werkstattkette
 
-Die wandelbare Mine. 44 × 32 Felder, Quote 33, 125 Sekunden, Schwierigkeit 3/3.
+Die wandelbare Mine. 44 × 32 Felder, Quote 33, 120 Sekunden, Schwierigkeit 3/3.
 
-G1 erschließt R1. Lass seinen Fels den goldenen Käfer in der engen Bucht einschließen, statt ihn zu treffen. Zieh dich zurück: Die Explosion öffnet die Wand und setzt den Sonnenschlüssel frei. Danach verbindet G2 Blau und Lila; R2 liefert ihren notwendigen Diamanten.
+R1 soll die Sonne einschließen. Nach der Explosion hat die Bucht zwei Ausgänge. Die Tür führt zu G2, unter der gesprengten Kante beginnt der Zugang zu R2. Wo treffen sich Blau und Lila?
 
-Hinweis: G1 erschließt R1. Lass seinen Fels den goldenen Käfer in der engen Bucht einschließen, statt ihn zu treffen. Zieh dich zurück: Die Explosion öffnet die Wand und setzt den Sonnenschlüssel frei. Danach verbindet G2 Blau und Lila; R2 liefert ihren notwendigen Diamanten.
+Hinweis: R1 soll die Sonne einschließen. Nach der Explosion hat die Bucht zwei Ausgänge. Die Tür führt zu G2, unter der gesprengten Kante beginnt der Zugang zu R2. Wo treffen sich Blau und Lila?
 
-Geprüfter Durchlauf: 426 Takte / 42.6 Sekunden, 33 Kristallpunkte, 48 Wertungspunkte. Replay: public/replays/35.json.
+Geprüfter Durchlauf: 400 Takte / 40.0 Sekunden, 33 Kristallpunkte, 48 Wertungspunkte. Replay: public/replays/35.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -3845,8 +3834,8 @@ XXX.XXX....#..#·XXXXX.XXXXXXXXXXXXXXXMXXXXXX
 XXX.XXXXXXXXX.X·XXXXX.XXXXXXXXXXXXXXX.XXXXXX
 XXX.XXXXXXXXX.X·XXXXX.#XXXXXXXXXXXXXX....XXX
 XXX.XXXXXXXXX..··#...........XXXXXXXX.XX.XXX
-XXX..M..MDXXXXXX·#XXXXXXXXXX.XXXXXXXX.XXMXXX
-XXX.XXXXXXXXXXXXXXXXXXXXXXXX.X#XXXXXX.XX.XXX
+XXX..M..MDXXXXXX·#XXXXXXXXXXXXXXXXXXX.XXMXXX
+XXX.XXXXXXXXXXXXX............X#XXXXXX.XX.XXX
 XXX.XXXXXXXXXXXXXXXXXXXXXX·X.#·XXXdXX.XX.XXX
 XXX.XXXXXXXXXXXXXXXXXXXXXX·X.X·XXX·XX.XX.XXX
 XXX.XM..M...XXXXXXXXXXXXXX·X.X·XXX·XX.XX.XXX
@@ -4286,13 +4275,13 @@ walk 23 10
 
 ## 38 – Zwei Arbeitsfronten
 
-Die wandelbare Mine. 54 × 38 Felder, Quote 46, 130 Sekunden, Schwierigkeit 3/3.
+Die wandelbare Mine. 54 × 38 Felder, Quote 46, 115 Sekunden, Schwierigkeit 3/3.
 
-P1 bohrt zur Sonnenader. Bezahle mit ihrem Schlüssel den Zugang zur Übergabe P1 → P2. Am zweiten Schacht lässt du den Arbeiter bis in seine untere Runde gelangen. Schalte dann P2 ab. Der untere Rückgang führt vom Mondbezirk zur letzten Tür.
+Unter der Westader trägt ein Fels einen Diamanten. Schiebe ihn vor der Übergabe nach rechts, um den Diamanten mitzunehmen. Beim Wechsel P1 → P2 fällt der Fels rechts in die Tasche oder links vor den Ausgang. Den Hebel erreichst du mit dem Sonnenschlüssel hinter dem ersten Durchbruch. Schließe P2, wenn der zweite Arbeiter in der unteren Runde ist. Liegt der Fels vor dem Ausgang, schiebe ihn von Osten in die tiefe Nische.
 
-Hinweis: P1 bohrt zur Sonnenader. Bezahle mit ihrem Schlüssel den Zugang zur Übergabe P1 → P2. Am zweiten Schacht lässt du den Arbeiter bis in seine untere Runde gelangen. Schalte dann P2 ab. Der untere Rückgang führt vom Mondbezirk zur letzten Tür.
+Hinweis: Unter der Westader trägt ein Fels einen Diamanten. Schiebe ihn vor der Übergabe nach rechts, um den Diamanten mitzunehmen. Beim Wechsel P1 → P2 fällt der Fels rechts in die Tasche oder links vor den Ausgang. Den Hebel erreichst du mit dem Sonnenschlüssel hinter dem ersten Durchbruch. Schließe P2, wenn der zweite Arbeiter in der unteren Runde ist. Liegt der Fels vor dem Ausgang, schiebe ihn von Osten in die tiefe Nische.
 
-Geprüfter Durchlauf: 439 Takte / 43.9 Sekunden, 47 Kristallpunkte, 62 Wertungspunkte. Replay: public/replays/38.json.
+Geprüfter Durchlauf: 394 Takte / 39.4 Sekunden, 48 Kristallpunkte, 58 Wertungspunkte. Replay: public/replays/38.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -4323,13 +4312,13 @@ XXXMXXXXXXXXMXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX#XXXXXXXX
 XXX.XXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXHXXXXXXXX
 XXX.XXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXHXXXXXXXX
 XXX.XXXXXXXX..M..M..M..#..M.M..XXXXXXXXXXXXXXHXXXXXXXX
-XXX.XXXXXXXX.XXXXXXXXXXXXXXXXXXXRXXXXX#.XXXXXHXXXXXXXX
-XXX.XXXXXXXX.XXXXXXXXXXXXXXX.....XXX.........HXXXXXXXX
-XXX...M...M.DXXXXXXXXXXXXXXX.XXX·XXX.XXXXXXXX#XXXXXXXX
-XXXXXXXXXXXX.XXXXXXXXXXXXXXX.X·····X.XXXX·····XXXXXXXX
-XXXXXXXXXXXX.XXXXXXXXXXXXXXX.XXXXXXX.XXXX·XXX·XXXXXXXX
-XXXXXXXXXXXX....M...MX.M.#............XXX·XXX·XXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXX.XXXXX.XXXXXXXXMXXX·XXX·XXXXXXXX
+XXX.XXXXXXXX.XXXXXXXXXXXXXXXXXXXXXXXXX#.XXXXXHXXXXXXXX
+XXX.XXXXXXXX.XXXXXXXXXXDXXXXXXXXXXXX.........HXXXXXXXX
+XXX...M...M.D·········#R·XXX..M..DXXMXXXXXXXX#XXXXXXXX
+XXXXXXXXXXXX.XXXXXXXXXX##XXX.XXXXXXXDXXXX·····XXXXXXXX
+XXXXXXXXXXXX.XXXXXXXXXX·XXXX.XXXXXXX.XXXX·XXX·XXXXXXXX
+XXXXXXXXXXXX....M...MX··.#............XXX·XXX·XXXXXXXX
+XXXXXXXXXXXXXXXXXXXXX··.XXXX.XXXXXXXXMXXX·XXX·XXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXEXXXXXM..M...M.DXXX·····XXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -4345,13 +4334,6 @@ Schlüsselträger:
     "seal": "sun",
     "x": 37,
     "y": 11,
-    "direction": "right"
-  },
-  {
-    "id": "moon",
-    "seal": "moon",
-    "x": 30,
-    "y": 31,
     "direction": "right"
   }
 ]
@@ -4409,12 +4391,6 @@ Markierte Gehege:
       "seal": "sun",
       "x": 32,
       "y": 8
-    },
-    {
-      "id": "moon-lock",
-      "seal": "moon",
-      "x": 22,
-      "y": 34
     }
   ],
   "portals": []
@@ -4458,6 +4434,27 @@ Markierte Gehege:
       "x": 45,
       "y": 30,
       "open": true
+    },
+    {
+      "id": "BAY",
+      "label": "P1",
+      "x": 22,
+      "y": 30,
+      "open": true
+    },
+    {
+      "id": "PARK",
+      "label": "P1",
+      "x": 24,
+      "y": 31,
+      "open": false
+    },
+    {
+      "id": "FALL",
+      "label": "P1",
+      "x": 23,
+      "y": 31,
+      "open": false
     }
   ],
   "levers": [
@@ -4468,7 +4465,10 @@ Markierte Gehege:
       "y": 7,
       "gates": [
         "IN1",
-        "RET1"
+        "RET1",
+        "BAY",
+        "PARK",
+        "FALL"
       ],
       "dispensers": [],
       "pits": [
@@ -4514,12 +4514,12 @@ walk 48 23
 until 43 35 beetle
 walk 39 28
 use left
-walk 28 33
-walk 28 29
-walk 31 29
-strike moon right
-key moon
-quota 22 29 16 7
+quota 26 29 13 7
+walk 24 33
+move left
+wait 2
+move down
+move left
 walk 22 35
 ```
 
@@ -4527,9 +4527,9 @@ walk 22 35
 
 Die hungrigen Adern. 42 × 34 Felder, Quote 46, 100 Sekunden, Schwierigkeit 3/3.
 
-Unter jedem der vier Schächte liegt ein eigener Absatz. Öffne ORE vom unteren Gang und lass die vier Adern fallen. Du kannst direkt unten ernten oder zuerst die beiden Felsen oben zur Seite schieben. A verbindet die Galerien. Hole die ganze Ernte.
+Unter jedem der vier Schächte liegt ein eigener Absatz. Öffne ORE vom unteren Gang und lass die vier Adern fallen. Die zwei Schübe oben sind eine freiwillige Übung. Für die Ernte kannst du beide Felsen stehen lassen. A verbindet die Galerien. Hole die ganze Ernte.
 
-Hinweis: Unter jedem der vier Schächte liegt ein eigener Absatz. Öffne ORE vom unteren Gang und lass die vier Adern fallen. Du kannst direkt unten ernten oder zuerst die beiden Felsen oben zur Seite schieben. A verbindet die Galerien. Hole die ganze Ernte.
+Hinweis: Unter jedem der vier Schächte liegt ein eigener Absatz. Öffne ORE vom unteren Gang und lass die vier Adern fallen. Die zwei Schübe oben sind eine freiwillige Übung. Für die Ernte kannst du beide Felsen stehen lassen. A verbindet die Galerien. Hole die ganze Ernte.
 
 Geprüfter Durchlauf: 397 Takte / 39.7 Sekunden, 46 Kristallpunkte, 46 Wertungspunkte. Replay: public/replays/39.json.
 
@@ -4670,9 +4670,9 @@ walk 3 3
 
 Die hungrigen Adern. 56 × 40 Felder, Quote 54, 225 Sekunden, Schwierigkeit 3/3.
 
-P liefert genau einen Helfer. Lass ihn den Durchbruch vollenden, schließe G3 hinter ihm und verwandle ihn mit R1 in seiner weißen Phase in einen Diamanten. Öffne G3 zur Bergung. Ein zweiter Diamant entsteht aus Blau/Lila und R2. Beide sind für die Quote nötig. P/R bereitet den Rückweg vor; der Pit lässt sich nicht nachfüllen.
+P liefert einen einzigen Bohrer. Warte auf den Durchbruch und seine weiße Phase. G3 kann den Rückweg des Helfers sperren, wenn du mehr Zeit zum Zielen brauchst. Für die Quote brauchst du seinen Diamanten von R1 und den zweiten aus der Fusion bei R2. Öffne ein geschlossenes G3 zur Bergung wieder. P/R schaltet den Heimweg frei.
 
-Hinweis: P liefert genau einen Helfer. Lass ihn den Durchbruch vollenden, schließe G3 hinter ihm und verwandle ihn mit R1 in seiner weißen Phase in einen Diamanten. Öffne G3 zur Bergung. Ein zweiter Diamant entsteht aus Blau/Lila und R2. Beide sind für die Quote nötig. P/R bereitet den Rückweg vor; der Pit lässt sich nicht nachfüllen.
+Hinweis: P liefert einen einzigen Bohrer. Warte auf den Durchbruch und seine weiße Phase. G3 kann den Rückweg des Helfers sperren, wenn du mehr Zeit zum Zielen brauchst. Für die Quote brauchst du seinen Diamanten von R1 und den zweiten aus der Fusion bei R2.
 
 Geprüfter Durchlauf: 756 Takte / 75.6 Sekunden, 54 Kristallpunkte, 84 Wertungspunkte. Replay: public/replays/40.json.
 
@@ -5071,9 +5071,9 @@ walk 25 4
 
 Die Seidenstollen. 32 × 22 Felder, Quote 9, 85 Sekunden, Schwierigkeit 2/3.
 
-G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.
+G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Über seiner Bahn steckt ein Diamant in der Decke. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.
 
-Hinweis: G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.
+Hinweis: G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Über seiner Bahn steckt ein Diamant in der Decke. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.
 
 Geprüfter Durchlauf: 85 Takte / 8.5 Sekunden, 12 Kristallpunkte, 12 Wertungspunkte. Replay: public/replays/42.json.
 
@@ -5084,8 +5084,8 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXM.P..........XXXXXXXXXXXXXXXXX
 XXX.XXXXXXXXXX.XXXXXXXXXXXXXXXXX
-XXX.XXXXXX......XXXXXXXXXXXXXXXX
-XXX.XXXXXX.XXX#.X········XXXXXXX
+XXX.XXXXXX......XXXXXDXXXXXXXXXX
+XXX.XXXXXX.XXX#.X····.···XXXXXXX
 XXX.XXXXXX·····#X········XXXXXXX
 XXX.XXXXXX···>··#········XXXXXXX
 XXX.XXXXXXXX#XXXX········..XXXXX
@@ -5358,9 +5358,9 @@ walk 32 4
 
 Die Seidenstollen. 40 × 28 Felder, Quote 26, 80 Sekunden, Schwierigkeit 3/3.
 
-Wähle zwei der drei Adern. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.
+Im offenen Netzfeld kannst du dicht an der Spinne vorbei zur Quote kommen. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.
 
-Hinweis: Wähle zwei der drei Adern. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.
+Hinweis: Im offenen Netzfeld kannst du dicht an der Spinne vorbei zur Quote kommen. In der nördlichen Diamantkluft öffnet G2 den Außenschacht der unteren Felsgalerie. Mit diesem Rückweg kannst du das offene Netzfeld ganz auslassen. Ohne G2 führt der Heimweg aus der Galerie durch das östliche Feld. Nimm die Felsstützen in der Galerie von der Seite.
 
 Geprüfter Durchlauf: 281 Takte / 28.1 Sekunden, 30 Kristallpunkte, 40 Wertungspunkte. Replay: public/replays/44.json.
 
@@ -5854,16 +5854,16 @@ walk 45 4
 
 Die Seidenstollen. 52 × 34 Felder, Quote 24, 140 Sekunden, Schwierigkeit 3/3.
 
-Der Ausgang liegt zwischen den Nordinseln. G1 öffnet den westlichen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.
+Der Ausgang liegt zwischen den Nordinseln. Über dem Westzugang liegen zwei Diamanten. G1 öffnet diesen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.
 
-Hinweis: Der Ausgang liegt zwischen den Nordinseln. G1 öffnet den westlichen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.
+Hinweis: Der Ausgang liegt zwischen den Nordinseln. Über dem Westzugang liegen zwei Diamanten. G1 öffnet diesen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.
 
-Geprüfter Durchlauf: 744 Takte / 74.4 Sekunden, 24 Kristallpunkte, 34 Wertungspunkte. Replay: public/replays/47.json.
+Geprüfter Durchlauf: 746 Takte / 74.6 Sekunden, 30 Kristallpunkte, 40 Wertungspunkte. Replay: public/replays/47.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXDD.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXX............·#·E·#··············XXXXXXXXXXXXXXX
 XXXXX.M....M.....XXXXXX··············XXXXXXXXXXXXXXX
 XXXXX...·......M.XXXXXX············M·XXXXXXXXXXXX.XX
@@ -6051,6 +6051,7 @@ equip
 walk 41 22
 harvest 36 22 12 8
 harvest 23 3 14 9
+walk 15 2
 walk 20 3
 ```
 
@@ -6301,7 +6302,7 @@ Die Sonnentür erschließt das zweite Revier. Für die Quote brauchst du auch Sp
 
 Hinweis: Die Sonnentür erschließt das zweite Revier. Für die Quote brauchst du auch Spinnenrubine. An der Mondwache hast du zwei Möglichkeiten. Wirf den Fels ab oder öffne F2 von der Nische aus und lass die Spinne an die goldene Wache. Während der Kokon reift, kannst du im Norden sammeln. Die Fackel hilft bei der Rückkehr zur Schlüsselbahn.
 
-Geprüfter Durchlauf: 556 Takte / 55.6 Sekunden, 29 Kristallpunkte, 49 Wertungspunkte. Replay: public/replays/49.json.
+Geprüfter Durchlauf: 550 Takte / 55.0 Sekunden, 29 Kristallpunkte, 49 Wertungspunkte. Replay: public/replays/49.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -6548,8 +6549,6 @@ walk 23 8
 cool
 equip
 harvest 19 10 11 1
-walk 39 16
-use up
 walk 36 12
 equip
 snap right
@@ -6885,7 +6884,7 @@ walk 43 12
 strike sun-50 right
 key sun-50
 walk 35 23
-use left
+wait 2
 walk 30 21
 equip
 snap up
@@ -7364,7 +7363,7 @@ Zwei Ladungen, ein Fangboden. 22 × 30 Felder, Quote 10, 600 Sekunden, Schwierig
 
 Schließe F, bevor K die untere Ladung vor das rechte Fenster schickt. Hinter den Steinen kommt Geröll. Stelle K zurück und schiebe es von links bis in den Sand oder öffne F zum Ablassen. Halte den Stand vor Z frei. W: verschließe die linke Wassertasche. O: grabe den Erdfuß unter dem Amboss seitlich frei und schiebe ihn in den gefluteten Sitz. Beide Adern brauchen ihren Hebel. Der erste öffnet die Hochbrücke zum anderen Bedienstand, der zweite schließt sie. Der mittlere Amboss rollt zuerst nach links: Schiebe den losen Fels in die blinde Wassertasche. Z gibt die Diamanten frei und wechselt das Entnahmefenster. Öffne K erneut und räume beide Diamanten vom unteren Westzugang aus ab.
 
-Hinweis: Schließe F, bevor K die untere Ladung vor das rechte Fenster schickt. Hinter den Steinen kommt Geröll. Stelle K zurück und schiebe es von links bis in den Sand oder öffne F zum Ablassen. Halte den Stand vor Z frei. W: verschließe die linke Wassertasche. O: grabe den Erdfuß unter dem Amboss seitlich frei und schiebe ihn in den gefluteten Sitz. Beide Adern brauchen ihren Hebel. Der erste öffnet die Hochbrücke zum anderen Bedienstand, der zweite schließt sie. Der mittlere Amboss rollt zuerst nach links: Schiebe den losen Fels in die blinde Wassertasche. Z gibt die Diamanten frei und wechselt das Entnahmefenster. Öffne K erneut und räume beide Diamanten vom unteren Westzugang aus ab.
+Hinweis: Welches Fangfenster ist frei, wenn K die Ladung schickt? Beobachte, was hinter den Kristallen nachrutscht.
 
 Geprüfter Durchlauf: 184 Takte / 18.4 Sekunden, 10 Kristallpunkte, 10 Wertungspunkte. Replay: public/replays/55.json.
 
@@ -7782,7 +7781,7 @@ Zwei Schiebeseiten an einem Landepunkt.. 41 × 21 Felder, Quote 14, 600 Sekunden
 
 Der grüne Tragstein hält den Fels über A. Reise zuerst durch A und öffne mit dem Sonnenschlüssel des eingeklemmten Käfers den oberen Stollen. Räume dort die Felsgrube, bevor du den Tragstein der Krone abbaust, und schalte H1 von Osten. Im unteren Stollen liegen stattdessen eine geflutete Tasche und ein Zwillingsfund auf einer Erdstütze. Ein Sonnenschlüssel reicht für einen Stollen. Kehre zurück, löse den Tragstein und birg den nachrutschenden Diamanten. Betätige R1 in der frei werdenden Nische. Der untere Gang führt hinter den verschütteten Landepunkt. Fällt der Fels zu früh, schiebe im oberen Stollen den zweiten Fels über den Sumpf. Unter der freigewordenen Kurve erreichst du die andere Seite von H1.
 
-Hinweis: Der grüne Tragstein hält den Fels über A. Reise zuerst durch A und öffne mit dem Sonnenschlüssel des eingeklemmten Käfers den oberen Stollen. Räume dort die Felsgrube, bevor du den Tragstein der Krone abbaust, und schalte H1 von Osten. Im unteren Stollen liegen stattdessen eine geflutete Tasche und ein Zwillingsfund auf einer Erdstütze. Ein Sonnenschlüssel reicht für einen Stollen. Kehre zurück, löse den Tragstein und birg den nachrutschenden Diamanten. Betätige R1 in der frei werdenden Nische. Der untere Gang führt hinter den verschütteten Landepunkt. Fällt der Fels zu früh, schiebe im oberen Stollen den zweiten Fels über den Sumpf. Unter der freigewordenen Kurve erreichst du die andere Seite von H1.
+Hinweis: Was landet auf A, wenn du den grünen Tragstein nimmst? Schau dir vor dem Abbau die Ankunft auf beiden Seiten an.
 
 Geprüfter Durchlauf: 160 Takte / 16.0 Sekunden, 14 Kristallpunkte, 19 Wertungspunkte. Replay: public/replays/58.json.
 
@@ -7956,11 +7955,11 @@ walk 38 9
 
 Drei Pfeiler zwischen zwei Erzflözen.. 29 × 16 Felder, Quote 19, 600 Sekunden, Schwierigkeit 3/3.
 
-Unter den drei Erdstützen liegen Fangtaschen über der unteren Ader. Solange die untere Ader liegt, kann nachrutschendes Erz seitlich in die Säure rollen. Räume die Kronen im Westen und in der Mitte von oben oder fang die westliche Ladung direkt an ihrer Stütze. Lass den mittleren Pfeiler auf dem unteren Weg zunächst stehen. Die westliche und die mittlere Ader teilen eine Säuretasche. Der östliche Deckfels rückt nach. Öffne rechts neben der unteren Ader die trockene Fangtasche und lass links den Säurerand stehen. Oder greife die beiden oberen Steine direkt an der Stütze, bevor der Fels nachkommt.
+Alle neun Funde zählen. Durch das Wasser sinkt nur die Ladung. Der Boden zwischen den beiden Westadern schützt vor der gemeinsamen Säuretasche. Im Osten löst O auch den Deckfels. Halte den linken Säurerand geschlossen und bereite rechts einen trockenen Fang vor. Oder greife die Ladung direkt an der Klappe.
 
-Hinweis: Unter den drei Erdstützen liegen Fangtaschen über der unteren Ader. Solange die untere Ader liegt, kann nachrutschendes Erz seitlich in die Säure rollen. Räume die Kronen im Westen und in der Mitte von oben oder fang die westliche Ladung direkt an ihrer Stütze. Lass den mittleren Pfeiler auf dem unteren Weg zunächst stehen. Die westliche und die mittlere Ader teilen eine Säuretasche. Der östliche Deckfels rückt nach. Öffne rechts neben der unteren Ader die trockene Fangtasche und lass links den Säurerand stehen. Oder greife die beiden oberen Steine direkt an der Stütze, bevor der Fels nachkommt.
+Hinweis: Alle neun Funde zählen. Durch das Wasser sinkt nur die Ladung. Der Boden zwischen den beiden Westadern schützt vor der gemeinsamen Säuretasche. Im Osten löst O auch den Deckfels. Halte den linken Säurerand geschlossen und bereite rechts einen trockenen Fang vor. Oder greife die Ladung direkt an der Klappe.
 
-Geprüfter Durchlauf: 174 Takte / 17.4 Sekunden, 19 Kristallpunkte, 19 Wertungspunkte. Replay: public/replays/59.json.
+Geprüfter Durchlauf: 197 Takte / 19.7 Sekunden, 19 Kristallpunkte, 19 Wertungspunkte. Replay: public/replays/59.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -7969,12 +7968,12 @@ X############.............##X
 X##.....#......#####R####.##X
 X##.###D#D##########M####.##X
 X##.###M#D##########D####.##X
-X##.............#.........##X
-X##.###·#·##########·####.##X
+X##.............#...#.....##X
+X##.###~#~##########~####.##X
 X##.##!·!·.########!·..##.##X
 X##P...M.M......#...D.....##X
-X##.####################..##X
-X##.####################.E##X
+X##.##############.#####..##X
+X##.##############.#####.E##X
 X##.......................##X
 X###########################X
 X###########################X
@@ -7982,6 +7981,33 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
 In der Karte steht · für einen leeren Gang.
+
+```json
+{
+  "levers": [
+    {
+      "id": "O",
+      "label": "O",
+      "x": 21,
+      "y": 5,
+      "gates": [
+        "EAST"
+      ],
+      "dispensers": []
+    }
+  ],
+  "gates": [
+    {
+      "id": "EAST",
+      "label": "O",
+      "x": 20,
+      "y": 6,
+      "open": false
+    }
+  ],
+  "dispensers": []
+}
+```
 
 
 Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
@@ -8005,13 +8031,15 @@ snap down
 move up
 walk 10 9
 snap left
+walk 3 12
+walk 24 12
 walk 25 9
 walk 25 6
 walk 21 9
 snap up
 walk 25 9
 walk 21 6
-snap left
+use up
 walk 25 6
 walk 25 9
 walk 22 9
@@ -8025,11 +8053,11 @@ walk 25 11
 
 Ein Fels für beide Erzlieferungen.. 29 × 28 Felder, Quote 14, 600 Sekunden, Schwierigkeit 3/3.
 
-Setze den Schiebefels unter die obere Säurelippe. Q1 lässt das Erz auf den runden Sortierstein fallen. Hole den ersten Diamanten durchs Fenster. U1 senkt den Sortierstein ab. Schiebe den Pfropfen auf dessen alten Platz. Erst dort trägt er die V1-Reserve unmittelbar. Räume die Erde vor dem Sandkanal von oben. T1 senkt den Pfropfen auf die Transportschiene. Schiebe ihn in den Sand und unten unter die zweite Säurelippe, bevor du Q2 öffnest. Birg den ersten Stein, senke mit U2 den zweiten Sortierstein und schiebe den Pfropfen unter die gestufte V2-Ader. Leere beide Fangfenster. T2 senkt den Pfropfen in den Ausgang. Entwässere mit S1 die Schiebeseite und versenke ihn in der Säure.
+Ein Pfropfen für zwei Säurelippen. Q löst die erste Ladung. Nach ihrer Bergung senkt U den Sortierstein. Jetzt kann der Pfropfen dessen Platz unter der Reserve V einnehmen. Unten rollt die Reserve über eine Stufe zum zweiten Fenster. S1 legt eine Abkürzung bei U2 und die Schiebeseite am Ausgang trocken. Wohin fällt der Pfropfen nach T1 und T2?
 
-Hinweis: Setze den Schiebefels unter die obere Säurelippe. Q1 lässt das Erz auf den runden Sortierstein fallen. Hole den ersten Diamanten durchs Fenster. U1 senkt den Sortierstein ab. Schiebe den Pfropfen auf dessen alten Platz. Erst dort trägt er die V1-Reserve unmittelbar. Räume die Erde vor dem Sandkanal von oben. T1 senkt den Pfropfen auf die Transportschiene. Schiebe ihn in den Sand und unten unter die zweite Säurelippe, bevor du Q2 öffnest. Birg den ersten Stein, senke mit U2 den zweiten Sortierstein und schiebe den Pfropfen unter die gestufte V2-Ader. Leere beide Fangfenster. T2 senkt den Pfropfen in den Ausgang. Entwässere mit S1 die Schiebeseite und versenke ihn in der Säure.
+Hinweis: Ein Pfropfen für zwei Säurelippen. Q löst die erste Ladung. Nach ihrer Bergung senkt U den Sortierstein. Jetzt kann der Pfropfen dessen Platz unter der Reserve V einnehmen. Unten rollt die Reserve über eine Stufe zum zweiten Fenster. S1 legt eine Abkürzung bei U2 und die Schiebeseite am Ausgang trocken. Wohin fällt der Pfropfen nach T1 und T2?
 
-Geprüfter Durchlauf: 524 Takte / 52.4 Sekunden, 14 Kristallpunkte, 14 Wertungspunkte. Replay: public/replays/60.json.
+Geprüfter Durchlauf: 536 Takte / 53.6 Sekunden, 14 Kristallpunkte, 14 Wertungspunkte. Replay: public/replays/60.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -8041,12 +8069,12 @@ X##.#############.##########X
 X##.#############.##########X
 X##.######!·.............###X
 X##.P··R··#R#####..#####.###X
-X##.#############..#####.###X
-X##.......·#...........#.###X
+X##.#############.....##.###X
+X##.......·#.......X...#.###X
 X##.######···..####D##.#.###X
 X##...·······..:###M##.#.###X
 X##.###########:#D####.#.###X
-X##.###########:###·...#.###X
+X##.###########:###·...~.###X
 X##.......#####:##··####.###X
 X##.#####.#####:#··R####.###X
 X##.#####.#####·!·R#.....###X
@@ -8535,9 +8563,9 @@ walk 12 5
 
 Zwei Tore vor getrennten Abbaugebieten. 26 × 17 Felder, Quote 8, 30 Sekunden, Schwierigkeit 3/3.
 
-Stell Y, bevor du unter den beiden Felsen in die Erdstütze steigst. Geh sofort nach rechts. Die Felsen sinken, die Knospe öffnet sich. Zwei Smaragde liegen an der Treppe zur oberen Galerie. Lass für die verstreuten Smaragde den Westzulauf zu. Für die Diamanten öffne ihn. Im Osten hängt Geröll über der Ader.
+Y hält den Westzulauf anfangs geschlossen. So bleiben die verstreuten Smaragde im Westen frei. Für die Diamanten im Osten kannst du Y vor dem Abbau umlegen. Tritt unter den beiden Felsen sofort nach rechts aus der Falllinie.
 
-Hinweis: Stell Y, bevor du unter den beiden Felsen in die Erdstütze steigst. Geh sofort nach rechts. Die Felsen sinken, die Knospe öffnet sich. Zwei Smaragde liegen an der Treppe zur oberen Galerie. Lass für die verstreuten Smaragde den Westzulauf zu. Für die Diamanten öffne ihn. Im Osten hängt Geröll über der Ader.
+Hinweis: Y hält den Westzulauf anfangs geschlossen. So bleiben die verstreuten Smaragde im Westen frei. Für die Diamanten im Osten kannst du Y vor dem Abbau umlegen. Tritt unter den beiden Felsen sofort nach rechts aus der Falllinie.
 
 Geprüfter Durchlauf: 104 Takte / 10.4 Sekunden, 8 Kristallpunkte, 8 Wertungspunkte. Replay: public/replays/64.json.
 
@@ -8619,9 +8647,9 @@ walk 16 2
 
 Eine Abzweigung in der Runde der Wache. 21 × 15 Felder, Quote 5, 30 Sekunden, Schwierigkeit 3/3.
 
-P schließt beide Tore im inneren Käfergang und die Seitenluke der Diamantbucht. Schließ, wenn die Wache draußen ist. Hack von der Arbeitsnische die Scholle links von dir fort und tritt sofort zurück. Öffne nach der Versteinerung wieder. Oder lass die Scholle stehen und folge der Wache auf ihrer kurzen Runde. Zwei Smaragde liegen südlich der Bucht.
+Wo ist die Wache, wenn du die Bucht erreichst? Du kannst ihr bei intakter Scholle folgen. Oder schließe P, wenn sie draußen ist. Entferne die Scholle von der Nische aus und tritt zurück. Nach dem Versteinern kannst du P wieder öffnen.
 
-Hinweis: P schließt beide Tore im inneren Käfergang und die Seitenluke der Diamantbucht. Schließ, wenn die Wache draußen ist. Hack von der Arbeitsnische die Scholle links von dir fort und tritt sofort zurück. Öffne nach der Versteinerung wieder. Oder lass die Scholle stehen und folge der Wache auf ihrer kurzen Runde. Zwei Smaragde liegen südlich der Bucht.
+Hinweis: Wo ist die Wache, wenn du die Bucht erreichst? Du kannst ihr bei intakter Scholle folgen. Oder schließe P, wenn sie draußen ist. Entferne die Scholle von der Nische aus und tritt zurück. Nach dem Versteinern kannst du P wieder öffnen.
 
 Geprüfter Durchlauf: 110 Takte / 11.0 Sekunden, 5 Kristallpunkte, 5 Wertungspunkte. Replay: public/replays/65.json.
 
@@ -8798,11 +8826,11 @@ walk 19 2
 
 ## 67 – Noch eine Bucht
 
-Drei Sackgassen am selben Wurzelgang.. 28 × 28 Felder, Quote 5, 35 Sekunden, Schwierigkeit 3/3.
+Drei Buchten und ein versteckter Aufstieg.. 28 × 28 Felder, Quote 5, 35 Sekunden, Schwierigkeit 3/3.
 
-Am Erdfeld vor dem Kern beginnt dein Vorsprung. Der Westdiamant und beide äußeren Smaragde reichen aus. Weiter innen liegen drei Smaragde in der mittleren Bucht und zwei Diamanten ganz im Osten. Beobachte auf dem Rückweg die Spitze an der Mündung. In jeder Schleuse schließt der Hebel die Tür hinter dir und öffnet die Rücklaufgalerie.
+Der Westdiamant und beide äußeren Smaragde reichen aus. An den drei Mündungen wächst die Wurzel. Hinter den beiden Ostdiamanten liegt eine eigene Schleuse. Wie viel Zeit bleibt für die mittlere Bucht?
 
-Hinweis: Am Erdfeld vor dem Kern beginnt dein Vorsprung. Der Westdiamant und beide äußeren Smaragde reichen aus. Weiter innen liegen drei Smaragde in der mittleren Bucht und zwei Diamanten ganz im Osten. Beobachte auf dem Rückweg die Spitze an der Mündung. In jeder Schleuse schließt der Hebel die Tür hinter dir und öffnet die Rücklaufgalerie.
+Hinweis: Der Westdiamant und beide äußeren Smaragde reichen aus. An den drei Mündungen wächst die Wurzel. Hinter den beiden Ostdiamanten liegt eine eigene Schleuse. Wie viel Zeit bleibt für die mittlere Bucht?
 
 Geprüfter Durchlauf: 55 Takte / 5.5 Sekunden, 5 Kristallpunkte, 5 Wertungspunkte. Replay: public/replays/67.json.
 
@@ -8812,27 +8840,27 @@ X##########################X
 X##########################X
 X##########################X
 X##########################X
-X###M..............ME######X
+X###M..............ME......X
 X##########################X
-X#######·##·##·############X
+X#######·##·##·###########·X
 X##########################X
-X####W.········############X
-X#####P#.##.##.############X
-X#######.##.##.############X
-X#######.##.##.############X
-X#######.##.##.############X
-X#######.##.##.############X
-X#######.##.##...........##X
-X#######.##.############.##X
-X##D.....##.############.##X
-X##########.############D##X
-X##########.############.##X
-X##########.############.##X
-X##########.############.##X
-X##########.############.##X
-X##########.############.##X
-X######MMM..############.##X
-X####################D...##X
+X####W.········###########.X
+X#####P#.##.##.###########.X
+X#######.##.##.###########.X
+X#######.##.##.###########.X
+X#######.##.##.###########.X
+X#######.##.##.###########.X
+X#######.##.##...........#.X
+X#######.##.############.#.X
+X##D.....##.############.#.X
+X##########.############D#.X
+X##########.############.#.X
+X##########.############.#.X
+X##########.############.#.X
+X##########.############.#.X
+X##########.############.#.X
+X######MMM..############.#.X
+X####################D.....X
 X##########################X
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -8883,6 +8911,20 @@ In der Karte steht · für einen leeren Gang.
       "x": 14,
       "y": 6,
       "open": false
+    },
+    {
+      "id": "I4",
+      "label": "I4",
+      "x": 26,
+      "y": 8,
+      "open": true
+    },
+    {
+      "id": "O4",
+      "label": "O4",
+      "x": 26,
+      "y": 6,
+      "open": false
     }
   ],
   "levers": [
@@ -8918,6 +8960,17 @@ In der Karte steht · für einen leeren Gang.
         "O3"
       ],
       "dispensers": []
+    },
+    {
+      "id": "L4",
+      "label": "L4",
+      "x": 25,
+      "y": 7,
+      "gates": [
+        "I4",
+        "O4"
+      ],
+      "dispensers": []
     }
   ],
   "dispensers": []
@@ -8942,11 +8995,11 @@ walk 20 5
 
 Ein Bernsteinkäfer zwischen zwei Flözen.. 23 × 16 Felder, Quote 5, 60 Sekunden, Schwierigkeit 3/3.
 
-Mit B rufst du den Bernsteinkäfer. Nur er kann die erste Wand bohren. Stelle Z auf das Nebengleis, wenn du das tiefe Flöz durch den ersten Stollen zurücktragen willst. Lässt du den Käfer geradeaus, öffnet er auch den Wurzelgang. Schließe K am oberen Umgang, sobald er in die Kehre abgetaucht ist. Lass die Erddecke über dem Kern stehen, bis du den Diamanten von oben bergen kannst.
+B ruft den einzigen Bohrer. Welche Wand soll er nach dem ersten Durchbruch öffnen? Mit Z lenkst du ihn zum tiefen Diamanten. Geradeaus weckt er die Wurzel. Schließe dann K vom oberen Umgang, sobald der Käfer in der Kehre ist. Lass die Erde über dem Kern stehen, bis du von oben einen Diamanten bergen kannst.
 
-Hinweis: Mit B rufst du den Bernsteinkäfer. Nur er kann die erste Wand bohren. Stelle Z auf das Nebengleis, wenn du das tiefe Flöz durch den ersten Stollen zurücktragen willst. Lässt du den Käfer geradeaus, öffnet er auch den Wurzelgang. Schließe K am oberen Umgang, sobald er in die Kehre abgetaucht ist. Lass die Erddecke über dem Kern stehen, bis du den Diamanten von oben bergen kannst.
+Hinweis: B ruft den einzigen Bohrer. Welche Wand soll er nach dem ersten Durchbruch öffnen? Mit Z lenkst du ihn zum tiefen Diamanten. Geradeaus weckt er die Wurzel. Schließe dann K vom oberen Umgang, sobald der Käfer in der Kehre ist. Lass die Erde über dem Kern stehen, bis du von oben einen Diamanten bergen kannst.
 
-Geprüfter Durchlauf: 89 Takte / 8.9 Sekunden, 5 Kristallpunkte, 5 Wertungspunkte. Replay: public/replays/68.json.
+Geprüfter Durchlauf: 93 Takte / 9.3 Sekunden, 5 Kristallpunkte, 5 Wertungspunkte. Replay: public/replays/68.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXX
@@ -8959,10 +9012,10 @@ X##.############·#####X
 X##P###.##.###·#######X
 X##.###.##.###·#·#####X
 X##.....##.###·#·····#X
-X#######M...M#·#####·#X
-X##########.##·#####·#X
-X##########D##·#####·#X
-X#############·······#X
+X#######M...M.HD####·#X
+X#############·####··#X
+X#############····#··#X
+X#############····#··#X
 X#####################X
 XXXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -9086,7 +9139,11 @@ use right
 clear 8 5
 wait 16
 walk 10 10
-harvest 8 10 5 3
+walk 8 10
+clear 14 10
+walk 12 10
+walk 14 10
+snap right
 walk 7 5
 walk 3 2
 walk 5 2
@@ -9681,9 +9738,9 @@ walk 15 6
 
 Eine Ernte belegt den Heimweg. 24 × 22 Felder, Quote 5, 150 Sekunden, Schwierigkeit 3/3.
 
-P bringt dich zur oberen Werkstatt Q. L löst drei Pflichtfelsen; ihre Smaragde belegen unten P und sperren die Rückreise von Q. Nimm den äußeren Abstieg, sammle dort zwei Smaragde und berge die Ladung von rechts. Z hält drei freiwillige Zusatzfelsen zurück. Der untere Erdstreifen führt zu einem versiegelten Elfenvorzimmer.
+L schickt die erste Ladung durch die Rune. Beobachte unten die Ankunft P. Kannst du von Q noch heimreisen? Am Außenabstieg liegen zwei Smaragde. Z ist eine freiwillige zweite Ladung.
 
-Hinweis: P bringt dich zur oberen Werkstatt Q. L löst drei Pflichtfelsen; ihre Smaragde belegen unten P und sperren die Rückreise von Q. Nimm den äußeren Abstieg, sammle dort zwei Smaragde und berge die Ladung von rechts. Z hält drei freiwillige Zusatzfelsen zurück. Der untere Erdstreifen führt zu einem versiegelten Elfenvorzimmer.
+Hinweis: L schickt die erste Ladung durch die Rune. Beobachte unten die Ankunft P. Kannst du von Q noch heimreisen? Am Außenabstieg liegen zwei Smaragde. Z ist eine freiwillige zweite Ladung.
 
 Geprüfter Durchlauf: 81 Takte / 8.1 Sekunden, 5 Kristallpunkte, 5 Wertungspunkte. Replay: public/replays/75.json.
 
@@ -9829,13 +9886,13 @@ walk 4 17
 
 ## 76 – Der zweite Fall
 
-Was du jetzt erntest, fehlt der nächsten Wand.. 24 × 15 Felder, Quote 9, 100 Sekunden, Schwierigkeit 3/3.
+Was du jetzt erntest, fehlt der nächsten Wand.. 24 × 16 Felder, Quote 9, 100 Sekunden, Schwierigkeit 3/3.
 
-F öffnet fünf Zuführungen zu A. Auf den oberen Klappen warten Smaragde. Sammle einen Teil und öffne dann B mit T am linken Abstieg. Vier Smaragde, ein Diamant und beide Seitenfunde reichen genau. Zwei Diamanten erlauben eine verlorene Ladung. Wer sämtliche Smaragde oben nimmt, erreicht die Quote nicht.
+F speist fünf Schächte. Unter den drei mittleren Klappen liegt Säure. Nur außen verwandelt B die Smaragde beim zweiten Fall in Diamanten. Links ist der Auslass frei, rechts liegt noch Erde darunter. Wie viel musst du oben bergen, bevor du T öffnest?
 
-Hinweis: F öffnet fünf Zuführungen zu A. Auf den oberen Klappen warten Smaragde. Sammle einen Teil und öffne dann B mit T am linken Abstieg. Vier Smaragde, ein Diamant und beide Seitenfunde reichen genau. Zwei Diamanten erlauben eine verlorene Ladung. Wer sämtliche Smaragde oben nimmt, erreicht die Quote nicht.
+Hinweis: F speist fünf Schächte. Unter den drei mittleren Klappen liegt Säure. Nur außen verwandelt B die Smaragde beim zweiten Fall in Diamanten. Links ist der Auslass frei, rechts liegt noch Erde darunter. Wie viel musst du oben bergen, bevor du T öffnest?
 
-Geprüfter Durchlauf: 79 Takte / 7.9 Sekunden, 9 Kristallpunkte, 9 Wertungspunkte. Replay: public/replays/76.json.
+Geprüfter Durchlauf: 63 Takte / 6.3 Sekunden, 9 Kristallpunkte, 9 Wertungspunkte. Replay: public/replays/76.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXX
@@ -9848,9 +9905,10 @@ X##··················##X
 X##P················M##X
 X##.###################X
 X##.##·##·##·##·##·####X
-X##.###################X
-X##··················E#X
-X##.###################X
+X##.#####!##!##!#######X
+X##.##·###########.####X
+X##...·...........·.###X
+X#########E############X
 X######################X
 XXXXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -9895,18 +9953,6 @@ Zauberwände: Die angegebenen # Felder werden als Runenwand dargestellt; duratio
       "tiles": [
         {
           "x": 6,
-          "y": 10
-        },
-        {
-          "x": 9,
-          "y": 10
-        },
-        {
-          "x": 12,
-          "y": 10
-        },
-        {
-          "x": 15,
           "y": 10
         },
         {
@@ -10031,21 +10077,18 @@ Zauberwände: Die angegebenen # Felder werden als Runenwand dargestellt; duratio
 Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 
 ```text
-walk 3 3
 walk 3 2
 use right
 walk 3 6
 walk 20 6
 walk 20 7
-walk 18 7
 walk 9 7
 walk 9 6
 walk 3 6
 walk 3 9
 use right
-wait 6
-harvest 5 11 15 1
-walk 21 11
+walk 6 12
+walk 10 13
 ```
 
 ## 77 – Wieder ein Werkzeug
@@ -10390,9 +10433,9 @@ walk 16 32
 
 Mit dem Wasser verschwindet auch die Trennung.. 26 × 18 Felder, Quote 7, 100 Sekunden, Schwierigkeit 3/3.
 
-F erzeugt über A und B zwei Diamanten. Sie sinken auf den Stahlboden. S legt das Becken trocken und öffnet damit den Weg zur Wache. G am linken Rand sperrt vorher ihren Seitenausgang. Du kannst zuerst abschirmen und pumpen oder erst produzieren und anschließend beim beobachteten Umlauf bergen. Die trockenen Funde allein reichen nicht; der Randweg bleibt offen.
+F erzeugt zwei Diamanten. S legt das Becken trocken und öffnet zugleich den Weg zur Wache. G ist eine freiwillige Sicherung. Es sperrt ihren Seitenausgang. Ohne G beobachte vor dem Bergen die Patrouille.
 
-Hinweis: F erzeugt über A und B zwei Diamanten. Sie sinken auf den Stahlboden. S legt das Becken trocken und öffnet damit den Weg zur Wache. G am linken Rand sperrt vorher ihren Seitenausgang. Du kannst zuerst abschirmen und pumpen oder erst produzieren und anschließend beim beobachteten Umlauf bergen. Die trockenen Funde allein reichen nicht; der Randweg bleibt offen.
+Hinweis: F erzeugt zwei Diamanten. S legt das Becken trocken und öffnet zugleich den Weg zur Wache. G ist eine freiwillige Sicherung. Es sperrt ihren Seitenausgang. Ohne G beobachte vor dem Bergen die Patrouille.
 
 Geprüfter Durchlauf: 75 Takte / 7.5 Sekunden, 8 Kristallpunkte, 8 Wertungspunkte. Replay: public/replays/79.json.
 
@@ -11000,11 +11043,11 @@ walk 16 6
 
 IX · Die gebrochenen Wege. 34 × 24 Felder, Quote 12, 210 Sekunden, Schwierigkeit 3/3.
 
-A verbindet den Knoten mit dem Westen oder Osten. Westlich liegen verzweigte Taschen, östlich ein Geröllhang. Jeder Bezirk reicht zusammen mit den zwei Startsmaragden; du darfst auch wechseln.
+A wählt den Zugang. Der Diamant links unter der Schiene trägt eine Last. Wo landet sie, wenn du den Stein von der Westtreppe aus nimmst? Schau am oberen Absatz nach einem Querweg zum Osthang.
 
-Hinweis: A verbindet den Knoten mit dem Westen oder Osten. Westlich liegen verzweigte Taschen, östlich ein Geröllhang. Jeder Bezirk reicht zusammen mit den zwei Startsmaragden; du darfst auch wechseln.
+Hinweis: A wählt den Zugang. Der Diamant links unter der Schiene trägt eine Last. Wo landet sie, wenn du den Stein von der Westtreppe aus nimmst? Schau am oberen Absatz nach einem Querweg zum Osthang.
 
-Geprüfter Durchlauf: 89 Takte / 8.9 Sekunden, 13 Kristallpunkte, 13 Wertungspunkte. Replay: public/replays/84.json.
+Geprüfter Durchlauf: 89 Takte / 8.9 Sekunden, 16 Kristallpunkte, 16 Wertungspunkte. Replay: public/replays/84.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -11014,10 +11057,10 @@ XXXXXXXXXXXXXXX.P.EXXXXXXXXXXXXXXX
 XXXXXXXXXX......MM......XXXXXXXXXX
 XXXXXXXXXX.XXXXXXXXXXXX.XXXXXXXXXX
 XXXXXXXXX················XXXXXXXXX
-XXXXXXXXXX.XXXXXXXXXXXX.XXXXXXXXXX
-XXXD...XXX.XXXXXXXXXXXX.XXXXXXXXXX
-XXX....XXX.XXXXXXXXXXXX.XXXXXXXXXX
-XXX...MXXX.XXXXXXXXX.D....R....XXX
+XXXXXXXXXM.XXXXXXXXXXXX.XXXXXXXXXX
+XXXD...XX.R.............XXXXXXXXXX
+XXX....XX.DXXXXXXXXXXXX.XXXXXXXXXX
+XXX....XX..XXXXXXXXX.D....R....XXX
 XXX........XXXXXXXXX......D....XXX
 XXXXXXXX.XXXXXXXXXXX...........XXX
 XXXXXXXX.XXXXXXXXXXXXXX.XXX...RXXX
@@ -11060,6 +11103,8 @@ Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 
 ```text
 harvest 15 4 3 1
+walk 9 9
+snap right
 harvest 2 7 10 15
 walk 18 3
 ```
@@ -11396,11 +11441,11 @@ walk 3 3
 
 IX · Die gebrochenen Wege. 22 × 17 Felder, Quote 3, 140 Sekunden, Schwierigkeit 3/3.
 
-Stelle A vom Eingang aus um. In der Werkstatt erreichst du B; dahinter führt die Rückschleife zum zweiten A-Hebel. Erst dort stellst du A zurück. Der Diamant liegt auf dieser Schleife.
+A gibt den Weg zu B frei. Am zweiten A-Hebel trägt der Diamant einen Fels. Nimmst du ihn von Westen, fällt der Fels auf den linken Bedienplatz. Wo erreichst du den Hebel dann noch?
 
-Hinweis: Stelle A vom Eingang aus um. In der Werkstatt erreichst du B; dahinter führt die Rückschleife zum zweiten A-Hebel. Erst dort stellst du A zurück. Der Diamant liegt auf dieser Schleife.
+Hinweis: A gibt den Weg zu B frei. Am zweiten A-Hebel trägt der Diamant einen Fels. Nimmst du ihn von Westen, fällt der Fels auf den linken Bedienplatz. Wo erreichst du den Hebel dann noch?
 
-Geprüfter Durchlauf: 39 Takte / 3.9 Sekunden, 3 Kristallpunkte, 3 Wertungspunkte. Replay: public/replays/88.json.
+Geprüfter Durchlauf: 41 Takte / 4.1 Sekunden, 3 Kristallpunkte, 3 Wertungspunkte. Replay: public/replays/88.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXX
@@ -11412,12 +11457,12 @@ XXXXX.XXXXXXXXXX.XXXXX
 XXXXX.XXXXXXXXXX.XXXXX
 XXXX·············XXXXX
 XXXXX.XXXXXXXX...XXXXX
-XXXXX.XXXX#XXX.X.XXXXX
-XXXXX........X.#.XXXXX
-XXXXX.XXXXX.XX.X.XXXXX
-XXXXXMXXXXX.XX.X.XXXXX
+XXXXX.XXXX#XXXRX.XXXXX
+XXXXX.......X.D#.XXXXX
+XXXXX.XXXXX.X....XXXXX
+XXXXXMXXXXX.X....XXXXX
 XXXXXXXXXX·········XXX
-XXXXXXXXXXX...D..XXXXX
+XXXXXXXXXXX......XXXXX
 XXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -11477,6 +11522,8 @@ use up
 walk 14 14
 walk 14 10
 use right
+move down
+move right
 walk 16 4
 ```
 
@@ -11560,32 +11607,32 @@ walk 19 12
 
 IX · Die gebrochenen Wege. 32 × 23 Felder, Quote 2, 230 Sekunden, Schwierigkeit 3/3.
 
-Beobachte den Schlüsselträger auf der Schiene und löse F passend aus. Der Schlüssel öffnet die Werkstür unten. B gibt zwei Felsen zur Umwandlung frei. Ihre Smaragde landen auf As Fahrbahn. Berge beide, bevor A den Ausgang öffnet. As Ausgangslage sperrt zugleich den Werkzugang.
+F lässt neben dem Fels für den Schlüsselträger ein Gegengewicht auf Bs Schiene fallen. Schiebe es von oben nach rechts auf A. Hinter der Sonnentür löst B zwei Felsen. Ihre Smaragde liegen auf As Fahrbahn. Wenn A weicht, wo landet dann dein Gegengewicht? Vom Nachbarschacht aus kannst du nachschieben.
 
-Hinweis: Beobachte den Schlüsselträger auf der Schiene und löse F passend aus. Der Schlüssel öffnet die Werkstür unten. B gibt zwei Felsen zur Umwandlung frei. Ihre Smaragde landen auf As Fahrbahn. Berge beide, bevor A den Ausgang öffnet. As Ausgangslage sperrt zugleich den Werkzugang.
+Hinweis: F lässt neben dem Fels für den Schlüsselträger ein Gegengewicht auf Bs Schiene fallen. Schiebe es von oben nach rechts auf A. Hinter der Sonnentür löst B zwei Felsen. Ihre Smaragde liegen auf As Fahrbahn. Wenn A weicht, wo landet dann dein Gegengewicht? Vom Nachbarschacht aus kannst du nachschieben.
 
-Geprüfter Durchlauf: 137 Takte / 13.7 Sekunden, 2 Kristallpunkte, 7 Wertungspunkte. Replay: public/replays/90.json.
+Geprüfter Durchlauf: 182 Takte / 18.2 Sekunden, 2 Kristallpunkte, 7 Wertungspunkte. Replay: public/replays/90.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXX..#.......RR.....XXXXXXXXXXXX
-XXXP....XXXXX·····X.XXXXXXXXXXXX
-XXX..#..XX#XX··XXXX.XXXXXXXXXXXX
-XXXXXXX.XX·XX··XXXX.XXXXXXXXXXXX
-XXXXXXX.XX·XX##XXXX.XXXXXXXXXXXX
-XXXXXXX.XX·XX··XXXX.XXXXXXXXXXXX
-XXXXXXX.XX·XX··XXXX.XXXXXXXXXXXX
+XXXXXXX.........RXXXXXXXXXXXXXXX
+XXXXXXX.XXXXXXX.#XXXXXXXXXXXXXXX
+XXX..#.......RR.·...XXXXXXXXXXXX
+XXXP....XXXXX·······XXXXXXXXXXXX
+XXX..#..XX#XX··XXX··XXXXXXXXXXXX
+XXXXXXX.XX·XX··XXX··XXXXXXXXXXXX
+XXXXXXX.XX·XX##XXX··XXXXXXXXXXXX
+XXXXXXX.XX·XX··XXX··XXXXXXXXXXXX
+XXXXXXX.XX·XX··XXX··XXXXXXXXXXXX
 XXXXXX·····················XXXXX
-XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX
-XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX
-XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX
-XXXXXXX...#.XXXXXXX.XXXXXXXXXXXX
-XXXXXXX.XXX.XXXXXXX.XXXXXXXXXXXX
-XXXXXXX.....XXXXXXXEXXXXXXXXXXXX
+XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX
+XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX
+XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX
+XXXXXXX...#.XXXXXX.XXXXXXXXXXXXX
+XXXXXXX.XXX.XXXXXX.XXXXXXXXXXXXX
+XXXXXXX.....XXXXXXEXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -11647,7 +11694,15 @@ Schlüsselträger:
 
 ```json
 {
-  "gates": [],
+  "gates": [
+    {
+      "id": "counter",
+      "label": "F",
+      "x": 16,
+      "y": 4,
+      "open": false
+    }
+  ],
   "dispensers": [
     {
       "id": "trap",
@@ -11663,15 +11718,17 @@ Schlüsselträger:
       "label": "F",
       "x": 5,
       "y": 5,
-      "gates": [],
+      "gates": [
+        "counter"
+      ],
       "dispensers": [
         "trap"
       ],
       "view": {
         "x": 3,
-        "y": 4,
-        "width": 25,
-        "height": 10
+        "y": 2,
+        "width": 18,
+        "height": 12
       }
     },
     {
@@ -11707,13 +11764,20 @@ Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 walk 5 6
 strike key up
 key key
+walk 7 3
+walk 15 3
+walk 15 6
+move right
+move right
+move right
 walk 11 16
 use left
 until 13 12 emerald
 harvest 13 12 2 1
 walk 5 6
 use down
-walk 19 18
+walk 18 5
+walk 18 18
 ```
 
 ## 91 – Die Rücktreppe
@@ -11876,27 +11940,27 @@ walk 2 4
 
 Das Herz des Berges. 24 × 16 Felder, Quote 4, 120 Sekunden, Schwierigkeit 3/3.
 
-Zwei Felsen, zwei Aufgaben: Bereite links den Auslass vor und schiebe einen Fels zur Rune. Der zweite gehört über den Kristallkäfer. Stelle ihn auf B und löse den Abwurf erst, wenn der Käfer darunter entlangläuft. Beide Erträge werden gebraucht.
+Den Auslass seitlich räumen, den ersten Fels zur Rune schieben und den Smaragd liegen lassen. Den zweiten von rechts ohne Pause über den Schacht in den linken Fallschacht schieben. Von links über den Smaragd rollen lassen. Erst jetzt den Smaragd nehmen und den Stein auf B schieben. Auf Weiß zielen und unten den Diamanten holen.
 
-Hinweis: Zwei Felsen, zwei Aufgaben: Bereite links den Auslass vor und schiebe einen Fels zur Rune. Der zweite gehört über den Kristallkäfer. Stelle ihn auf B und löse den Abwurf erst, wenn der Käfer darunter entlangläuft. Beide Erträge werden gebraucht.
+Hinweis: Räume den Auslass unter der Rune frei. Der erste Smaragd ist ein Lager für den zweiten Fels. Wie weit musst du ihn oben über den Schacht schieben, damit du ihn unten von links erreichst?
 
-Geprüfter Durchlauf: 106 Takte / 10.6 Sekunden, 4 Kristallpunkte, 14 Wertungspunkte. Replay: public/replays/93.json.
+Geprüfter Durchlauf: 123 Takte / 12.3 Sekunden, 4 Kristallpunkte, 14 Wertungspunkte. Replay: public/replays/93.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXX#XXXXXXXXX
-XXXXXX···RP·R····.....XX
-XXXXXX·XXX.XXXXX#XXXX.XX
-XXXXXX·XXX.XXXXX·XXXX.XX
-XXXXXX#XXX.XXXXX·XXXX.XX
-XXXXXX.XXX.XXXXX·XXXX.XX
-XXXXXX.XXX.XXX····C··.XX
-XXXXXX.......XXXXXXXX.XX
-XXXXXXXXXXXX.XXXXXXXX.XX
-XXXE..................XX
 XXXXXXXXXXXXXXXXXXXXXXXX
+XXX······RP·R········.XX
+XXX.·X·XXX.XXXXXXXXXX.XX
+XXX.·X·XXX.XXXXXXXXXX.XX
+XXX.·X#XXX.XXXXXXXXXX.XX
+XXX.··.·XX.XXX#XXXXXX.XX
+XXXXXX.··········.....XX
+XXXXXXXXXXXXXXXX#XXXX.XX
+XXXXXXXXXXXXXXXX·XXXX.XX
+XXXXXXXXXXXXX···C····.XX
+XXXXXXXXXXXXXXXXXXXXXEXX
 XXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXX
 ```
@@ -11930,7 +11994,7 @@ Zauberwände: Die angegebenen # Felder werden als Runenwand dargestellt; duratio
       "id": "shot",
       "label": "B",
       "x": 16,
-      "y": 5,
+      "y": 10,
       "open": false
     }
   ],
@@ -11939,16 +12003,16 @@ Zauberwände: Die angegebenen # Felder werden als Runenwand dargestellt; duratio
       "id": "shot-control",
       "label": "B",
       "x": 14,
-      "y": 3,
+      "y": 8,
       "gates": [
         "shot"
       ],
       "dispensers": [],
       "view": {
         "x": 13,
-        "y": 2,
+        "y": 7,
         "width": 10,
-        "height": 9
+        "height": 7
       }
     }
   ]
@@ -11959,27 +12023,42 @@ Zauberwände: Die angegebenen # Felder werden als Runenwand dargestellt; duratio
 Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 
 ```text
-walk 10 10
-walk 7 10
-walk 6 10
+walk 10 9
 walk 6 9
 snap up
 walk 10 4
 move left
 move left
 move left
-walk 11 4
+walk 21 4
+walk 13 4
+move left
+move left
+move left
+move left
+move left
+move left
+move left
+move left
+walk 3 8
+move right
+move right
+wait 2
+walk 6 9
 move right
 move right
 move right
 move right
-walk 14 4
+move right
+move right
+move right
+move right
+move right
+walk 14 9
 strike crystal-crawler up
-walk 21 9
-harvest 14 9 8 1
-walk 6 10
-harvest 6 8 1 3
-walk 3 12
+walk 21 12
+harvest 13 12 9 1
+walk 21 13
 ```
 
 ## 94 – Zwei Schlüssel, drei Türen
@@ -12195,9 +12274,9 @@ walk 3 4
 
 Der erste Zugang verschwindet hinter der Ernte.. 28 × 18 Felder, Quote 7, 75 Sekunden, Schwierigkeit 3/3.
 
-B ruft den einzigen Bohrer. Er öffnet den senkrechten Eingang und später den östlichen Rückstieg. Z lenkt ihn danach in den Seitenumlauf; schalte zurück, sobald er ganz darin ist. In der oberen Bucht erst die Erde neben dem Diamanten entfernen, dann sofort den Diamanten greifen: Der nachfolgende Fels verschließt unten deinen Eingang. Ohne Umlenkung brauchst du die vorher ausgegrabene Fangtasche unter der unterhöhlten Felslast.
+B ruft den einzigen Bohrer für Eingang und Rückstieg. Mit Z kannst du ihn in den Seitenumlauf lenken. Zurückschalten ist freiwillig. Ohne Z hilft eine vorbereitete Fangtasche unter der Last. Oben erst die Erde neben dem Diamanten entfernen, dann sofort zugreifen.
 
-Hinweis: B ruft den einzigen Bohrer. Er öffnet den senkrechten Eingang und später den östlichen Rückstieg. Z lenkt ihn danach in den Seitenumlauf; schalte zurück, sobald er ganz darin ist. In der oberen Bucht erst die Erde neben dem Diamanten entfernen, dann sofort den Diamanten greifen: Der nachfolgende Fels verschließt unten deinen Eingang. Ohne Umlenkung brauchst du die vorher ausgegrabene Fangtasche unter der unterhöhlten Felslast.
+Hinweis: B ruft den einzigen Bohrer für Eingang und Rückstieg. Mit Z kannst du ihn in den Seitenumlauf lenken. Zurückschalten ist freiwillig. Ohne Z hilft eine vorbereitete Fangtasche unter der Last. Oben erst die Erde neben dem Diamanten entfernen, dann sofort zugreifen.
 
 Geprüfter Durchlauf: 204 Takte / 20.4 Sekunden, 7 Kristallpunkte, 7 Wertungspunkte. Replay: public/replays/96.json.
 
@@ -12411,11 +12490,11 @@ move down
 
 Zwei geöffnete Umläufe, ein letzter Diamant.. 21 × 13 Felder, Quote 5, 90 Sekunden, Schwierigkeit 3/3.
 
-Die beiden Smaragde verschließen getrennte Käferumläufe. Berge beide und kehre über den äußeren Stollen zum Abwurf zurück. Beobachte die Farben: Erst die Fusion schafft den Kristallkäfer für den letzten Diamanten. Warte seitlich über der Abwurfspur und löse den einzigen Fels erst im richtigen Moment. Ein verpasster Umlauf lässt sich nachholen; Formenwechsel bleiben möglich. Der Sand hält den Diamanten, ein Fehlwurf sinkt dagegen in die Säure.
+Beobachte links den blauen Käfer vom geschützten Start aus. Er zieht an der Innenwand hoch und kommt unten wieder vorbei. Erst die Smaragde herauslösen, dann am Abwurf auf den weißen Käfer warten. Verpasst du ihn, lass die Erde stehen und beobachte die nächste Runde. Ein Fehlwurf kostet den einzigen Fels.
 
-Hinweis: Die beiden Smaragde verschließen getrennte Käferumläufe. Berge beide und kehre über den äußeren Stollen zum Abwurf zurück. Beobachte die Farben: Erst die Fusion schafft den Kristallkäfer für den letzten Diamanten. Warte seitlich über der Abwurfspur und löse den einzigen Fels erst im richtigen Moment. Ein verpasster Umlauf lässt sich nachholen; Formenwechsel bleiben möglich. Der Sand hält den Diamanten, ein Fehlwurf sinkt dagegen in die Säure.
+Hinweis: Beobachte links den blauen Käfer vom geschützten Start aus. Er zieht an der Innenwand hoch und kommt unten wieder vorbei. Erst die Smaragde herauslösen, dann am Abwurf auf den weißen Käfer warten. Verpasst du ihn, lass die Erde stehen und beobachte die nächste Runde. Ein Fehlwurf kostet den einzigen Fels.
 
-Geprüfter Durchlauf: 137 Takte / 13.7 Sekunden, 5 Kristallpunkte, 15 Wertungspunkte. Replay: public/replays/98.json.
+Geprüfter Durchlauf: 152 Takte / 15.2 Sekunden, 5 Kristallpunkte, 15 Wertungspunkte. Replay: public/replays/98.json.
 
 ```text
 XXXXXXXXXXXXXXXXXXXXX
@@ -12439,6 +12518,8 @@ In der Karte steht · für einen leeren Gang.
 Lösungsskript (Koordinaten ab 0 einschließlich Außenwand):
 
 ```text
+until 6 5 crawler
+until 5 6 crawler
 walk 8 7
 snap up
 walk 8 6
@@ -12461,20 +12542,20 @@ walk 3 11
 
 Eine Stütze ist wertvoller als ihre Punkte.. 17 × 13 Felder, Quote 6, 60 Sekunden, Schwierigkeit 3/3.
 
-Lass den Diamanten unter der Felslast liegen. Der Sand trägt ihn, lässt aber einen freigegebenen Fels durch. Stahlwangen verhindern vorheriges Abrollen. Die Seitenader reicht vollständig für die Quote; beide Arbeitsnischen bleiben erreichbar, wenn ein Kristall verrutscht. Kehre unten zurück: Der gefallene Fels würde direkt vor dem Ausgang stecken bleiben.
+Ein Diamant liegt gleich neben dir. Wohin fällt der Fels, wenn du ihn nimmst? Vergleiche die Punkte der Seitenader mit deiner Quote.
 
-Hinweis: Lass den Diamanten unter der Felslast liegen. Der Sand trägt ihn, lässt aber einen freigegebenen Fels durch. Stahlwangen verhindern vorheriges Abrollen. Die Seitenader reicht vollständig für die Quote; beide Arbeitsnischen bleiben erreichbar, wenn ein Kristall verrutscht. Kehre unten zurück: Der gefallene Fels würde direkt vor dem Ausgang stecken bleiben.
+Hinweis: Ein Diamant liegt gleich neben dir. Wohin fällt der Fels, wenn du ihn nimmst? Vergleiche die Punkte der Seitenader mit deiner Quote.
 
-Geprüfter Durchlauf: 19 Takte / 1.9 Sekunden, 6 Kristallpunkte, 6 Wertungspunkte. Replay: public/replays/99.json.
+Geprüfter Durchlauf: 30 Takte / 3.0 Sekunden, 6 Kristallpunkte, 6 Wertungspunkte. Replay: public/replays/99.json.
 
 ```text
 XXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXRXXX
-XXX··········DXXX
+XXX·········PDXXX
 XXX·XXXXXXXXX:XXX
-XXXPXXXXXXXXX·XXX
+XXX·XXXXXXXXX·XXX
 XXX·XXXXXXXXX·XXX
 XXX····.······EXX
 XXX..D..XXXXXXXXX
@@ -12791,13 +12872,13 @@ walk 20 12
 
 ```text
 walk 12 6
-wait 54
-walk 16 6
+wait 57
+walk 16 8
 walk 18 6
 walk 20 6
 walk 22 6
 walk 24 6
-walk 24 3
+walk 21 15
 ```
 
 ### 07 · Eine Runde abwarten
@@ -12840,6 +12921,49 @@ harvest 20 9 11 11
 harvest 8 5 11 15
 walk 33 21
 walk 33 3
+```
+
+### 10 · Vor der Explosion entkommen
+
+[Zeitgebundene Aufnahme](../public/replays/10-escape.json)
+
+```text
+walk 7 5
+walk 12 20
+walk 12 19
+snap up
+walk 12 20
+walk 10 20
+walk 10 18
+move right
+walk 11 12
+walk 12 12
+walk 14 12
+walk 16 12
+walk 18 12
+walk 19 12
+walk 19 13
+snap right
+wait 12
+walk 19 12
+walk 21 12
+walk 23 12
+walk 25 12
+walk 24 12
+walk 24 8
+walk 26 8
+until 28 6 crawler
+move right
+walk 27 9
+walk 27 9
+walk 27 10
+walk 29 10
+walk 29 8
+walk 30 8
+walk 34 6
+walk 34 4
+walk 36 3
+walk 37 3
 ```
 
 ### 10 · Felsfalle ansehen
@@ -13068,7 +13192,34 @@ walk 3 12
 walk 3 5
 ```
 
-### 18 · Abkürzung ansehen
+### 18 · Außenweg mit kleiner Nordrunde
+
+[Zeitgebundene Aufnahme](../public/replays/18-outerLean.json)
+
+```text
+walk 11 10
+move right
+wait 5
+walk 21 4
+harvest 23 3 18 3
+walk 42 27
+walk 39 27
+snap up
+walk 42 32
+walk 30 32
+walk 37 26
+move right
+walk 38 20
+use up
+harvest 29 16 17 20
+walk 30 14
+walk 14 14
+harvest 7 23 9 13
+walk 8 20
+walk 3 21
+```
+
+### 18 · Kurze Verbindung am Schacht
 
 [Zeitgebundene Aufnahme](../public/replays/18-shortcut.json)
 
@@ -13113,6 +13264,7 @@ walk 2 2
 walk 4 2
 strike key-first right
 key key-first
+walk 3 6
 harvest 4 6 13 17
 walk 26 29
 walk 26 27
@@ -13231,11 +13383,11 @@ walk 4 13
 move down
 walk 22 6
 move up
-harvest 13 5 5 5
 walk 16 17
 use down
 walk 20 17
 move right
+harvest 13 5 5 5
 walk 9 3
 ```
 
@@ -13249,6 +13401,24 @@ snap right
 wait 6
 harvest 3 3 9 2
 walk 14 6
+```
+
+### 27 · Nach dem Seitengriff außen herum
+
+[Zeitgebundene Aufnahme](../public/replays/27-outer.json)
+
+```text
+walk 10 17
+strike key-hunt right
+key key-hunt
+walk 22 10
+cross right 4
+snap right
+walk 25 10
+walk 25 13
+walk 29 13
+move up
+walk 4 3
 ```
 
 ### 28 · Versäumtes Erz nachholen
@@ -13453,6 +13623,33 @@ harvest 1 1 54 34
 walk 54 1
 ```
 
+### 38 · Vor der Übergabe den Diamanten bergen
+
+[Zeitgebundene Aufnahme](../public/replays/38-park.json)
+
+```text
+harvest 3 8 10 23
+walk 22 30
+move right
+walk 12 30
+clear 25 12
+walk 36 8
+walk 38 8
+walk 38 9
+strike sun right
+key sun
+walk 32 8
+use up
+harvest 26 4 23 24
+walk 48 23
+until 43 35 beetle
+walk 39 28
+use left
+quota 26 29 13 7
+walk 24 33
+walk 22 35
+```
+
 ### 39 · Von unten ernten
 
 [Zeitgebundene Aufnahme](../public/replays/39-lower.json)
@@ -13486,6 +13683,8 @@ walk 25 4
 walk 14 6
 use down
 rescue
+walk 21 7
+snap up
 harvest 8 11 8 1
 walk 3 17
 harvest 7 13 9 4
@@ -13555,6 +13754,17 @@ walk 31 15
 walk 33 15
 walk 33 4
 walk 32 4
+```
+
+### 44 · Am Netzrand ohne Fackel
+
+[Zeitgebundene Aufnahme](../public/replays/44-edge.json)
+
+```text
+walk 8 10
+harvest 19 3 8 6
+quota 28 10 9 7
+walk 37 4
 ```
 
 ### 44 · Kluft und Außenschacht
@@ -13738,8 +13948,6 @@ equip
 harvest 19 10 11 1
 walk 50 19
 use left
-walk 39 16
-use up
 walk 36 12
 equip
 snap right
@@ -13787,7 +13995,7 @@ walk 43 12
 strike sun-50 right
 key sun-50
 walk 35 23
-use left
+wait 2
 walk 30 21
 equip
 snap up
@@ -13838,7 +14046,7 @@ walk 43 12
 strike sun-50 right
 key sun-50
 walk 35 23
-use left
+wait 2
 walk 30 21
 equip
 snap up
@@ -14157,13 +14365,14 @@ snap left
 walk 3 9
 walk 3 12
 walk 24 12
+walk 24 12
 walk 25 9
 walk 25 6
 walk 21 9
 snap up
 walk 25 9
 walk 21 6
-snap left
+use up
 walk 25 6
 walk 25 9
 walk 22 9
@@ -14204,10 +14413,12 @@ snap down
 move up
 walk 10 9
 snap left
+walk 3 12
+walk 24 12
 walk 25 9
 walk 25 6
 walk 21 6
-snap left
+snap up
 snap left
 snap left
 walk 21 9
@@ -14415,6 +14626,29 @@ quota 2 6 3 6
 walk 16 2
 ```
 
+### 65 · Vor der Wurzel durch den Westbogen
+
+[Zeitgebundene Aufnahme](../public/replays/65-sprint.json)
+
+```text
+walk 13 4
+walk 13 5
+walk 10 5
+walk 10 9
+walk 11 9
+walk 11 12
+walk 12 12
+walk 12 9
+walk 10 9
+walk 10 7
+walk 4 7
+walk 4 2
+walk 17 2
+walk 17 4
+walk 15 4
+walk 15 5
+```
+
 ### 65 · Der Wache durch den Umlauf folgen
 
 [Zeitgebundene Aufnahme](../public/replays/65-followGuard.json)
@@ -14464,6 +14698,19 @@ clear 18 11
 walk 13 11
 walk 6 5
 walk 19 2
+```
+
+### 67 · Ostdiamanten und vierte Schleuse
+
+[Zeitgebundene Aufnahme](../public/replays/67-eastLift.json)
+
+```text
+walk 6 9
+walk 21 25
+walk 26 7
+use left
+walk 26 5
+walk 20 5
 ```
 
 ### 67 · Die mittlere Bucht abernten
@@ -14756,21 +15003,24 @@ walk 4 17
 [Zeitgebundene Aufnahme](../public/replays/76-twoDiamonds.json)
 
 ```text
-walk 3 3
+walk 18 12
+snap up
 walk 3 2
 use right
 walk 3 6
 walk 20 6
 walk 20 7
-walk 18 7
-walk 12 7
-walk 12 6
+walk 20 6
+walk 15 6
+walk 15 7
+walk 9 7
+walk 9 6
 walk 3 6
 walk 3 9
 use right
-wait 6
-harvest 5 11 15 1
-walk 21 11
+walk 6 12
+walk 18 12
+walk 10 13
 ```
 
 ### 77 · Das erste Werkstück als Diamant ernten
@@ -15033,10 +15283,13 @@ walk 18 3
 
 ```text
 harvest 15 4 3 1
-harvest 2 7 6 6
-walk 16 3
-use up
-harvest 20 9 8 4
+walk 9 9
+snap right
+walk 21 10
+walk 25 11
+snap right
+walk 9 8
+walk 9 7
 walk 18 3
 ```
 
@@ -15110,6 +15363,25 @@ harvest 10 14 2 5
 walk 3 3
 ```
 
+### 88 · Diamant von Westen nehmen
+
+[Zeitgebundene Aufnahme](../public/replays/88-side.json)
+
+```text
+walk 4 4
+use up
+walk 10 10
+use up
+walk 13 10
+snap right
+walk 13 12
+walk 14 12
+walk 15 12
+walk 16 10
+use left
+walk 16 4
+```
+
 ### 89 · Nach der Verschüttung reparieren
 
 [Zeitgebundene Aufnahme](../public/replays/89-recovery.json)
@@ -15158,21 +15430,30 @@ use left
 walk 19 12
 ```
 
-### 91 · Früher Diamant und mittlere Ader
+### 90 · Gegengewicht am Ausgang versetzen
 
-[Zeitgebundene Aufnahme](../public/replays/91-upperMiddle.json)
+[Zeitgebundene Aufnahme](../public/replays/90-counterweight.json)
 
 ```text
-walk 8 6
-snap down
+walk 5 6
+strike key up
+key key
+walk 7 3
+walk 15 3
+walk 15 6
 move right
-move down
 move right
-walk 10 10
-harvest 11 9 5 3
-walk 10 7
+wait 5
+walk 11 16
+use left
+until 13 12 emerald
+harvest 13 12 2 1
+walk 5 6
+use down
+walk 19 5
+walk 19 12
 move left
-walk 3 3
+walk 18 18
 ```
 
 ### 91 · Diamant erst auf dem Rückweg bergen
@@ -15278,21 +15559,6 @@ walk 8 7
 walk 3 3
 ```
 
-### 92 · Westlichen Riss öffnen
-
-[Zeitgebundene Aufnahme](../public/replays/92-west.json)
-
-```text
-walk 5 5
-until 7 9 beetle
-use down
-wait 62
-walk 7 11
-walk 9 11
-harvest 8 11 8 3
-walk 2 4
-```
-
 ### 92 · Östlichen Riss öffnen
 
 [Zeitgebundene Aufnahme](../public/replays/92-east.json)
@@ -15326,20 +15592,6 @@ use down
 walk 9 11
 harvest 8 11 8 3
 walk 2 4
-```
-
-### 94 · Westliche Zugangstür wählen
-
-[Zeitgebundene Aufnahme](../public/replays/94-west.json)
-
-```text
-wait 30
-key first
-walk 6 6
-harvest 2 7 5 10
-key return
-walk 6 6
-walk 14 1
 ```
 
 ### 94 · Östliche Zugangstür wählen
@@ -15415,6 +15667,30 @@ walk 9 10
 walk 3 4
 ```
 
+### 96 · Z nur einmal umlegen
+
+[Zeitgebundene Aufnahme](../public/replays/96-single.json)
+
+```text
+walk 14 10
+use left
+clear 9 10
+wait 60
+walk 8 16
+walk 12 16
+walk 17 16
+walk 22 16
+walk 24 7
+use left
+walk 11 6
+snap left
+snap left
+walk 18 6
+clear 18 7
+walk 15 8
+walk 14 8
+```
+
 ### 96 · Geröll in der Fangtasche aufnehmen
 
 [Zeitgebundene Aufnahme](../public/replays/96-catchPocket.json)
@@ -15463,11 +15739,36 @@ move down
 move left
 ```
 
+### 98 · Sofort zu den Smaragden
+
+[Zeitgebundene Aufnahme](../public/replays/98-immediate.json)
+
+```text
+walk 8 7
+snap up
+walk 8 6
+snap left
+walk 8 10
+walk 12 7
+snap up
+walk 12 6
+snap right
+walk 12 10
+walk 2 10
+walk 2 2
+walk 11 4
+strike crystal-crawler left
+harvest 4 4 13 3
+walk 3 11
+```
+
 ### 98 · Nächsten Abwurfumlauf nutzen
 
 [Zeitgebundene Aufnahme](../public/replays/98-missedCircuit.json)
 
 ```text
+until 6 5 crawler
+until 5 6 crawler
 walk 8 7
 snap up
 walk 8 6

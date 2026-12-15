@@ -62,11 +62,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 47
+          "ticks": 62
         },
         {
           "delay": 2,
-          "ticks": 47
+          "ticks": 62
         }
       ]
     },
@@ -101,11 +101,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 110
+          "ticks": 118
         },
         {
           "delay": 2,
-          "ticks": 111
+          "ticks": 119
         }
       ]
     },
@@ -153,11 +153,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 202
+          "ticks": 167
         },
         {
           "delay": 2,
-          "ticks": 203
+          "ticks": 167
         }
       ]
     },
@@ -348,11 +348,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 133
+          "ticks": 68
         },
         {
           "delay": 2,
-          "ticks": 133
+          "ticks": 68
         }
       ]
     },
@@ -452,11 +452,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 426
+          "ticks": 400
         },
         {
           "delay": 2,
-          "ticks": 426
+          "ticks": 400
         }
       ]
     },
@@ -491,11 +491,11 @@
       "phases": [
         {
           "delay": 1,
-          "ticks": 439
+          "ticks": 394
         },
         {
           "delay": 2,
-          "ticks": 439
+          "ticks": 394
         }
       ]
     },

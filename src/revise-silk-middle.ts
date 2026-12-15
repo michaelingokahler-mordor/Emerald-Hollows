@@ -42,6 +42,8 @@ function fireIslands(level:LevelDefinition,b:CaveDesign) {
     m.gates.push({id,label,x,y:3,open:false});
     m.levers.find(l=>l.id===label)!.gates.push(id);
   }
+  // A return pocket on the west side of the exit gate, outside the fire bridge.
+  b.rect(15,2,17,2).set(15,2,'D').set(16,2,'D').set(15,3,'.').set(16,3,'.');
   // Join the northern fuse to the lower fork. G2 cuts both southern branches;
   // G3 cuts just the purple beetle's island west of the fork.
   b.set(15,6,'.').set(15,5,'M');
@@ -65,9 +67,9 @@ function fireIslands(level:LevelDefinition,b:CaveDesign) {
     if(!webs.some(p=>p.x===x && p.y===y))webs.push({x,y});
   }
   describe(level,
-    'Der Ausgang liegt zwischen den Nordinseln. G1 öffnet den westlichen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.',
-    'The exit lies between the northern islands. G1 opens the western entrance and cuts the threads to the west vein. G2 opens the eastern entrance and cuts the southern islands off from a northern fire. G3 can protect just the southwestern beetle web. Set the switches from the middle passage and light the web from its edge.',
-    'walk 8 5; harvest 5 3 12 8; walk 19 16; use up; walk 29 16; equip; snap up; walk 27 16; cool; equip; walk 41 22; harvest 36 22 12 8; harvest 23 3 14 9; walk 20 3');
+    'Der Ausgang liegt zwischen den Nordinseln. Über dem Westzugang liegen zwei Diamanten. G1 öffnet diesen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.',
+    'The exit lies between the northern islands. Two diamonds lie above the western approach. G1 opens that entrance and cuts the threads to the west vein. G2 opens the eastern entrance and cuts the southern islands off from a northern fire. G3 can protect just the southwestern beetle web. Set the switches from the middle passage and light the web from its edge.',
+    'walk 8 5; harvest 5 3 12 8; walk 19 16; use up; walk 29 16; equip; snap up; walk 27 16; cool; equip; walk 41 22; harvest 36 22 12 8; harvest 23 3 14 9; walk 15 2; walk 20 3');
 }
 
 export function reviseSilkMiddle(base:LevelDefinition):LevelDefinition {

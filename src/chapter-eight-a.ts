@@ -86,9 +86,10 @@ const down75='walk 20 4; walk 20 17; harvest 19 12 1 1; harvest 18 17 1 1';
 const collect75='walk 9 17; until 8 17 emerald; snap left; wait 1; snap left; wait 1; snap left';
 const home75='walk 6 19; walk 4 17';
 const l75=define('75',leaf,5,150,81,
- ['Das Laub hinter dem Stein','Eine Ernte belegt den Heimweg','P bringt dich zur oberen Werkstatt Q. L löst drei Pflichtfelsen; ihre Smaragde belegen unten P und sperren die Rückreise von Q. Nimm den äußeren Abstieg, sammle dort zwei Smaragde und berge die Ladung von rechts. Z hält drei freiwillige Zusatzfelsen zurück. Der untere Erdstreifen führt zu einem versiegelten Elfenvorzimmer.'],
- ['Leaves Behind Stone','A harvest occupies the way home','P takes you to the upper workshop Q. L releases three required rocks; their emeralds occupy P below, blocking the return from Q. Take the outer descent, collect its two emeralds and recover the load from the right. Z holds three optional extra rocks. The lower earth passage leads to a sealed elven antechamber.'],
+ ['Das Laub hinter dem Stein','Eine Ernte belegt den Heimweg','L schickt die erste Ladung durch die Rune. Beobachte unten die Ankunft P. Kannst du von Q noch heimreisen? Am Außenabstieg liegen zwei Smaragde. Z ist eine freiwillige zweite Ladung.'],
+ ['Leaves Behind Stone','A harvest occupies the way home','L releases the first load through the rune. Watch the landing at P below. Can you still return from Q? Two emeralds lie on the outer descent. Z releases an optional second load.'],
  [start75,down75,collect75,home75].join('; '),{groups:[{id:'A',label:'A',durationTicks:300,tiles:[{x:8,y:11}]}]},m75);
+l75.lookouts=[12,13].map(x=>({at:{x,y:9},room:{x:6,y:4,width:10,height:15}}));
 l75.passages={keys:[],doors:[],portals:[{id:'P',pair:'workshop',x:8,y:17},{id:'Q',pair:'workshop',x:17,y:4}],secret:{branch:'twisted-elves',available:false,x:21,y:19}};
 
 l72.lookouts=[{at:{x:5,y:4},room:{x:3,y:2,width:6,height:11}},{at:{x:19,y:4},room:{x:16,y:2,width:6,height:11}}];

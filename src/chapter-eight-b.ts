@@ -8,21 +8,22 @@ function cave(id:string,name:string,subtitle:string,hint:string,english:NonNulla
   return {id,name,subtitle,hint,english,solution:hint,width:map.width,height:map.height,map:map.map(devices.mechanisms),quota,route,rulesVersion:MAGIC_RULES_VERSION,timeSeconds:100,parTicks:0,difficulty:3,...devices};
 }
 
-// 76: decide how much of a finite crop to refine. Five isolated raw feeds
-// share A; their products can be harvested on the upper gallery before B.
-// Unlike 75 the shorter route sacrifices yield. A mistaken first harvest is
-// recoverable, but all five emeralds plus the two fixed finds total only 7.
-const refine=new CaveDesign(24,15),refineXs=[6,9,12,15,18];
-refine.rect(3,2,3,12,'.').rect(3,6,20,7,' ').rect(3,11,21,11,' ').set(3,7,'P').set(3,3,'M').set(20,7,'M').set(21,11,'E');
-for(const x of refineXs)refine.set(x,2,'R').set(x,4,' ').rect(x,6,x,7,' ').set(x,9,' ').set(x,11,' ');
-const refineStart='walk 3 3; walk 3 2; use right; walk 3 6; walk 20 6; walk 20 7';
-const refineFinish='walk 3 6; walk 3 9; use right; wait 6; harvest 5 11 15 1; walk 21 11';
-const refineOne=refineStart+'; walk 18 7; walk 9 7; walk 9 6; '+refineFinish;
-const refineTwo=refineStart+'; walk 18 7; walk 12 7; walk 12 6; '+refineFinish;
+// 76: the three central feeds spill into acid. Only the two edges
+// can refine ore. The east outlet must be dug out BEFORE the second fall.
+const refine=new CaveDesign(24,16),refineXs=[6,9,12,15,18];
+refine.rect(3,2,3,12).rect(3,6,20,7,' ').rect(3,12,19,12)
+  .set(3,7,'P').set(3,3,'M').set(20,7,'M').set(10,13,'E');
+for(const x of refineXs)refine.set(x,2,'R').set(x,4,' ').set(x,9,' ');
+for(const x of [9,12,15])refine.set(x,10,'!');
+refine.set(6,11,' ').set(6,12,' ').set(18,11,'.').set(18,12,' ');
+const refineStart='walk 3 2; use right; walk 3 6; walk 20 6; walk 20 7';
+const refineFinish='walk 3 6; walk 3 9; use right; walk 6 12';
+const refineOne=refineStart+'; walk 9 7; walk 9 6; '+refineFinish+'; walk 10 13';
+const refineTwo='walk 18 12; snap up; '+refineStart+'; walk 20 6; walk 15 6; walk 15 7; walk 9 7; walk 9 6; '+refineFinish+'; walk 18 12; walk 10 13';
 const c76=cave('76','Der zweite Fall','Was du jetzt erntest, fehlt der nächsten Wand.',
-  'F öffnet fünf Zuführungen zu A. Auf den oberen Klappen warten Smaragde. Sammle einen Teil und öffne dann B mit T am linken Abstieg. Vier Smaragde, ein Diamant und beide Seitenfunde reichen genau. Zwei Diamanten erlauben eine verlorene Ladung. Wer sämtliche Smaragde oben nimmt, erreicht die Quote nicht.',
-  {name:'The Second Fall',subtitle:'What you harvest now cannot feed the next wall.',hint:'F opens five feeds to A. Emeralds wait on the upper shutters. Harvest a share, then use T on the left stairs to feed B. Four emeralds, one diamond and both side finds meet the quota exactly. Two diamonds allow a lost load. Taking every emerald leaves too little value.'},
-  refine,9,refineOne,{magic:{groups:[group('A',180,refineXs.map(x=>[x,5])),group('B',180,refineXs.map(x=>[x,10]))]},mechanisms:{gates:refineXs.flatMap((x,i)=>[gate('F'+i,x,3),gate('T'+i,x,8)]),levers:[lever('F',4,2,refineXs.map((_,i)=>'F'+i)),lever('T',4,9,refineXs.map((_,i)=>'T'+i))],dispensers:[]}});
+  'F speist fünf Schächte. Unter den drei mittleren Klappen liegt Säure. Nur außen verwandelt B die Smaragde beim zweiten Fall in Diamanten. Links ist der Auslass frei, rechts liegt noch Erde darunter. Wie viel musst du oben bergen, bevor du T öffnest?',
+  {name:'The Second Fall',subtitle:'What you harvest now cannot feed the next wall.',hint:'F feeds five shafts. Acid lies below the three middle shutters. Only the two outer runes B refine emeralds into diamonds on the second drop. The left outlet is clear. Earth still blocks the right one. How much must you harvest above before opening T?'},
+  refine,9,refineOne,{magic:{groups:[group('A',180,refineXs.map(x=>[x,5])),group('B',180,[[6,10],[18,10]])]},mechanisms:{gates:refineXs.flatMap((x,i)=>[gate('F'+i,x,3),gate('T'+i,x,8)]),levers:[lever('F',4,2,refineXs.map((_,i)=>'F'+i)),lever('T',4,9,refineXs.map((_,i)=>'T'+i))],dispensers:[]}});
 
 // 77: refine a diamond back into a horizontally pushable tool. A steel
 // partition separates the original magazine from the bench; the carrier's
@@ -70,8 +71,8 @@ const waterProduce='walk 6 5; use left; wait 12';
 const waterDrain='walk 6 7; use left; clear 10 14';
 const waterOre='walk 6 12; walk 8 14; harvest 10 10 8 5; walk 3 14';
 const c79=cave('79','Unter der Ernte','Mit dem Wasser verschwindet auch die Trennung.',
-  'F erzeugt über A und B zwei Diamanten. Sie sinken auf den Stahlboden. S legt das Becken trocken und öffnet damit den Weg zur Wache. G am linken Rand sperrt vorher ihren Seitenausgang. Du kannst zuerst abschirmen und pumpen oder erst produzieren und anschließend beim beobachteten Umlauf bergen. Die trockenen Funde allein reichen nicht; der Randweg bleibt offen.',
-  {name:'Beneath the Harvest',subtitle:'Draining the water also removes a barrier.',hint:'F produces two diamonds through A and B. They sink to the steel floor. S drains the pool and opens the connection to the guard. G on the left rim can shut its side exit first. Shield and drain before production, or produce first and harvest while watching the patrol. Dry finds alone are insufficient; the rim path stays open.'},
+  'F erzeugt zwei Diamanten. S legt das Becken trocken und öffnet zugleich den Weg zur Wache. G ist eine freiwillige Sicherung. Es sperrt ihren Seitenausgang. Ohne G beobachte vor dem Bergen die Patrouille.',
+  {name:'Beneath the Harvest',subtitle:'Draining the water also removes a barrier.',hint:'F produces two diamonds. S drains the pool and opens the way to the guard. G is optional protection that closes its side exit. Without G, watch the patrol before collecting.'},
   basin,7,'walk 7 9; use left; '+waterDrain+'; '+waterProduce+'; '+waterOre,{magic:{groups:[group('A',240,[[10,5],[14,5]]),group('B',240,[[10,8],[14,8]])]},hydrology:{sluice:'S'},mechanisms:{gates:[gate('F1',10,3),gate('F2',14,3),gate('G1',19,12,true)],levers:[lever('F',5,5,['F1','F2']),lever('S',5,7,[]),lever('G',6,9,['G1'])],dispensers:[]}});
 
 // 80: the manufactured rock first supports three diamonds above permanent
@@ -97,7 +98,7 @@ const c80=cave('80','Das Herz der Runengalerien','Erst eine Auflage, zuletzt der
   heart,12,heartTool+'; '+heartHarvest+'; '+heartEnd,{magic:{groups:[group('A',300,[[6,5]]),group('B',300,[[6,8]]),group('C',300,[[6,14]]),group('D',300,[[12,19]])]},mechanisms:{gates:[gate('F1',6,3),gate('T1',6,11),gate('V1',11,16,true),gate('D1',12,17),gate('Q1',12,8),gate('Q2',12,5),gate('Q3',12,2)],levers:[lever('F',4,3,['F1']),lever('T',4,9,['T1']),lever('V',11,14,['V1']),lever('D',4,19,['D1']),lever('1',9,12,['Q1']),lever('2',9,11,['Q2']),lever('3',9,10,['Q3'])],dispensers:[]},lookouts:[{at:{x:11,y:15},room:{x:8,y:9,width:6,height:9}}]});
 
 // Automated main-route measurements, not human completion times.
-c76.parTicks=79;c77.parTicks=108;c78.parTicks=167;c79.parTicks=75;c80.parTicks=185;
+c76.parTicks=63;c77.parTicks=108;c78.parTicks=167;c79.parTicks=75;c80.parTicks=185;
 export const RUNE_CAVES_B:LevelDefinition[]=[c76,c77,c78,c79,c80];
 export const RUNE_ROUTES_B:Record<string,Record<string,string>>={
   '76':{twoDiamonds:refineTwo},

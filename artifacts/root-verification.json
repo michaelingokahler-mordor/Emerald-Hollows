@@ -248,6 +248,22 @@
           ]
         },
         {
+          "name": "sprint",
+          "points": 5,
+          "stateHash": "f5bfff2e",
+          "checkpoints": [
+            "beforePulse",
+            "grown",
+            "midpoint"
+          ],
+          "serverChunks": 6,
+          "seconds": [
+            5.1,
+            5.2,
+            5.3
+          ]
+        },
+        {
           "name": "followGuard",
           "points": 5,
           "stateHash": "76ffe523",
@@ -323,14 +339,14 @@
     },
     {
       "id": "67",
-      "hash": "3b52c9b7",
+      "hash": "10aa0ce1",
       "quota": 5,
       "limitSeconds": 35,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "ef3feeaf",
+          "stateHash": "6cbb8d99",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -346,7 +362,7 @@
         {
           "name": "middleBay",
           "points": 5,
-          "stateHash": "c8611818",
+          "stateHash": "8cf68e4a",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -362,7 +378,7 @@
         {
           "name": "deepBay",
           "points": 10,
-          "stateHash": "80f58d10",
+          "stateHash": "62d8e448",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -374,33 +390,49 @@
             11.8,
             11.9
           ]
+        },
+        {
+          "name": "eastLift",
+          "points": 6,
+          "stateHash": "93246977",
+          "checkpoints": [
+            "beforePulse",
+            "grown",
+            "midpoint"
+          ],
+          "serverChunks": 8,
+          "seconds": [
+            7.1,
+            7.2,
+            7.3
+          ]
         }
       ]
     },
     {
       "id": "68",
-      "hash": "c250cbc9",
+      "hash": "2afdecd1",
       "quota": 5,
       "limitSeconds": 60,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "26a03c2d",
+          "stateHash": "aca3b190",
           "checkpoints": [
             "midpoint"
           ],
-          "serverChunks": 9,
+          "serverChunks": 10,
           "seconds": [
-            8.9,
-            9.2,
-            9.2
+            9.3,
+            9.6,
+            9.6
           ]
         },
         {
           "name": "upperReturn",
           "points": 5,
-          "stateHash": "d1b31c31",
+          "stateHash": "c795d04d",
           "checkpoints": [
             "beforePulse",
             "grown",

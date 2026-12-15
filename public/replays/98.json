@@ -5,6 +5,39 @@
   "levelHash": "bc9e812e",
   "practice": false,
   "inputs": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
     {
       "direction": "left"
     },
@@ -97,49 +130,7 @@
       "direction": "left"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
-    },
-    {
       "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "down"
-    },
-    {
-      "direction": "down"
-    },
-    {
-      "direction": "down"
-    },
-    {
-      "direction": "down"
     },
     {
       "direction": "left"
@@ -216,10 +207,6 @@
     {
       "direction": "down"
     },
-    {},
-    {},
-    {},
-    {},
     {},
     {},
     {},
@@ -321,5 +308,5 @@
       "direction": "down"
     }
   ],
-  "expectedHash": "0bf9ff79"
+  "expectedHash": "862a1ca5"
 }

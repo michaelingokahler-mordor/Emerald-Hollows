@@ -12,5 +12,6 @@ export const routesTwo:Record<string,Record<string,string>>={
   '17':{
     recovery:'walk 17 18; harvest 23 4 19 25; walk 35 18; use up; walk 19 12; move left; walk 35 18; use up; walk 17 13; snap up; walk 35 18; use up; walk 19 12; move left; wait 3; walk 3 12; walk 3 5'
   },
-  '18':{...CHAPTER_TWO_ROUTES['18']}
+  '18':{...CHAPTER_TWO_ROUTES['18'],
+    outerLean:CHAPTER_TWO_ROUTES['18'].safe.replace('harvest 23 3 18 13','harvest 23 3 18 3')}
 };

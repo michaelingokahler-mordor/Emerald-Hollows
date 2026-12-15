@@ -93,9 +93,9 @@ const west64='walk 11 3; walk 11 6; quota 2 6 3 6';
 const east64='walk 13 3; walk 13 8; walk 17 8; snap up; walk 19 8; snap up';
 const l64 = define('64',fork,8,30,104,3,
   ['Eine Ader bleibt offen','Zwei Tore vor getrennten Abbaugebieten',
-    'Stell Y, bevor du unter den beiden Felsen in die Erdstütze steigst. Geh sofort nach rechts. Die Felsen sinken, die Knospe öffnet sich. Zwei Smaragde liegen an der Treppe zur oberen Galerie. Lass für die verstreuten Smaragde den Westzulauf zu. Für die Diamanten öffne ihn. Im Osten hängt Geröll über der Ader.'],
+    'Y hält den Westzulauf anfangs geschlossen. So bleiben die verstreuten Smaragde im Westen frei. Für die Diamanten im Osten kannst du Y vor dem Abbau umlegen. Tritt unter den beiden Felsen sofort nach rechts aus der Falllinie.'],
   ['One Vein Stays Open','Two gates, two mining claims',
-    'Set Y before stepping into the earth beneath the two rocks. Step right at once. The rocks drop and the bud opens. Two emeralds lie on the stair up to the gallery. Keep the west feed closed to work the scattered emeralds. Open it for the diamonds instead. Watch the loose rock over the eastern vein.'],
+    'Y starts with the west feed closed, keeping the scattered western emeralds clear. For the eastern diamonds, switch Y before digging. Step right immediately to get out from under the two rocks.'],
   [enter64,pockets64,west64,'walk 16 2'].join('; '),m64);
 
 // 65. The inner chord forms one side of the guard's short circuit. Two doors
@@ -117,9 +117,9 @@ const upper65='walk 16 4; until 10 8 beetle; walk 17 7; walk 10 8; snap down';
 const lower65='walk 12 9; walk 11 9; snap left; harvest 11 12 2 1';
 const l65 = define('65',guard,5,30,110,3,
   ['Die Wache am Pfeiler','Eine Abzweigung in der Runde der Wache',
-    'P schließt beide Tore im inneren Käfergang und die Seitenluke der Diamantbucht. Schließ, wenn die Wache draußen ist. Hack von der Arbeitsnische die Scholle links von dir fort und tritt sofort zurück. Öffne nach der Versteinerung wieder. Oder lass die Scholle stehen und folge der Wache auf ihrer kurzen Runde. Zwei Smaragde liegen südlich der Bucht.'],
+    'Wo ist die Wache, wenn du die Bucht erreichst? Du kannst ihr bei intakter Scholle folgen. Oder schließe P, wenn sie draußen ist. Entferne die Scholle von der Nische aus und tritt zurück. Nach dem Versteinern kannst du P wieder öffnen.'],
   ['The Pillar Watch','A junction on the guard’s beat',
-    'P closes both doors in the inner beetle passage and the side hatch of the diamond bay. Close them with the guard outside. From the work niche, cut the earth to your left and step back at once. Reopen after the root hardens. Or leave the earth in place and follow the guard on its short circuit. Two emeralds lie south of the bay.'],
+    'Where is the guard when you reach the bay? Follow it with the earth plug intact, or close P while it is outside. Dig out the plug from the niche and step back. Once the root hardens, you can reopen P.'],
   [switch65,wake65,'walk 13 4; until 9 5 diamond',switch65,lower65,'walk 15 5'].join('; '),m65);
 
 export const ROOT_CAVES_A:LevelDefinition[]=[l61,l62,l63,l64,l65];
@@ -131,5 +131,7 @@ export const ROOT_ALTERNATES_A:Record<string,Record<string,string>>={
     secondChance:[cap63,release63,'wait 5',cap63,prepared63,cap63,reserve63,pick63,'walk 12 5'].join('; ')},
   '64':{eastVein:['walk 8 12; use up',enter64,pockets64,east64,'walk 16 2'].join('; '),
     earlyRaid:[enter64,'walk 13 3; walk 13 8; walk 17 8; snap up; walk 13 7',west64,'walk 16 2'].join('; ')},
-  '65':{followGuard:[upper65,'harvest 11 12 2 1; walk 17 11; walk 17 4; walk 15 5'].join('; ')},
+  '65':{
+    sprint:'walk 13 4; walk 13 5; walk 10 5; walk 10 9; walk 11 9; walk 11 12; walk 12 12; walk 12 9; walk 10 9; walk 10 7; walk 4 7; walk 4 2; walk 17 2; walk 17 4; walk 15 4; walk 15 5',
+    followGuard:[upper65,'harvest 11 12 2 1; walk 17 11; walk 17 4; walk 15 5'].join('; ')},
 };

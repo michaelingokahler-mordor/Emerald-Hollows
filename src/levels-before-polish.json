@@ -1,0 +1,2431 @@
+[
+  {
+    "id": "12",
+    "name": "Die zweite Runde",
+    "subtitle": "Beobachten, verbinden, sammeln",
+    "width": 36,
+    "height": 26,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXvXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXX XXX XXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX.#XX XXX XXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX .XX XXX XXXXXXXXXXXXX",
+      "XXXP............#. ... ........XXXXX",
+      "XXX.XXXXXXXXXXXXXX XXX XXXXXXX.XXXXX",
+      "XXX.XXXXXXXXXXXXXX XXX XXXXXXX.XXXXX",
+      "XXX.XXXXXXXXXXXXXX XXX^XXXXXXX.XXXXX",
+      "XXR...........XXXXXXX.....D......RXX",
+      "XX.M.........MXXXXXXXM....X.....M.XX",
+      "XX.X....M....XXXXXXXXX.....M....X.XX",
+      "XX......X.....XXXXXXX......X......XX",
+      "XX..XXXXXXX..DXXXXXXXM.XXXXXXXX...XX",
+      "XX...M......MXXXXXXXXX.M......M...XX",
+      "XX...X......X.XXXXXXX..XD..........X",
+      "XXM.....M.....XXXXXXX...X..M.....M.X",
+      "XXX..XXXXXXX..XXXXXXX...XXXXXXXX.X.X",
+      "XX...........MXXXXXXXM.............X",
+      "XX...........XXXXXXXXX.............X",
+      "XX...M....M...XXXXXXX...M.....M..M.X",
+      "XX...X....X...XXXXXXX...X.....X..X#X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXEX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 16,
+          "y": 7,
+          "open": false
+        },
+        {
+          "id": "G",
+          "label": "F",
+          "x": 34,
+          "y": 23,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F-lever",
+          "label": "F",
+          "x": 15,
+          "y": 5,
+          "gates": [
+            "F",
+            "G"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 13,
+            "y": 2,
+            "width": 11,
+            "height": 10
+          }
+        }
+      ],
+      "dispensers": []
+    },
+    "quota": 22,
+    "timeSeconds": 60,
+    "difficulty": 2,
+    "rulesVersion": "emerald-hollows/6",
+    "parTicks": 0,
+    "route": "harvest 2 11 12 13; walk 14 5; use right; walk 15 7; cross right 13; harvest 21 11 13 13; walk 34 24",
+    "hint": "In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Öffne F und quere die zwei Spuren, wenn zwischen den Käfern Platz ist. Sammle jenseits der Querung bis zur Quote.",
+    "solution": "In der Bucht vor F siehst du beide Patrouillen. Solange F geschlossen ist, kannst du ihre Runden gefahrlos verfolgen. Öffne F und quere die zwei Spuren, wenn zwischen den Käfern Platz ist. Sammle jenseits der Querung bis zur Quote.",
+    "english": {
+      "name": "The second circuit",
+      "subtitle": "Observe, connect, collect",
+      "hint": "The bay before F overlooks both patrols. While F is closed you can watch as many circuits as you like. Open F and cross the two tracks when you see a gap. Finish collecting on the far side."
+    },
+    "mining": {
+      "pits": []
+    }
+  },
+  {
+    "id": "21",
+    "name": "Der unterbrochene Ring",
+    "subtitle": "Die Torhallen",
+    "english": {
+      "name": "The Broken Ring",
+      "subtitle": "The Gate Halls",
+      "hint": "The first sun opens the ring entrance. A second carrier patrols beyond the lower outer bend. Its key opens the cross-passage and the exit alcove. Which side seams will you take on the long outward trip?"
+    },
+    "width": 44,
+    "height": 32,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXRXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XX......XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XX.P. X...............XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXX   XXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX..M..M..M...M........M...M...M...XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX...M..M..M..XXXXX.XXX..M..M..M...XXXXXXX",
+      "XXXX.XXXXXXXXXX.XXXXXDXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXX.XXXXXXXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXM..M..M.XXXXXXXXX..M..M.DXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXEXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX..M...M...M.........M...M...M....XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX...M..M..M.XXXXXX.XXX..M..M..M...XXXXXXX",
+      "XXXX.XXXXXXXXX.XXXXXX.XXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXX.XXXXXXDXXX.XXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXDM..M..XXXXXXXXXX..M..M.DXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX..M...M...M....M....M....M...M.......XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXRXXXXXXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXXX.....XXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXXX XXX.XXXXXXXXXXXXX.XXX",
+      "XXXXXXXXXXXXXXXXXXXXX    M...M...M...M...XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "door-first",
+          "seal": "sun",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "id": "door-link",
+          "seal": "sun",
+          "x": 20,
+          "y": 15
+        }
+      ],
+      "portals": []
+    },
+    "mechanisms": {
+      "gates": [],
+      "levers": [],
+      "dispensers": []
+    },
+    "quota": 48,
+    "timeSeconds": 130,
+    "difficulty": 2,
+    "rulesVersion": "emerald-hollows/6",
+    "route": "walk 2 3; walk 2 2; walk 4 2; strike key-first right; key key-first; walk 26 29; walk 26 27; walk 23 27; strike key-link left; key key-link; walk 21 15; move left; quota 4 6 36 24; walk 20 14",
+    "parTicks": 0,
+    "hint": "Die erste Sonne öffnet den Zugang zum Ring. Den zweiten Träger findest du hinter dem unteren Außenbogen. Sein Schlüssel öffnet die Querung zur Ausgangsnische. Welche Seitenadern nimmst du schon auf dem langen Hinweg mit?",
+    "solution": "Die erste Sonne öffnet den Zugang zum Ring. Den zweiten Träger findest du hinter dem unteren Außenbogen. Sein Schlüssel öffnet die Querung zur Ausgangsnische. Welche Seitenadern nimmst du schon auf dem langen Hinweg mit?",
+    "mining": {
+      "pits": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key-first",
+        "seal": "sun",
+        "x": 5,
+        "y": 4,
+        "direction": "right"
+      },
+      {
+        "id": "key-link",
+        "seal": "sun",
+        "x": 21,
+        "y": 29,
+        "direction": "right"
+      }
+    ],
+    "lookouts": [
+      {
+        "at": {
+          "x": 21,
+          "y": 15
+        },
+        "room": {
+          "x": 15,
+          "y": 12,
+          "width": 12,
+          "height": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Was aus der Tiefe kommt",
+    "subtitle": "Die hungrigen Adern",
+    "english": {
+      "name": "From the Depths",
+      "subtitle": "The Hungry Veins",
+      "hint": "The exit lies behind steel just above you. One worker emerges from P. As it digs west, collect ore below and cut a passing bay from the eastern bend. Follow the new tunnel home. Its recesses let you wait for the worker to pass."
+    },
+    "width": 28,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXX    XXXXXXXXXXXXXXXXXXX",
+      "XXXXX XX XXXXXXXXXXXXXXXXXXX",
+      "XXXXE    HHHHHHHHHHHH   #XXX",
+      "XXXXXXXXXXXX.XXXX.XXXX.XXXXX",
+      "XXXXP..XXXXXXXXXX...M..XXXXX",
+      "XXXX.X#XXXXXXXXXXXXXXX.XXXXX",
+      "XXXX.XXX.D....M.XXXXXX.XXXXX",
+      "XXXX.XXX.XXXXXX.XXXXXX.XXXXX",
+      "XXXX.XXX.XXXXXX.XXXXXX.XXXXX",
+      "XXXX.XXX.XXXXXX.XXXXXX.XXXXX",
+      "XXXX...M...........D...XXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "mechanisms": {
+      "gates": [],
+      "levers": [],
+      "dispensers": []
+    },
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": []
+    },
+    "mining": {
+      "pits": [
+        {
+          "id": "P",
+          "label": "P",
+          "x": 24,
+          "y": 4,
+          "direction": "left",
+          "delay": 24,
+          "interval": 0,
+          "maxAlive": 1,
+          "active": true,
+          "stock": 1
+        }
+      ]
+    },
+    "quota": 7,
+    "timeSeconds": 25,
+    "difficulty": 2,
+    "rulesVersion": "emerald-hollows/6",
+    "hint": "Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. An den Einbuchtungen kannst du den Käfer passieren lassen.",
+    "solution": "Direkt über dir liegt der Ausgang hinter Stahl. Aus P kommt ein einziger Arbeiter. Während er von Osten nach Westen gräbt, kannst du unten sammeln und vom östlichen Bogen aus eine Bucht in der Stollenwand vorbereiten. Folge dem geöffneten Stollen zum Ausgang. An den Einbuchtungen kannst du den Käfer passieren lassen.",
+    "route": "walk 7 12; walk 9 8; walk 19 12; walk 20 6; walk 17 5; clear 9 4; walk 4 4",
+    "parTicks": 0,
+    "keyCarriers": []
+  },
+  {
+    "id": "42",
+    "name": "Fünfzehn Sekunden",
+    "subtitle": "Die Seidenstollen",
+    "english": {
+      "name": "Fifteen Seconds",
+      "subtitle": "The Silk Tunnels",
+      "hint": "G1 opens the outer loop, the feeding gate and the ore shelf below the beetle track. You have 15 seconds to free a beetle with the pickaxe and a direction. It stays stunned for three seconds. You can also keep mining on the outer loop while the cocoon matures."
+    },
+    "width": 32,
+    "height": 22,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXM.P..........XXXXXXXXXXXXXXXXX",
+      "XXX.XXXXXXXXXX.XXXXXXXXXXXXXXXXX",
+      "XXX.XXXXXX......XXXXXXXXXXXXXXXX",
+      "XXX.XXXXXX.XXX#.X        XXXXXXX",
+      "XXX.XXXXXX     #X        XXXXXXX",
+      "XXX.XXXXXX   >  #        XXXXXXX",
+      "XXX.XXXXXXXX#XXXX        ..XXXXX",
+      "XXX.XXXXD..M...DX        X.XXXXX",
+      "XXX.XXXXXXXXXXXXXXXXXX.......XXX",
+      "XXX.XXX.........XXXXXX.M....EXXX",
+      "XXX.XXX.M....M..XXXXXX...M...XXX",
+      "XXX.XXX...M...D.XXXXXX....DM.XXX",
+      "XXX.XXX.........XXXXXX.......XXX",
+      "XXX..... .........#........XXXXX",
+      "XXXXXXXX >    XXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "RESCUE",
+          "label": "G1",
+          "x": 15,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "FEED",
+          "label": "G1",
+          "x": 16,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "ROUND",
+          "label": "G1",
+          "x": 18,
+          "y": 17,
+          "open": false
+        },
+        {
+          "id": "SHELF",
+          "label": "G1",
+          "x": 12,
+          "y": 10,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "G1",
+          "label": "G1",
+          "x": 14,
+          "y": 7,
+          "gates": [
+            "FEED",
+            "ROUND",
+            "RESCUE",
+            "SHELF"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    },
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": []
+    },
+    "mining": {
+      "pits": []
+    },
+    "keyCarriers": [],
+    "silk": {
+      "spiders": [
+        {
+          "x": 18,
+          "y": 9,
+          "direction": "left"
+        }
+      ],
+      "webs": [
+        {
+          "x": 10,
+          "y": 8
+        },
+        {
+          "x": 11,
+          "y": 8
+        },
+        {
+          "x": 12,
+          "y": 8
+        },
+        {
+          "x": 13,
+          "y": 8
+        },
+        {
+          "x": 14,
+          "y": 8
+        },
+        {
+          "x": 17,
+          "y": 8
+        },
+        {
+          "x": 18,
+          "y": 8
+        },
+        {
+          "x": 19,
+          "y": 8
+        },
+        {
+          "x": 20,
+          "y": 8
+        },
+        {
+          "x": 21,
+          "y": 8
+        },
+        {
+          "x": 22,
+          "y": 8
+        },
+        {
+          "x": 23,
+          "y": 8
+        },
+        {
+          "x": 24,
+          "y": 8
+        },
+        {
+          "x": 10,
+          "y": 9
+        },
+        {
+          "x": 11,
+          "y": 9
+        },
+        {
+          "x": 12,
+          "y": 9
+        },
+        {
+          "x": 13,
+          "y": 9
+        },
+        {
+          "x": 14,
+          "y": 9
+        },
+        {
+          "x": 15,
+          "y": 9
+        },
+        {
+          "x": 17,
+          "y": 9
+        },
+        {
+          "x": 18,
+          "y": 9
+        },
+        {
+          "x": 19,
+          "y": 9
+        },
+        {
+          "x": 20,
+          "y": 9
+        },
+        {
+          "x": 21,
+          "y": 9
+        },
+        {
+          "x": 22,
+          "y": 9
+        },
+        {
+          "x": 23,
+          "y": 9
+        },
+        {
+          "x": 24,
+          "y": 9
+        },
+        {
+          "x": 17,
+          "y": 10
+        },
+        {
+          "x": 18,
+          "y": 10
+        },
+        {
+          "x": 19,
+          "y": 10
+        },
+        {
+          "x": 20,
+          "y": 10
+        },
+        {
+          "x": 21,
+          "y": 10
+        },
+        {
+          "x": 22,
+          "y": 10
+        },
+        {
+          "x": 23,
+          "y": 10
+        },
+        {
+          "x": 24,
+          "y": 10
+        }
+      ]
+    },
+    "quota": 9,
+    "timeSeconds": 85,
+    "difficulty": 2,
+    "rulesVersion": "emerald-hollows/7",
+    "route": "walk 14 6; use down; walk 3 17; harvest 7 13 9 4; walk 20 17; harvest 22 12 7 5; walk 28 13",
+    "hint": "G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.",
+    "solution": "G1 öffnet die äußere Runde, das Futtertor und die Erznische unter der Käferbahn. Am Kokon hast du 15 Sekunden für die Rettung mit Hacke und Richtung. Der befreite Käfer bleibt drei Sekunden betäubt. Du kannst auch auf der Außenrunde sammeln, während der Kokon reift.",
+    "parTicks": 0
+  },
+  {
+    "id": "47",
+    "name": "Die Feuerinseln",
+    "subtitle": "Die Seidenstollen",
+    "english": {
+      "name": "The Fire Islands",
+      "subtitle": "The Silk Tunnels",
+      "hint": "The exit lies between the northern islands. G1 opens the western entrance and cuts the threads to the west vein. G2 opens the eastern entrance and cuts the southern islands off from a northern fire. G3 can protect just the southwestern beetle web. Set the switches from the middle passage and light the web from its edge."
+    },
+    "width": 52,
+    "height": 34,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXX............ # E #              XXXXXXXXXXXXXXX",
+      "XXXXX.M....M.....XXXXXX              XXXXXXXXXXXXXXX",
+      "XXXXX... ......M.XXXXXX            M XXXXXXXXXXXX.XX",
+      "XXXXX...M........XXXXXX              XXXXXXXXXXXX.XX",
+      "XXXXX....          #                 XXXXXXXXXXXX.XX",
+      "XXXXX.........M..XXXXXX>             XXXXXXXXXXXX.XX",
+      "XXXXX........D...XXXXXX           C  XXXXXXXXXXXX.XX",
+      "XXXXX............XXXXXX              XXXXXXXXXXXX.XX",
+      "XXXXXXXXXX.XXXXXXXXXXXX              XXXXXXXXXXXX.XX",
+      "XXXXXXXXXX.XXXXXXXXXXXXXXXXXX X XXXXXXXXXXXXXXXXX.XX",
+      "XXXXXXXXXX.XXXXXXXXXXXXXXXXXX X XXXXXXXXXXXXXXXXX.XX",
+      "XXXXXXXXXX.XXXXXXXXXXXXXXXXXX X XXXXXXXXXXXXXXXXX.XX",
+      "XXXXXXXXXX.XXXXXXXX#XXXXXX#X# X XXXXXXXXXXXXXXXXX.XX",
+      "XXXP........................... ..................XX",
+      "XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXX XXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXX#XXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXX XXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXX XXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXX XXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXX                 XXXXXX XXXX...R........XXXX",
+      "XXXXXXXX                 XXXXXX XXXX.M.R....M...XXXX",
+      "XXXXXXXX  M              XXXXXX .......MM....R..XXXX",
+      "XXXXXXXX            M    XXXXXX XXXX.........M..XXXX",
+      "XXXXXXXX                     #             .....XXXX",
+      "XXXXXXXX     M           XXXXXXXXXXX..D... D..M.XXXX",
+      "XXXXXXXX    l         D  XXXXXXXXXXX...M.. .....XXXX",
+      "XXXXXXXX                 XXXXXXXXXXX......      XXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "NORTH",
+          "label": "G1",
+          "x": 19,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "EAST",
+          "label": "G2",
+          "x": 31,
+          "y": 18,
+          "open": true
+        },
+        {
+          "id": "SOUTH",
+          "label": "G3",
+          "x": 29,
+          "y": 26,
+          "open": true
+        },
+        {
+          "id": "WEST",
+          "label": "G1",
+          "x": 18,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "EAST-EXIT",
+          "label": "G2",
+          "x": 22,
+          "y": 3,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "G1",
+          "label": "G1",
+          "x": 19,
+          "y": 15,
+          "gates": [
+            "NORTH",
+            "WEST"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "G2",
+          "label": "G2",
+          "x": 26,
+          "y": 15,
+          "gates": [
+            "EAST",
+            "EAST-EXIT"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "G3",
+          "label": "G3",
+          "x": 28,
+          "y": 15,
+          "gates": [
+            "SOUTH"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    },
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": []
+    },
+    "mining": {
+      "pits": []
+    },
+    "keyCarriers": [],
+    "silk": {
+      "spiders": [
+        {
+          "x": 28,
+          "y": 8,
+          "direction": "right"
+        },
+        {
+          "x": 44,
+          "y": 29,
+          "direction": "left"
+        },
+        {
+          "x": 47,
+          "y": 29,
+          "direction": "left"
+        }
+      ],
+      "webs": [
+        {
+          "x": 23,
+          "y": 7
+        },
+        {
+          "x": 24,
+          "y": 7
+        },
+        {
+          "x": 25,
+          "y": 7
+        },
+        {
+          "x": 26,
+          "y": 7
+        },
+        {
+          "x": 27,
+          "y": 7
+        },
+        {
+          "x": 28,
+          "y": 7
+        },
+        {
+          "x": 29,
+          "y": 7
+        },
+        {
+          "x": 30,
+          "y": 7
+        },
+        {
+          "x": 31,
+          "y": 7
+        },
+        {
+          "x": 32,
+          "y": 7
+        },
+        {
+          "x": 33,
+          "y": 7
+        },
+        {
+          "x": 34,
+          "y": 7
+        },
+        {
+          "x": 35,
+          "y": 7
+        },
+        {
+          "x": 23,
+          "y": 3
+        },
+        {
+          "x": 24,
+          "y": 3
+        },
+        {
+          "x": 25,
+          "y": 3
+        },
+        {
+          "x": 26,
+          "y": 3
+        },
+        {
+          "x": 27,
+          "y": 3
+        },
+        {
+          "x": 28,
+          "y": 3
+        },
+        {
+          "x": 29,
+          "y": 3
+        },
+        {
+          "x": 30,
+          "y": 3
+        },
+        {
+          "x": 31,
+          "y": 3
+        },
+        {
+          "x": 32,
+          "y": 3
+        },
+        {
+          "x": 33,
+          "y": 3
+        },
+        {
+          "x": 34,
+          "y": 3
+        },
+        {
+          "x": 35,
+          "y": 3
+        },
+        {
+          "x": 36,
+          "y": 3
+        },
+        {
+          "x": 23,
+          "y": 4
+        },
+        {
+          "x": 24,
+          "y": 4
+        },
+        {
+          "x": 25,
+          "y": 4
+        },
+        {
+          "x": 26,
+          "y": 4
+        },
+        {
+          "x": 27,
+          "y": 4
+        },
+        {
+          "x": 28,
+          "y": 4
+        },
+        {
+          "x": 29,
+          "y": 4
+        },
+        {
+          "x": 30,
+          "y": 4
+        },
+        {
+          "x": 31,
+          "y": 4
+        },
+        {
+          "x": 32,
+          "y": 4
+        },
+        {
+          "x": 33,
+          "y": 4
+        },
+        {
+          "x": 34,
+          "y": 4
+        },
+        {
+          "x": 35,
+          "y": 4
+        },
+        {
+          "x": 36,
+          "y": 4
+        },
+        {
+          "x": 23,
+          "y": 5
+        },
+        {
+          "x": 24,
+          "y": 5
+        },
+        {
+          "x": 25,
+          "y": 5
+        },
+        {
+          "x": 26,
+          "y": 5
+        },
+        {
+          "x": 27,
+          "y": 5
+        },
+        {
+          "x": 28,
+          "y": 5
+        },
+        {
+          "x": 29,
+          "y": 5
+        },
+        {
+          "x": 30,
+          "y": 5
+        },
+        {
+          "x": 31,
+          "y": 5
+        },
+        {
+          "x": 32,
+          "y": 5
+        },
+        {
+          "x": 33,
+          "y": 5
+        },
+        {
+          "x": 34,
+          "y": 5
+        },
+        {
+          "x": 36,
+          "y": 5
+        },
+        {
+          "x": 23,
+          "y": 6
+        },
+        {
+          "x": 24,
+          "y": 6
+        },
+        {
+          "x": 25,
+          "y": 6
+        },
+        {
+          "x": 26,
+          "y": 6
+        },
+        {
+          "x": 27,
+          "y": 6
+        },
+        {
+          "x": 28,
+          "y": 6
+        },
+        {
+          "x": 29,
+          "y": 6
+        },
+        {
+          "x": 30,
+          "y": 6
+        },
+        {
+          "x": 31,
+          "y": 6
+        },
+        {
+          "x": 32,
+          "y": 6
+        },
+        {
+          "x": 33,
+          "y": 6
+        },
+        {
+          "x": 34,
+          "y": 6
+        },
+        {
+          "x": 35,
+          "y": 6
+        },
+        {
+          "x": 36,
+          "y": 6
+        },
+        {
+          "x": 36,
+          "y": 7
+        },
+        {
+          "x": 23,
+          "y": 8
+        },
+        {
+          "x": 24,
+          "y": 8
+        },
+        {
+          "x": 25,
+          "y": 8
+        },
+        {
+          "x": 26,
+          "y": 8
+        },
+        {
+          "x": 27,
+          "y": 8
+        },
+        {
+          "x": 28,
+          "y": 8
+        },
+        {
+          "x": 29,
+          "y": 8
+        },
+        {
+          "x": 30,
+          "y": 8
+        },
+        {
+          "x": 31,
+          "y": 8
+        },
+        {
+          "x": 32,
+          "y": 8
+        },
+        {
+          "x": 33,
+          "y": 8
+        },
+        {
+          "x": 34,
+          "y": 8
+        },
+        {
+          "x": 35,
+          "y": 8
+        },
+        {
+          "x": 36,
+          "y": 8
+        },
+        {
+          "x": 23,
+          "y": 9
+        },
+        {
+          "x": 24,
+          "y": 9
+        },
+        {
+          "x": 25,
+          "y": 9
+        },
+        {
+          "x": 26,
+          "y": 9
+        },
+        {
+          "x": 27,
+          "y": 9
+        },
+        {
+          "x": 28,
+          "y": 9
+        },
+        {
+          "x": 29,
+          "y": 9
+        },
+        {
+          "x": 30,
+          "y": 9
+        },
+        {
+          "x": 31,
+          "y": 9
+        },
+        {
+          "x": 32,
+          "y": 9
+        },
+        {
+          "x": 33,
+          "y": 9
+        },
+        {
+          "x": 34,
+          "y": 9
+        },
+        {
+          "x": 35,
+          "y": 9
+        },
+        {
+          "x": 36,
+          "y": 9
+        },
+        {
+          "x": 23,
+          "y": 10
+        },
+        {
+          "x": 24,
+          "y": 10
+        },
+        {
+          "x": 25,
+          "y": 10
+        },
+        {
+          "x": 26,
+          "y": 10
+        },
+        {
+          "x": 27,
+          "y": 10
+        },
+        {
+          "x": 28,
+          "y": 10
+        },
+        {
+          "x": 29,
+          "y": 10
+        },
+        {
+          "x": 30,
+          "y": 10
+        },
+        {
+          "x": 31,
+          "y": 10
+        },
+        {
+          "x": 32,
+          "y": 10
+        },
+        {
+          "x": 33,
+          "y": 10
+        },
+        {
+          "x": 34,
+          "y": 10
+        },
+        {
+          "x": 35,
+          "y": 10
+        },
+        {
+          "x": 36,
+          "y": 10
+        },
+        {
+          "x": 23,
+          "y": 11
+        },
+        {
+          "x": 24,
+          "y": 11
+        },
+        {
+          "x": 25,
+          "y": 11
+        },
+        {
+          "x": 26,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 28,
+          "y": 11
+        },
+        {
+          "x": 29,
+          "y": 11
+        },
+        {
+          "x": 30,
+          "y": 11
+        },
+        {
+          "x": 31,
+          "y": 11
+        },
+        {
+          "x": 32,
+          "y": 11
+        },
+        {
+          "x": 33,
+          "y": 11
+        },
+        {
+          "x": 34,
+          "y": 11
+        },
+        {
+          "x": 35,
+          "y": 11
+        },
+        {
+          "x": 36,
+          "y": 11
+        },
+        {
+          "x": 29,
+          "y": 12
+        },
+        {
+          "x": 29,
+          "y": 13
+        },
+        {
+          "x": 29,
+          "y": 14
+        },
+        {
+          "x": 29,
+          "y": 15
+        },
+        {
+          "x": 8,
+          "y": 22
+        },
+        {
+          "x": 9,
+          "y": 22
+        },
+        {
+          "x": 10,
+          "y": 22
+        },
+        {
+          "x": 11,
+          "y": 22
+        },
+        {
+          "x": 12,
+          "y": 22
+        },
+        {
+          "x": 13,
+          "y": 22
+        },
+        {
+          "x": 14,
+          "y": 22
+        },
+        {
+          "x": 15,
+          "y": 22
+        },
+        {
+          "x": 16,
+          "y": 22
+        },
+        {
+          "x": 17,
+          "y": 22
+        },
+        {
+          "x": 18,
+          "y": 22
+        },
+        {
+          "x": 19,
+          "y": 22
+        },
+        {
+          "x": 20,
+          "y": 22
+        },
+        {
+          "x": 21,
+          "y": 22
+        },
+        {
+          "x": 22,
+          "y": 22
+        },
+        {
+          "x": 23,
+          "y": 22
+        },
+        {
+          "x": 24,
+          "y": 22
+        },
+        {
+          "x": 8,
+          "y": 23
+        },
+        {
+          "x": 9,
+          "y": 23
+        },
+        {
+          "x": 10,
+          "y": 23
+        },
+        {
+          "x": 11,
+          "y": 23
+        },
+        {
+          "x": 12,
+          "y": 23
+        },
+        {
+          "x": 13,
+          "y": 23
+        },
+        {
+          "x": 14,
+          "y": 23
+        },
+        {
+          "x": 15,
+          "y": 23
+        },
+        {
+          "x": 16,
+          "y": 23
+        },
+        {
+          "x": 17,
+          "y": 23
+        },
+        {
+          "x": 18,
+          "y": 23
+        },
+        {
+          "x": 19,
+          "y": 23
+        },
+        {
+          "x": 20,
+          "y": 23
+        },
+        {
+          "x": 21,
+          "y": 23
+        },
+        {
+          "x": 22,
+          "y": 23
+        },
+        {
+          "x": 23,
+          "y": 23
+        },
+        {
+          "x": 24,
+          "y": 23
+        },
+        {
+          "x": 8,
+          "y": 24
+        },
+        {
+          "x": 9,
+          "y": 24
+        },
+        {
+          "x": 11,
+          "y": 24
+        },
+        {
+          "x": 12,
+          "y": 24
+        },
+        {
+          "x": 13,
+          "y": 24
+        },
+        {
+          "x": 14,
+          "y": 24
+        },
+        {
+          "x": 15,
+          "y": 24
+        },
+        {
+          "x": 16,
+          "y": 24
+        },
+        {
+          "x": 17,
+          "y": 24
+        },
+        {
+          "x": 18,
+          "y": 24
+        },
+        {
+          "x": 19,
+          "y": 24
+        },
+        {
+          "x": 20,
+          "y": 24
+        },
+        {
+          "x": 21,
+          "y": 24
+        },
+        {
+          "x": 22,
+          "y": 24
+        },
+        {
+          "x": 23,
+          "y": 24
+        },
+        {
+          "x": 24,
+          "y": 24
+        },
+        {
+          "x": 8,
+          "y": 25
+        },
+        {
+          "x": 9,
+          "y": 25
+        },
+        {
+          "x": 10,
+          "y": 25
+        },
+        {
+          "x": 11,
+          "y": 25
+        },
+        {
+          "x": 12,
+          "y": 25
+        },
+        {
+          "x": 13,
+          "y": 25
+        },
+        {
+          "x": 14,
+          "y": 25
+        },
+        {
+          "x": 15,
+          "y": 25
+        },
+        {
+          "x": 16,
+          "y": 25
+        },
+        {
+          "x": 17,
+          "y": 25
+        },
+        {
+          "x": 18,
+          "y": 25
+        },
+        {
+          "x": 19,
+          "y": 25
+        },
+        {
+          "x": 21,
+          "y": 25
+        },
+        {
+          "x": 22,
+          "y": 25
+        },
+        {
+          "x": 23,
+          "y": 25
+        },
+        {
+          "x": 24,
+          "y": 25
+        },
+        {
+          "x": 8,
+          "y": 26
+        },
+        {
+          "x": 9,
+          "y": 26
+        },
+        {
+          "x": 10,
+          "y": 26
+        },
+        {
+          "x": 11,
+          "y": 26
+        },
+        {
+          "x": 12,
+          "y": 26
+        },
+        {
+          "x": 13,
+          "y": 26
+        },
+        {
+          "x": 14,
+          "y": 26
+        },
+        {
+          "x": 15,
+          "y": 26
+        },
+        {
+          "x": 16,
+          "y": 26
+        },
+        {
+          "x": 17,
+          "y": 26
+        },
+        {
+          "x": 18,
+          "y": 26
+        },
+        {
+          "x": 19,
+          "y": 26
+        },
+        {
+          "x": 20,
+          "y": 26
+        },
+        {
+          "x": 21,
+          "y": 26
+        },
+        {
+          "x": 22,
+          "y": 26
+        },
+        {
+          "x": 23,
+          "y": 26
+        },
+        {
+          "x": 24,
+          "y": 26
+        },
+        {
+          "x": 8,
+          "y": 27
+        },
+        {
+          "x": 9,
+          "y": 27
+        },
+        {
+          "x": 10,
+          "y": 27
+        },
+        {
+          "x": 11,
+          "y": 27
+        },
+        {
+          "x": 12,
+          "y": 27
+        },
+        {
+          "x": 14,
+          "y": 27
+        },
+        {
+          "x": 15,
+          "y": 27
+        },
+        {
+          "x": 16,
+          "y": 27
+        },
+        {
+          "x": 17,
+          "y": 27
+        },
+        {
+          "x": 18,
+          "y": 27
+        },
+        {
+          "x": 19,
+          "y": 27
+        },
+        {
+          "x": 20,
+          "y": 27
+        },
+        {
+          "x": 21,
+          "y": 27
+        },
+        {
+          "x": 22,
+          "y": 27
+        },
+        {
+          "x": 23,
+          "y": 27
+        },
+        {
+          "x": 24,
+          "y": 27
+        },
+        {
+          "x": 8,
+          "y": 28
+        },
+        {
+          "x": 9,
+          "y": 28
+        },
+        {
+          "x": 10,
+          "y": 28
+        },
+        {
+          "x": 11,
+          "y": 28
+        },
+        {
+          "x": 12,
+          "y": 28
+        },
+        {
+          "x": 13,
+          "y": 28
+        },
+        {
+          "x": 14,
+          "y": 28
+        },
+        {
+          "x": 15,
+          "y": 28
+        },
+        {
+          "x": 16,
+          "y": 28
+        },
+        {
+          "x": 17,
+          "y": 28
+        },
+        {
+          "x": 18,
+          "y": 28
+        },
+        {
+          "x": 19,
+          "y": 28
+        },
+        {
+          "x": 20,
+          "y": 28
+        },
+        {
+          "x": 21,
+          "y": 28
+        },
+        {
+          "x": 23,
+          "y": 28
+        },
+        {
+          "x": 24,
+          "y": 28
+        },
+        {
+          "x": 8,
+          "y": 29
+        },
+        {
+          "x": 9,
+          "y": 29
+        },
+        {
+          "x": 10,
+          "y": 29
+        },
+        {
+          "x": 11,
+          "y": 29
+        },
+        {
+          "x": 12,
+          "y": 29
+        },
+        {
+          "x": 13,
+          "y": 29
+        },
+        {
+          "x": 14,
+          "y": 29
+        },
+        {
+          "x": 15,
+          "y": 29
+        },
+        {
+          "x": 16,
+          "y": 29
+        },
+        {
+          "x": 17,
+          "y": 29
+        },
+        {
+          "x": 18,
+          "y": 29
+        },
+        {
+          "x": 19,
+          "y": 29
+        },
+        {
+          "x": 20,
+          "y": 29
+        },
+        {
+          "x": 21,
+          "y": 29
+        },
+        {
+          "x": 22,
+          "y": 29
+        },
+        {
+          "x": 23,
+          "y": 29
+        },
+        {
+          "x": 24,
+          "y": 29
+        },
+        {
+          "x": 44,
+          "y": 29
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 11,
+          "y": 7
+        },
+        {
+          "x": 12,
+          "y": 7
+        },
+        {
+          "x": 13,
+          "y": 7
+        },
+        {
+          "x": 14,
+          "y": 7
+        },
+        {
+          "x": 15,
+          "y": 7
+        },
+        {
+          "x": 16,
+          "y": 7
+        },
+        {
+          "x": 17,
+          "y": 7
+        },
+        {
+          "x": 18,
+          "y": 7
+        },
+        {
+          "x": 19,
+          "y": 7
+        },
+        {
+          "x": 20,
+          "y": 7
+        },
+        {
+          "x": 21,
+          "y": 7
+        },
+        {
+          "x": 22,
+          "y": 7
+        },
+        {
+          "x": 31,
+          "y": 12
+        },
+        {
+          "x": 31,
+          "y": 13
+        },
+        {
+          "x": 31,
+          "y": 14
+        },
+        {
+          "x": 31,
+          "y": 15
+        },
+        {
+          "x": 31,
+          "y": 16
+        },
+        {
+          "x": 31,
+          "y": 17
+        },
+        {
+          "x": 31,
+          "y": 18
+        },
+        {
+          "x": 31,
+          "y": 19
+        },
+        {
+          "x": 31,
+          "y": 20
+        },
+        {
+          "x": 31,
+          "y": 21
+        },
+        {
+          "x": 31,
+          "y": 22
+        },
+        {
+          "x": 31,
+          "y": 23
+        },
+        {
+          "x": 31,
+          "y": 24
+        },
+        {
+          "x": 31,
+          "y": 25
+        },
+        {
+          "x": 31,
+          "y": 26
+        },
+        {
+          "x": 25,
+          "y": 26
+        },
+        {
+          "x": 26,
+          "y": 26
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 28,
+          "y": 26
+        },
+        {
+          "x": 29,
+          "y": 26
+        },
+        {
+          "x": 30,
+          "y": 26
+        },
+        {
+          "x": 32,
+          "y": 26
+        },
+        {
+          "x": 33,
+          "y": 26
+        },
+        {
+          "x": 34,
+          "y": 26
+        },
+        {
+          "x": 35,
+          "y": 26
+        },
+        {
+          "x": 36,
+          "y": 26
+        },
+        {
+          "x": 37,
+          "y": 26
+        },
+        {
+          "x": 38,
+          "y": 26
+        },
+        {
+          "x": 39,
+          "y": 26
+        },
+        {
+          "x": 40,
+          "y": 26
+        },
+        {
+          "x": 41,
+          "y": 26
+        },
+        {
+          "x": 42,
+          "y": 26
+        },
+        {
+          "x": 42,
+          "y": 27
+        },
+        {
+          "x": 42,
+          "y": 28
+        },
+        {
+          "x": 42,
+          "y": 29
+        },
+        {
+          "x": 43,
+          "y": 29
+        },
+        {
+          "x": 45,
+          "y": 29
+        },
+        {
+          "x": 46,
+          "y": 29
+        },
+        {
+          "x": 47,
+          "y": 29
+        }
+      ],
+      "torch": {
+        "x": 8,
+        "y": 5
+      }
+    },
+    "quota": 24,
+    "timeSeconds": 140,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/7",
+    "route": "walk 8 5; harvest 5 3 12 8; walk 19 16; use up; walk 29 16; equip; snap up; walk 27 16; cool; equip; walk 41 22; harvest 36 22 12 8; harvest 23 3 14 9; walk 20 3",
+    "hint": "Der Ausgang liegt zwischen den Nordinseln. G1 öffnet den westlichen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.",
+    "solution": "Der Ausgang liegt zwischen den Nordinseln. G1 öffnet den westlichen Zugang und trennt die Fäden der Westader. G2 öffnet den östlichen Zugang und trennt die Südinseln vom Nordbrand. G3 schützt auf Wunsch allein das südwestliche Käfernetz. Schalte am Mittelgang und zünde vom freien Rand.",
+    "parTicks": 0
+  },
+  {
+    "id": "67",
+    "name": "Noch eine Bucht",
+    "subtitle": "Drei Sackgassen am selben Wurzelgang.",
+    "hint": "Am Erdfeld vor dem Kern beginnt dein Vorsprung. Der Westdiamant und beide äußeren Smaragde reichen aus. Weiter innen liegen drei Smaragde in der mittleren Bucht und zwei Diamanten ganz im Osten. Beobachte auf dem Rückweg die Spitze an der Mündung. In jeder Schleuse schließt der Hebel die Tür hinter dir und öffnet die Rücklaufgalerie.",
+    "english": {
+      "name": "One More Bay",
+      "subtitle": "Three dead ends on one root passage.",
+      "hint": "Dig the plug beside the bud to start your lead. The western diamond and both outer emeralds cover the quota. The middle bay holds three emeralds, the deep eastern bay two diamonds. Watch the tip at the mouth as you return. Each airlock switch closes the door behind you and opens the return gallery."
+    },
+    "solution": "Am Erdfeld vor dem Kern beginnt dein Vorsprung. Der Westdiamant und beide äußeren Smaragde reichen aus. Weiter innen liegen drei Smaragde in der mittleren Bucht und zwei Diamanten ganz im Osten. Beobachte auf dem Rückweg die Spitze an der Mündung. In jeder Schleuse schließt der Hebel die Tür hinter dir und öffnet die Rücklaufgalerie.",
+    "width": 28,
+    "height": 28,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##########################X",
+      "X##########################X",
+      "X##########################X",
+      "X##########################X",
+      "X###M..............ME######X",
+      "X##########################X",
+      "X####### ## ## ############X",
+      "X##########################X",
+      "X####W.        ############X",
+      "X#####P#.##.##.############X",
+      "X#######.##.##.############X",
+      "X#######.##.##.############X",
+      "X#######.##.##.############X",
+      "X#######.##.##.############X",
+      "X#######.##.##...........##X",
+      "X#######.##.############.##X",
+      "X##D.....##.############.##X",
+      "X##########.############D##X",
+      "X##########.############.##X",
+      "X##########.############.##X",
+      "X##########.############.##X",
+      "X##########.############.##X",
+      "X##########.############.##X",
+      "X######MMM..############.##X",
+      "X####################D...##X",
+      "X##########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 6 9; walk 3 17; walk 8 7; use left; walk 8 5; walk 4 5; walk 19 5; walk 20 5",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 35,
+    "parTicks": 55,
+    "difficulty": 3,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "I1",
+          "label": "I1",
+          "x": 8,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O1",
+          "label": "O1",
+          "x": 8,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "I2",
+          "label": "I2",
+          "x": 11,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O2",
+          "label": "O2",
+          "x": 11,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "I3",
+          "label": "I3",
+          "x": 14,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O3",
+          "label": "O3",
+          "x": 14,
+          "y": 6,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "x": 7,
+          "y": 7,
+          "gates": [
+            "I1",
+            "O1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "x": 10,
+          "y": 7,
+          "gates": [
+            "I2",
+            "O2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "x": 13,
+          "y": 7,
+          "gates": [
+            "I3",
+            "O3"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "84",
+    "name": "Zwei Flöze, ein Weg",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "Two Seams, One Way",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "A connects the hub to either district. The west has branching pockets, the east a scree slope. Either district plus the two starting emeralds meets the quota; mixed routes work too."
+    },
+    "hint": "A verbindet den Knoten mit dem Westen oder Osten. Westlich liegen verzweigte Taschen, östlich ein Geröllhang. Jeder Bezirk reicht zusammen mit den zwei Startsmaragden; du darfst auch wechseln.",
+    "solution": "A verbindet den Knoten mit dem Westen oder Osten. Westlich liegen verzweigte Taschen, östlich ein Geröllhang. Jeder Bezirk reicht zusammen mit den zwei Startsmaragden; du darfst auch wechseln.",
+    "width": 34,
+    "height": 24,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXX#XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXX.P.EXXXXXXXXXXXXXXX",
+      "XXXXXXXXXX......MM......XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXX                XXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXXD...XXX.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXX....XXX.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXX...MXXX.XXXXXXXXX.D....R....XXX",
+      "XXX........XXXXXXXXX......D....XXX",
+      "XXXXXXXX.XXXXXXXXXXX...........XXX",
+      "XXXXXXXX.XXXXXXXXXXXXXX.XXX...RXXX",
+      "XXX.........XXXXXXXX....XXX....XXX",
+      "XXX.......D.XXXXXXXX.XXXXXX..D.XXX",
+      "XXX.........XXXXXXXX.XXXXXX....XXX",
+      "XXXXX.XXXXXXXXXXXXXX.XXXXXX....XXX",
+      "XXX....XXXXXXXXXXXXX...........XXX",
+      "XXX....XXXXXXXXXXXXX...........XXX",
+      "XXXD...XXXXXXXXXXXXX.D...M..XXXXXX",
+      "XXX...MXXXXXXXXXXXXX...M....XXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "timeSeconds": 210,
+    "difficulty": 3,
+    "parTicks": 89,
+    "route": "harvest 15 4 3 1; harvest 2 7 10 15; walk 18 3",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 22,
+        "y": 6,
+        "width": 3,
+        "height": 1,
+        "toX": 9,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "fork",
+          "label": "A",
+          "x": 16,
+          "y": 2,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 16,
+          "y": 3
+        },
+        "room": {
+          "x": 7,
+          "y": 1,
+          "width": 20,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "88",
+    "name": "Die verriegelte Mitte",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Locked Centre",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Switch A from the entrance. The workshop gives access to B, whose passage leads to the second A handle. Reset A from that side. The diamond is on the return loop."
+    },
+    "hint": "Stelle A vom Eingang aus um. In der Werkstatt erreichst du B; dahinter führt die Rückschleife zum zweiten A-Hebel. Erst dort stellst du A zurück. Der Diamant liegt auf dieser Schleife.",
+    "solution": "Stelle A vom Eingang aus um. In der Werkstatt erreichst du B; dahinter führt die Rückschleife zum zweiten A-Hebel. Erst dort stellst du A zurück. Der Diamant liegt auf dieser Schleife.",
+    "width": 22,
+    "height": 17,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX#XXXXXXXXXXXXXXXXX",
+      "XXXP...XXXXXXXXXEXXXXX",
+      "XXXXX.XXXXXXXXXX.XXXXX",
+      "XXXXX.XXXXXXXXXX.XXXXX",
+      "XXXX             XXXXX",
+      "XXXXX.XXXXXXXX...XXXXX",
+      "XXXXX.XXXX#XXX.X.XXXXX",
+      "XXXXX........X.#.XXXXX",
+      "XXXXX.XXXXX.XX.X.XXXXX",
+      "XXXXXMXXXXX.XX.X.XXXXX",
+      "XXXXXXXXXX         XXX",
+      "XXXXXXXXXXX...D..XXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 140,
+    "difficulty": 3,
+    "parTicks": 39,
+    "route": "walk 4 4; use up; walk 10 10; use up; walk 14 14; walk 14 10; use right; walk 16 4",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 4,
+        "y": 7,
+        "width": 3,
+        "height": 1,
+        "toX": 14,
+        "initial": 0
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "x": 10,
+        "y": 13,
+        "width": 3,
+        "height": 1,
+        "toX": 16,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "start",
+          "label": "A",
+          "x": 4,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "middle",
+          "label": "B",
+          "x": 10,
+          "y": 9,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "B"
+          ]
+        },
+        {
+          "id": "finish",
+          "label": "A",
+          "x": 15,
+          "y": 10,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 17,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 10
+        },
+        "room": {
+          "x": 8,
+          "y": 8,
+          "width": 13,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 16,
+          "y": 10
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 17,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 14,
+          "y": 10
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 17,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "93",
+    "width": 24,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX#XXXXXXXXX",
+      "XXXXXX   RP R    .....XX",
+      "XXXXXX XXX.XXXXX#XXXX.XX",
+      "XXXXXX XXX.XXXXX XXXX.XX",
+      "XXXXXX#XXX.XXXXX XXXX.XX",
+      "XXXXXX.XXX.XXXXX XXXX.XX",
+      "XXXXXX.XXX.XXX    C  .XX",
+      "XXXXXX.......XXXXXXXX.XX",
+      "XXXXXXXXXXXX.XXXXXXXX.XX",
+      "XXXE..................XX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 4,
+    "timeSeconds": 120,
+    "name": "Der letzte Förderstein",
+    "subtitle": "Das Herz des Berges",
+    "difficulty": 3,
+    "parTicks": 106,
+    "hint": "Zwei Felsen, zwei Aufgaben: Bereite links den Auslass vor und schiebe einen Fels zur Rune. Der zweite gehört über den Kristallkäfer. Stelle ihn auf B und löse den Abwurf erst, wenn der Käfer darunter entlangläuft. Beide Erträge werden gebraucht.",
+    "solution": "Zwei Felsen, zwei Aufgaben: Bereite links den Auslass vor und schiebe einen Fels zur Rune. Der zweite gehört über den Kristallkäfer. Stelle ihn auf B und löse den Abwurf erst, wenn der Käfer darunter entlangläuft. Beide Erträge werden gebraucht.",
+    "english": {
+      "name": "The Last Supply Rock",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "Two rocks have two jobs. Clear the outlet on the left before feeding the rune. Place the other rock on B above the crystal crawler, then time the release. You need both yields."
+    },
+    "route": "walk 10 10; walk 7 10; walk 6 10; walk 6 9; snap up; walk 10 4; move left; move left; move left; walk 11 4; move right; move right; move right; move right; walk 14 4; strike crystal-crawler up; walk 21 9; harvest 14 9 8 1; walk 6 10; harvest 6 8 1 3; walk 3 12",
+    "rulesVersion": "emerald-hollows/10",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "shot",
+          "label": "B",
+          "x": 16,
+          "y": 5,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "shot-control",
+          "label": "B",
+          "x": 14,
+          "y": 3,
+          "gates": [
+            "shot"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 13,
+            "y": 2,
+            "width": 10,
+            "height": 9
+          }
+        }
+      ]
+    },
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 400,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 7
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "99",
+    "name": "Lass ihn liegen",
+    "subtitle": "Eine Stütze ist wertvoller als ihre Punkte.",
+    "hint": "Lass den Diamanten unter der Felslast liegen. Der Sand trägt ihn, lässt aber einen freigegebenen Fels durch. Stahlwangen verhindern vorheriges Abrollen. Die Seitenader reicht vollständig für die Quote; beide Arbeitsnischen bleiben erreichbar, wenn ein Kristall verrutscht. Kehre unten zurück: Der gefallene Fels würde direkt vor dem Ausgang stecken bleiben.",
+    "english": {
+      "name": "Leave It There",
+      "subtitle": "A support is worth more than its points.",
+      "hint": "Leave the diamond beneath the rock. Sand holds the diamond but admits a released rock. Steel cheeks prevent an early roll. The entire side seam covers the quota; both work niches remain accessible if a gem shifts. Return along the lower passage: a fallen rock would lodge immediately in front of the exit."
+    },
+    "solution": "Lass den Diamanten unter der Felslast liegen. Der Sand trägt ihn, lässt aber einen freigegebenen Fels durch. Stahlwangen verhindern vorheriges Abrollen. Die Seitenader reicht vollständig für die Quote; beide Arbeitsnischen bleiben erreichbar, wenn ein Kristall verrutscht. Kehre unten zurück: Der gefallene Fels würde direkt vor dem Ausgang stecken bleiben.",
+    "width": 17,
+    "height": 13,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXRXXX",
+      "XXX          DXXX",
+      "XXX XXXXXXXXX:XXX",
+      "XXXPXXXXXXXXX XXX",
+      "XXX XXXXXXXXX XXX",
+      "XXX    .      EXX",
+      "XXX..D..XXXXXXXXX",
+      "XXXM.M.MXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "parTicks": 19,
+    "timeSeconds": 60,
+    "route": "harvest 3 9 5 2; walk 14 8",
+    "rulesVersion": "emerald-hollows/9",
+    "difficulty": 3
+  }
+]

@@ -40,7 +40,7 @@
     {
       "id": "42",
       "priorHash": "919ce106",
-      "hash": "ae0c15ca",
+      "hash": "3e0e27b8",
       "timeLimit": 85,
       "routes": [
         {
@@ -63,12 +63,12 @@
         },
         {
           "name": "rescue",
-          "ticks": 209,
-          "seconds": 20.9,
-          "points": 14,
-          "score": 14,
+          "ticks": 217,
+          "seconds": 21.7,
+          "points": 17,
+          "score": 17,
           "phases": [],
-          "chunks": 21
+          "chunks": 22
         },
         {
           "name": "hatch",
@@ -166,6 +166,15 @@
           "score": 45,
           "phases": [],
           "chunks": 36
+        },
+        {
+          "name": "edge",
+          "ticks": 106,
+          "seconds": 10.6,
+          "points": 26,
+          "score": 36,
+          "phases": [],
+          "chunks": 11
         }
       ]
     },
@@ -242,23 +251,23 @@
     {
       "id": "47",
       "priorHash": "7b0676ea",
-      "hash": "ce6a3774",
+      "hash": "526c4956",
       "timeLimit": 140,
       "routes": [
         {
           "name": "main",
-          "ticks": 744,
-          "seconds": 74.4,
-          "points": 24,
-          "score": 34,
+          "ticks": 746,
+          "seconds": 74.6,
+          "points": 30,
+          "score": 40,
           "phases": [
             {
               "wait": 1,
-              "ticks": 745
+              "ticks": 747
             },
             {
               "wait": 2,
-              "ticks": 755
+              "ticks": 757
             }
           ],
           "chunks": 75
@@ -317,30 +326,30 @@
       "routes": [
         {
           "name": "main",
-          "ticks": 556,
-          "seconds": 55.6,
+          "ticks": 550,
+          "seconds": 55,
           "points": 29,
           "score": 49,
           "phases": [
             {
               "wait": 1,
-              "ticks": 556
+              "ticks": 550
             },
             {
               "wait": 2,
-              "ticks": 557
+              "ticks": 551
             }
           ],
-          "chunks": 56
+          "chunks": 55
         },
         {
           "name": "south",
-          "ticks": 675,
-          "seconds": 67.5,
+          "ticks": 669,
+          "seconds": 66.9,
           "points": 29,
           "score": 44,
           "phases": [],
-          "chunks": 68
+          "chunks": 67
         }
       ]
     },

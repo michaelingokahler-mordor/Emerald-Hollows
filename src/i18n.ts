@@ -5,7 +5,7 @@ import {ROOT_HELP} from './root-help';
 import {SILK_HELP} from './silk-help';
 import {BEETLE_HELP} from './beetle-help';
 import { LEVELS } from './levels';
-import {replayChoices} from './replay-choices';
+import {mainReplayLabels,replayChoices} from './replay-choices';
 export type Language='de'|'en';
 const english:Record<string,string>={
  'Ein Durchlauf wartet auf die nächste Online-Prüfung.':'A run is waiting for the next online check.',
@@ -115,6 +115,9 @@ const levelEnglish:Record<string,{name:string;subtitle:string;hint:string}>={
  '09':{name:'A precious enemy',subtitle:'The crystal crawler',hint:'The blue crawler marked with a diamond turns into one diamond (3 points) when crushed. The falling rock also disappears. Two emeralds complete the quota: you need the crawler’s diamond.'},
  '10':{name:'A gate to Lathmar',subtitle:'At the end of the old mine',hint:'The final passage is guarded. Push the barrier rock right when the crawler is in the upper alcove. Leave the earth beneath the barrier intact and use the lower bend. Alternatively, reach the rock trap at the upper left; after hitting the crawler, push the fallen rock along the passage to the right. Three diamonds lie beyond the guard.'},
 };
+english['Weiterer Hinweis']='Another hint';
+for(const [de,en] of Object.values(mainReplayLabels))english[de]=en;
+for(const {followUpHint} of LEVELS)if(followUpHint)english[followUpHint.de]=followUpHint.en;
 for(const choices of Object.values(replayChoices))for(const [de,en] of Object.values(choices))english[de]=en;
 for(const l of LEVELS){if(l.english)levelEnglish[l.id]=l.english;for(const key of ['name','subtitle','hint'] as const)english[l[key]]=levelEnglish[l.id][key];}
 export function translate(text:string,language:Language):string{

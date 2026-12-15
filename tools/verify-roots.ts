@@ -1,4 +1,4 @@
-import {withPublishedOpeningRevisions} from './published-opening-hash-revision';
+import {withPublishedMapRevisions} from './published-map-revisions';
 import assert from 'node:assert/strict';
 import {readFile, writeFile} from 'node:fs/promises';
 import {verifyChunk} from '../server/worker';
@@ -20,7 +20,7 @@ assert.deepEqual(LEVELS.slice(60,70), chapter);
 assert.deepEqual(chapter.map(l => Number(l.id)), Array.from({length:10}, (_,i) => 61+i));
 
 // Published evidence for both preceding campaigns, independent of the current level loader.
-const original = withPublishedOpeningRevisions(JSON.parse(await readFile('tests/fixtures/pre-hydrology-hashes.json','utf8')));
+const original = withPublishedMapRevisions(JSON.parse(await readFile('tests/fixtures/pre-hydrology-hashes.json','utf8')));
 const hydro = JSON.parse(await readFile('artifacts/hydrology-revision-verification.json','utf8'));
 for (const level of hydro.levels) original[level.id] = level.hash;
 assert.equal(Object.keys(original).length,60);

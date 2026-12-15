@@ -88,6 +88,16 @@ describe('choices in the first silk caves', () => {
     }
   });
 
+  it('42 still allows a late rescue after observing the beetle at the upper bend',()=>{
+    const route=spiderRoutes('42').rescue.replace('use down','until 13 8 beetle; use down');
+    for(const phase of [5,8,10]){
+      const game=solve({...cave('42'),route},phase);
+      expect(game.state.status).toBe('won');
+      expect(game.state.silk?.rescued).toBe(1);
+      expect(game.state.points).toBe(17);
+    }
+  });
+
   it('43 refuses entry at the actual exit even after all placed gems are collected without a ruby', () => {
     const level = cave('43');
     const sim = solve({...level, route:'walk 7 3; walk 3 16; harvest 12 13 1 1; walk 16 13; harvest 17 12 5 6; harvest 24 13 8 6; harvest 33 5 1 1; walk 33 4'},0,false);

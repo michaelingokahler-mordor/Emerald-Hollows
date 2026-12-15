@@ -355,10 +355,7 @@
     {
       "direction": "down"
     },
-    {
-      "direction": "left",
-      "snap": true
-    },
+    {},
     {},
     {
       "direction": "up"
@@ -1168,5 +1165,5 @@
       "direction": "up"
     }
   ],
-  "expectedHash": "7a4c5700"
+  "expectedHash": "c5869a6b"
 }

@@ -80,12 +80,13 @@ describe('Torhallen 0.12',()=>{
 
   it('21 bindet beide Sonnen physisch und verkürzt den zweiten Ringumlauf',()=>{
     const s=new Simulation(cave('21'));
-    expect(available(s,distances(s,['8,3']))).toBe(0);
-    expect(distances(s,['8,3']).has('22,29')).toBe(false);
+    expect(available(s,distances(s,['8,3','3,5']))).toBe(0);
+    expect(distances(s,['8,3','3,5']).has('22,29')).toBe(false);
     expect(distances(s,['20,15']).has('20,14')).toBe(false);
     const west={x:14,y:15}, east='24,15';
     expect(distances(s,['20,15'],west).get(east)!).toBeGreaterThan(distances(s,[],west).get(east)!);
     expect(played('21').s.state.passages!.doors).toEqual(['door-first','door-link']);
+    expect(played('21','westFirst').s.state.passages!.doors).toEqual(['door-west','door-link']);
     expect(played('21','westFirst').s.state.points).not.toBe(played('21').s.state.points);
   });
 
@@ -159,11 +160,28 @@ describe('Torhallen 0.12',()=>{
 
   it('27 trennt die Fluchtankunft von der gesamten Patrouille und verhindert den Eintritt von hinten',()=>{
     const s=new Simulation(cave('27'));
-    for(const stop of ['23,20','29,22']) expect(distances(s,[stop]).has('4,3')).toBe(false);
+    for(const stop of ['23,10','29,12']) expect(distances(s,[stop]).has('4,3')).toBe(false);
     const done=played('27');
     expect(done.s.state.passages!.doors).toEqual(['door-hunt']);
     expect(done.s.state.entities.some(e=>e.kind==='crawler'||e.kind==='purple-crawler')).toBe(true);
     expect(done.events.filter(e=>e.type==='teleport').map(cell)).toEqual(['7,3']);
+  });
+
+  it('27 makes the manner of harvesting the second diamond change the way to A',()=>{
+    const l=cave('27'),start=new Simulation(l);
+    expect(available(start,distances(start,['23,10']))).toBeLessThan(l.quota);
+    const before=routeFor('27','outer').split('; snap right')[0];
+    const side=partial('27',before+'; snap right');
+    expect(side.entityAt(27,10)?.kind).toBe('rock');
+    expect(distances(side,['25,13','29,13']).has('7,3')).toBe(false);
+    const through=partial('27',before+'; move right; move right');
+    expect(through.entityAt(27,10)?.kind).toBe('rock');
+    expect(distances(through,['29,13']).has('7,3')).toBe(true);
+    const inner=played('27'),outer=played('27','outer');
+    expect(inner.s.state.points).toBe(8);
+    expect(outer.s.state.points).toBe(10);
+    expect(outer.events.some(e=>e.type==='diamond'&&cell(e)==='27,13')).toBe(true);
+    expect(inner.s.state.tick).toBeLessThan(outer.s.state.tick);
   });
 
   it('28 trennt die oberen Anschlüsse nach dem Aufstieg und erlaubt eine Nachholrunde',()=>{

@@ -97,8 +97,22 @@ describe('59: the shared spill lip and eastern receiving pocket',()=>{
     expect(budget(abandoned)).toBe(seams.quota-6);
     expect(budget(caught)).toBe(seams.quota);
   });
+  it('the eastern crown cannot be approached from above or below with O closed',()=>{
+    const initial=new Simulation(seams);
+    // The cheeks pin the roof rock until O releases its intact stack.
+    expect(initial.entityAt(20,3)?.kind).toBe('rock');
+    for(const x of [19,21])expect(initial.terrainAt(x,3)).toBe('wall');
+    const area=region(initial,['20,3']);
+    for(const y of [4,5])for(const d of Object.values(DELTAS))
+      expect(area.has((20+d.x)+','+(y+d.y))).toBe(false);
+    expect(initial.terrainAt(20,7)).toBe('water');
+    expect(budget(initial)-4).toBeLessThan(seams.quota);
+    const closed=stage(seams,'walk 3 12; walk 24 12; walk 25 6; walk 21 6; snap left; wait 20');
+    expect(closed.entityAt(20,5)?.kind).toBe('diamond');
+    expect(closed.state.mechanisms!.gates.EAST).toBe(false);
+  });
   it('opening the eastern acid side loses ore, but the prepared dry pocket and a direct catch both conserve the full seam',()=>{
-    const damaged=stage(seams,'walk 3 12; walk 24 12; walk 24 9; walk 19 9; walk 21 9; snap up; walk 25 9; walk 21 6; snap left; walk 25 6; wait 12');
+    const damaged=stage(seams,'walk 3 12; walk 24 12; walk 24 9; walk 19 9; walk 21 9; snap up; walk 25 9; walk 21 6; use up; walk 25 6; wait 12');
     expect(budget(damaged)).toBeLessThan(seams.quota);
     const pocket=trace(seams),direct=trace(seams,DEPTH_ALTERNATES['59'].sideCatch);
     const harvested=(events:GameEvent[],x:number,y:number)=>events.filter(e=>(e.type==='diamond'||e.type==='emerald')&&e.x===x&&e.y===y);
@@ -118,6 +132,36 @@ describe('59: the shared spill lip and eastern receiving pocket',()=>{
 
 describe('60: two shipments, one transported plug',()=>{
   const id=new Simulation(plug).entityAt(7,8)!.id;
+  it('seals V2 even after granting all other gates, water drainage and excavation',()=>{
+    const s=new Simulation(plug);
+    for(const g of plug.mechanisms!.gates)if(g.id!=='SEAM2')s.state.terrain[g.y][g.x]='empty';
+    for(const row of s.state.terrain)for(let x=0;x<row.length;x++)if(row[x]==='water')row[x]='empty';
+    const area=region(s,[]);
+    for(const y of [11,12])for(const d of Object.values(DELTAS))
+      expect(area.has((19+d.x)+','+(y+d.y))).toBe(false);
+    expect(area.has('19,9')).toBe(true);
+    expect(budget(s)-4).toBeLessThan(plug.quota);
+    for(const route of [plug.route,DEPTH_ALTERNATES['60'].earlyDrain]){
+      const done=solve({...plug,route}),noReserve=new Simulation(plug);
+      for(const input of done.inputs){
+        const {x,y}=noReserve.state.player;
+        noReserve.step(x===24&&y===13&&input.snap&&input.direction==='right'?{}:input);
+      }
+      expect(noReserve.state.status).not.toBe('won');
+      expect(noReserve.state.points).toBeLessThanOrEqual(plug.quota-4);
+    }
+  });
+  it('draining early connects the sizing controls to V2 before the second release',()=>{
+    for(const [route,shortcut] of [[plug.route,false],[DEPTH_ALTERNATES['60'].earlyDrain,true]] as const){
+      const s=new Simulation(plug);let crossed=false;
+      for(const input of solve({...plug,route}).inputs){
+        s.step(input);
+        if(s.state.mechanisms!.levers.V2)break;
+        if(s.state.player.x===23&&s.state.player.y===14)crossed=true;
+      }
+      expect(crossed).toBe(shortcut);
+    }
+  });
   it('loses the lead stone of either shipment in acid when released before the plug reaches its lip',()=>{
     for(const [route,x,y] of [['walk 6 4; use right; wait 16',10,7],['walk 9 15; use right; wait 16',16,17]] as const){
       const failed=stage(plug,route);

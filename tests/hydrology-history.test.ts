@@ -1,4 +1,4 @@
-import {withPublishedOpeningRevisions} from '../tools/published-opening-hash-revision';
+import {withPublishedMapRevisions} from '../tools/published-map-revisions';
 import {describe, expect, it} from 'vitest';
 import {verifyChunk} from '../server/worker';
 import {unlockedLevels} from '../src/campaign';
@@ -14,7 +14,7 @@ import runes from '../artifacts/magic-verification.json';
 
 describe('records and offline runs across the chapter VI rebuild', () => {
   it('keeps the neighboring map revisions', () => {
-    const neighboringHashes = new Map(Object.entries(withPublishedOpeningRevisions(earlierHashes)));
+    const neighboringHashes = new Map(Object.entries(withPublishedMapRevisions(earlierHashes)));
     for (const {id,hash} of [...roots.levels, ...runes.levels]) neighboringHashes.set(id,hash);
     for (const [id,checksum] of neighboringHashes) {
       expect(levelHash(LEVELS.find(level => level.id===id)!)).toBe(checksum);

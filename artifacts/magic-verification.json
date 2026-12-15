@@ -328,7 +328,7 @@
     },
     {
       "id": "76",
-      "hash": "9a85846d",
+      "hash": "bb5973d0",
       "quota": 9,
       "limitSeconds": 100,
       "windows": [
@@ -345,9 +345,9 @@
         {
           "name": "main",
           "seconds": [
-            7.9,
-            8,
-            8.1
+            6.3,
+            6.4,
+            6.5
           ],
           "points": 9,
           "converted": 6,
@@ -361,14 +361,14 @@
             "B:active"
           ],
           "serverChunks": 1,
-          "stateHash": "0b684cbf"
+          "stateHash": "4241d281"
         },
         {
           "name": "twoDiamonds",
           "seconds": [
-            8,
-            8.1,
-            8.2
+            12.2,
+            12.3,
+            12.4
           ],
           "points": 11,
           "converted": 7,
@@ -381,8 +381,8 @@
             "B:first",
             "B:active"
           ],
-          "serverChunks": 1,
-          "stateHash": "ecbb055a"
+          "serverChunks": 2,
+          "stateHash": "1b531a5f"
         }
       ]
     },

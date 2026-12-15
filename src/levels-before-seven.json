@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "27",
+    "name": "Die geöffnete Jagd",
+    "subtitle": "Die Torhallen",
+    "english": {
+      "name": "The Open Hunt",
+      "subtitle": "The Gate Halls",
+      "hint": "The sun carrier guards access to the patrol. Its lock stays open. Cross to the diamond alcove and reach A at the far end. A takes you to the exit while the crawler continues around the outside."
+    },
+    "width": 52,
+    "height": 38,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXE.. XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXPXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX..M..M..M... XXXXXXX> M  M  M  M      M  M XXXXX",
+      "XXXX.XXX.XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXX.XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXX......XXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXX.XXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXX.XXXXXXXXXX XXXXXXXX..M..M..M..M. XXXXX",
+      "XXXX..M..M..MDXXXXXXXXXX XXXXXXXX.XXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX XXXXXXXX.XXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX XXXXXXXX.XXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX XXXXXXXXD.M..M..MXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX D.D..XXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXXXXXXXX XXXXDXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXX.............. XXXX.XXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXX.XXXXXXXXXXXXX XXXXDXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXX.XXXXXXXXXXXXX X... XXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXX.XX XXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXX.XX.XXXXXXXXXX XXXXXXXXX..M..M..M..M XXXXX",
+      "XXXX.XXXXX.........XXXXX XXXXXXXXX.XXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXRXXXXXX.XXXXX XXXXXXXXX.XXXXXXXXXXX XXXXX",
+      "XXXX.XXX....XXXXXX.XXXXX XXXXXXXXXD.M..M.XXXXX XXXXX",
+      "XXXX.XXX.XX XXXXXX.XXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX..M..M    XXXX.XXXXX XXXXXXXXXXXXXXXXXXXXX XXXXX",
+      "XXXX.XXXXXXXXXXXXX.XXXXX  M     M  M  M  M  M  XXXXX",
+      "XXXX.XXXXXXXXXXXXX.XXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX.XXXXXXXXXXXXX.XXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXX..M..M..M..M..DXXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX..M..M..M..M.MM..M..DXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "door-hunt",
+          "seal": "sun",
+          "x": 23,
+          "y": 20
+        }
+      ],
+      "portals": [
+        {
+          "id": "A1",
+          "pair": "A",
+          "x": 29,
+          "y": 22
+        },
+        {
+          "id": "A2",
+          "pair": "A",
+          "x": 7,
+          "y": 3
+        }
+      ],
+      "views": [
+        {
+          "x": 20,
+          "y": 13,
+          "width": 10,
+          "height": 15
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [],
+      "levers": [],
+      "dispensers": []
+    },
+    "quota": 18,
+    "timeSeconds": 35,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/6",
+    "route": "walk 13 14; walk 8 29; walk 8 27; walk 10 27; strike key-hunt right; key key-hunt; walk 22 20; until 24 15 crawler; move right; move right; walk 25 18; walk 29 18; walk 29 21; move down; walk 4 3",
+    "parTicks": 0,
+    "hint": "Der Sonnenträger bewacht den Zugang zur Patrouille. Öffne seine Tür dauerhaft. Hinter der Querung liegt eine Diamantnische mit A am Ende. A bringt dich zum Ausgang, während der Käfer außen weiterläuft.",
+    "solution": "Der Sonnenträger bewacht den Zugang zur Patrouille. Öffne seine Tür dauerhaft. Hinter der Querung liegt eine Diamantnische mit A am Ende. A bringt dich zum Ausgang, während der Käfer außen weiterläuft.",
+    "mining": {
+      "pits": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key-hunt",
+        "seal": "sun",
+        "x": 10,
+        "y": 29,
+        "direction": "right"
+      }
+    ],
+    "lookouts": [
+      {
+        "at": {
+          "x": 22,
+          "y": 20
+        },
+        "room": {
+          "x": 20,
+          "y": 14,
+          "width": 12,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "name": "Zwei Arbeitsfronten",
+    "subtitle": "Die wandelbare Mine",
+    "english": {
+      "name": "Two Working Faces",
+      "subtitle": "The changing mine",
+      "hint": "P1 drills into the sun district. Spend its key at the P1 to P2 handover. Let the second worker enter its lower circuit, then shut P2 down. The lower return leads from the moon district to its final door."
+    },
+    "width": 54,
+    "height": 38,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX..M...M...M...M...M.DXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXXXXXX.XXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXMXXXXXXXXX.XXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX.XXXXX#XXX.XXXXXXXXX.XXXXXXX",
+      "XXX..M..M....XXXXXXXXXXXXX..M..M..M....RXXXXXXMXXXXXXX",
+      "XXXPXXXXXXXX.XXXXXXXXXXXXX.XXXXXXXXX....XXXXXX.XXXXXXX",
+      "XXX.XXXXXXXXMXXXXX.XXX.XXX.XXXXXXXXXXXX XXXXXX.XXXXXXX",
+      "XXX.XXXXXXXX...XXX.XXX.XXX.XXXXXXXXXX     XXXX.XXXXXXX",
+      "XXX.XXXXXXXX.# #HHHHHHHHHH     XXXXXXXXXXXXXXX.XXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXX XX XXXXXXXXXXXXXXX.XXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXX XX XXXDXXXXXXXXXXXMXXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXX XX XXX.XXXXXXXXXXX.XXXXXXX",
+      "XXX..M.M.XXX.XXXXXXXXXXXXXX    XXXMXXXXXXXXXXX.XXXXXXX",
+      "XXX.XXXX.XXX.XXXXXXXXXXXXXXXXXXXXX.XXXXXXXXXXX.XXXXXXX",
+      "XXX.XXXX.XXX.XXXXXXXXXXXXXXXXX........M...M.....DXXXXX",
+      "XXX.XXXXMXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXX",
+      "XXX.XXXX.XXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXXMXXXXX",
+      "XXX.XM..DXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX#XX.XXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXXXXMXXXXXXXXXXXXXX ...XXXXX",
+      "XXXMXXXXXXXXMXXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXX#XXXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXHXXXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXXXX.XXXXXXXXXXXXXXHXXXXXXXX",
+      "XXX.XXXXXXXX..M..M..M..#..M.M..XXXXXXXXXXXXXXHXXXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXXXXXXRXXXXX#.XXXXXHXXXXXXXX",
+      "XXX.XXXXXXXX.XXXXXXXXXXXXXXX.....XXX.........HXXXXXXXX",
+      "XXX...M...M.DXXXXXXXXXXXXXXX.XXX XXX.XXXXXXXX#XXXXXXXX",
+      "XXXXXXXXXXXX.XXXXXXXXXXXXXXX.X     X.XXXX     XXXXXXXX",
+      "XXXXXXXXXXXX.XXXXXXXXXXXXXXX.XXXXXXX.XXXX XXX XXXXXXXX",
+      "XXXXXXXXXXXX....M...MX.M.#............XXX XXX XXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX.XXXXX.XXXXXXXXMXXX XXX XXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXEXXXXXM..M...M.DXXX     XXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "IN1",
+          "label": "P1",
+          "x": 15,
+          "y": 12,
+          "open": true
+        },
+        {
+          "id": "IN2",
+          "label": "P2",
+          "x": 45,
+          "y": 24,
+          "open": true
+        },
+        {
+          "id": "RET1",
+          "label": "P1",
+          "x": 23,
+          "y": 27,
+          "open": false
+        },
+        {
+          "id": "RET2",
+          "label": "P2",
+          "x": 25,
+          "y": 33,
+          "open": false
+        },
+        {
+          "id": "WORK2",
+          "label": "P2",
+          "x": 45,
+          "y": 30,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "stop1",
+          "label": "P1→P2",
+          "x": 32,
+          "y": 7,
+          "gates": [
+            "IN1",
+            "RET1"
+          ],
+          "dispensers": [],
+          "pits": [
+            "P1",
+            "P2"
+          ]
+        },
+        {
+          "id": "stop2",
+          "label": "P2",
+          "x": 38,
+          "y": 28,
+          "gates": [
+            "IN2",
+            "RET2",
+            "WORK2"
+          ],
+          "dispensers": [],
+          "pits": [
+            "P2"
+          ]
+        }
+      ],
+      "dispensers": []
+    },
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "sun-lock",
+          "seal": "sun",
+          "x": 32,
+          "y": 8
+        },
+        {
+          "id": "moon-lock",
+          "seal": "moon",
+          "x": 22,
+          "y": 34
+        }
+      ],
+      "portals": []
+    },
+    "mining": {
+      "pits": [
+        {
+          "id": "P1",
+          "label": "P1",
+          "x": 13,
+          "y": 12,
+          "direction": "right",
+          "delay": 40,
+          "interval": 180,
+          "maxAlive": 1,
+          "active": true
+        },
+        {
+          "id": "P2",
+          "label": "P2",
+          "x": 45,
+          "y": 22,
+          "direction": "down",
+          "delay": 120,
+          "interval": 180,
+          "maxAlive": 1,
+          "active": false
+        }
+      ]
+    },
+    "keyCarriers": [
+      {
+        "id": "sun",
+        "seal": "sun",
+        "x": 37,
+        "y": 11,
+        "direction": "right"
+      },
+      {
+        "id": "moon",
+        "seal": "moon",
+        "x": 30,
+        "y": 31,
+        "direction": "right"
+      }
+    ],
+    "quota": 46,
+    "timeSeconds": 130,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/6",
+    "route": "harvest 3 8 10 23; clear 25 12; walk 36 8; walk 38 8; walk 38 9; strike sun right; key sun; walk 32 8; use up; harvest 26 4 23 24; walk 48 23; until 43 35 beetle; walk 39 28; use left; walk 28 33; walk 28 29; walk 31 29; strike moon right; key moon; quota 22 29 16 7; walk 22 35",
+    "hint": "P1 bohrt zur Sonnenader. Bezahle mit ihrem Schlüssel den Zugang zur Übergabe P1 → P2. Am zweiten Schacht lässt du den Arbeiter bis in seine untere Runde gelangen. Schalte dann P2 ab. Der untere Rückgang führt vom Mondbezirk zur letzten Tür.",
+    "solution": "P1 bohrt zur Sonnenader. Bezahle mit ihrem Schlüssel den Zugang zur Übergabe P1 → P2. Am zweiten Schacht lässt du den Arbeiter bis in seine untere Runde gelangen. Schalte dann P2 ab. Der untere Rückgang führt vom Mondbezirk zur letzten Tür.",
+    "parTicks": 0,
+    "containment": [
+      {
+        "id": "P2",
+        "x": 41,
+        "y": 31,
+        "width": 5,
+        "height": 5,
+        "required": 1
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "name": "Die letzte Erdstütze",
+    "subtitle": "Drei Pfeiler zwischen zwei Erzflözen.",
+    "hint": "Unter den drei Erdstützen liegen Fangtaschen über der unteren Ader. Solange die untere Ader liegt, kann nachrutschendes Erz seitlich in die Säure rollen. Räume die Kronen im Westen und in der Mitte von oben oder fang die westliche Ladung direkt an ihrer Stütze. Lass den mittleren Pfeiler auf dem unteren Weg zunächst stehen. Die westliche und die mittlere Ader teilen eine Säuretasche. Der östliche Deckfels rückt nach. Öffne rechts neben der unteren Ader die trockene Fangtasche und lass links den Säurerand stehen. Oder greife die beiden oberen Steine direkt an der Stütze, bevor der Fels nachkommt.",
+    "english": {
+      "name": "The Last Earth Pillar",
+      "subtitle": "Three pillars between two ore seams.",
+      "hint": "The three earth pillars stand over pockets in the lower seam. Falling ore can roll off the lower gems into acid. Work the western and middle crowns from above or catch the western shipment at its pillar. On the lower route leave the middle pillar until your return. The western and middle seams share an acid pocket. A roof rock follows the eastern ore. Open the dry receiving pocket on the right and keep the left acid lip braced. Or catch both upper gems immediately at the pillar before the rock drops."
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 8,
+          "y": 6
+        },
+        "room": {
+          "x": 5,
+          "y": 2,
+          "width": 9,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 21,
+          "y": 6
+        },
+        "room": {
+          "x": 17,
+          "y": 2,
+          "width": 8,
+          "height": 9
+        }
+      }
+    ],
+    "quota": 19,
+    "parTicks": 174,
+    "route": "walk 7 3; snap down; move down; snap down; move up; walk 6 9; snap right; walk 3 12; walk 24 12; walk 25 9; walk 25 2; walk 9 3; snap down; move down; snap down; move up; walk 10 9; snap left; walk 25 9; walk 25 6; walk 21 9; snap up; walk 25 9; walk 21 6; snap left; walk 25 6; walk 25 9; walk 22 9; walk 22 8; snap left; harvest 19 7 4 3; walk 25 11",
+    "width": 29,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X###########################X",
+      "X############.............##X",
+      "X##.....#......#####R####.##X",
+      "X##.###D#D##########M####.##X",
+      "X##.###M#D##########D####.##X",
+      "X##.............#.........##X",
+      "X##.### # ########## ####.##X",
+      "X##.##! ! .########! ..##.##X",
+      "X##P...M.M......#...D.....##X",
+      "X##.####################..##X",
+      "X##.####################.E##X",
+      "X##.......................##X",
+      "X###########################X",
+      "X###########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "difficulty": 3,
+    "solution": "Unter den drei Erdstützen liegen Fangtaschen über der unteren Ader. Solange die untere Ader liegt, kann nachrutschendes Erz seitlich in die Säure rollen. Räume die Kronen im Westen und in der Mitte von oben oder fang die westliche Ladung direkt an ihrer Stütze. Lass den mittleren Pfeiler auf dem unteren Weg zunächst stehen. Die westliche und die mittlere Ader teilen eine Säuretasche. Der östliche Deckfels rückt nach. Öffne rechts neben der unteren Ader die trockene Fangtasche und lass links den Säurerand stehen. Oder greife die beiden oberen Steine direkt an der Stütze, bevor der Fels nachkommt.",
+    "rulesVersion": "emerald-hollows/8",
+    "timeSeconds": 600
+  },
+  {
+    "id": "60",
+    "name": "Der Pfropfen",
+    "subtitle": "Ein Fels für beide Erzlieferungen.",
+    "hint": "Setze den Schiebefels unter die obere Säurelippe. Q1 lässt das Erz auf den runden Sortierstein fallen. Hole den ersten Diamanten durchs Fenster. U1 senkt den Sortierstein ab. Schiebe den Pfropfen auf dessen alten Platz. Erst dort trägt er die V1-Reserve unmittelbar. Räume die Erde vor dem Sandkanal von oben. T1 senkt den Pfropfen auf die Transportschiene. Schiebe ihn in den Sand und unten unter die zweite Säurelippe, bevor du Q2 öffnest. Birg den ersten Stein, senke mit U2 den zweiten Sortierstein und schiebe den Pfropfen unter die gestufte V2-Ader. Leere beide Fangfenster. T2 senkt den Pfropfen in den Ausgang. Entwässere mit S1 die Schiebeseite und versenke ihn in der Säure.",
+    "english": {
+      "name": "The Plug",
+      "subtitle": "One rock for both ore shipments.",
+      "hint": "Park the movable rock below the upper acid lip before opening Q1. Take the first diamond at the window. U1 lowers the sizing stone. Push the plug into its place so that the V1 reserve rests directly on it. Excavate the approach to the sand chute from above. T1 lowers the plug onto the transfer rail. Push it into the sand, then under the lower acid lip before releasing Q2. Collect the lead stone, lower the second sizing stone with U2, and push the plug beneath the stepped V2 feeder. Empty both windows. T2 drops the plug across the exit. Drain the pushing gallery with S1 and push it into the final acid pit."
+    },
+    "mechanisms": {
+      "levers": [
+        {
+          "id": "Q1",
+          "label": "Q1",
+          "x": 7,
+          "y": 4,
+          "gates": [
+            "LOAD1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "V1",
+          "label": "V1",
+          "x": 18,
+          "y": 3,
+          "gates": [
+            "SEAM1",
+            "LIP1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "V2",
+          "label": "V2",
+          "x": 25,
+          "y": 13,
+          "gates": [
+            "SEAM2",
+            "LIP2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "U1",
+          "label": "U1",
+          "x": 14,
+          "y": 6,
+          "gates": [
+            "BED1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "U2",
+          "label": "U2",
+          "x": 21,
+          "y": 13,
+          "gates": [
+            "BED2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 4,
+          "y": 11,
+          "gates": [
+            "TRACK",
+            "LIP1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "Q2",
+          "label": "Q2",
+          "x": 10,
+          "y": 15,
+          "gates": [
+            "LOAD2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T2",
+          "label": "T2",
+          "x": 25,
+          "y": 15,
+          "gates": [
+            "OUT",
+            "RETURN",
+            "LIP2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S1",
+          "label": "S1",
+          "x": 2,
+          "y": 19,
+          "gates": [],
+          "dispensers": []
+        }
+      ],
+      "gates": [
+        {
+          "id": "WEIGHT1",
+          "label": "Q1",
+          "x": 11,
+          "y": 5,
+          "open": true
+        },
+        {
+          "id": "WEIGHT2",
+          "label": "Q2",
+          "x": 17,
+          "y": 14,
+          "open": true
+        },
+        {
+          "id": "BED1",
+          "label": "U1",
+          "x": 11,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "LIP1",
+          "label": "V1",
+          "x": 10,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "BED2",
+          "label": "U2",
+          "x": 17,
+          "y": 19,
+          "open": false
+        },
+        {
+          "id": "LIP2",
+          "label": "V2",
+          "x": 16,
+          "y": 18,
+          "open": true
+        },
+        {
+          "id": "SEAM1",
+          "label": "V1",
+          "x": 11,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "SEAM2",
+          "label": "V2",
+          "x": 19,
+          "y": 13,
+          "open": false
+        },
+        {
+          "id": "LOAD1",
+          "label": "Q1",
+          "x": 11,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "TRACK",
+          "label": "T1",
+          "x": 10,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "LOAD2",
+          "label": "Q2",
+          "x": 17,
+          "y": 15,
+          "open": false
+        },
+        {
+          "id": "OUT",
+          "label": "T2",
+          "x": 16,
+          "y": 19,
+          "open": false
+        },
+        {
+          "id": "RETURN",
+          "label": "T2",
+          "x": 16,
+          "y": 23,
+          "open": false
+        }
+      ],
+      "dispensers": []
+    },
+    "hydrology": {
+      "sluice": "S1"
+    },
+    "quota": 14,
+    "parTicks": 524,
+    "route": "walk 6 8; move right; move right; move right; walk 6 4; use right; walk 12 7; snap left; walk 14 7; use up; walk 9 8; move right; walk 17 3; use right; walk 12 7; snap left; snap left; walk 13 11; snap down; walk 14 11; snap down; walk 4 12; use up; walk 9 12; until 10 12 rock; move right; move right; move right; move right; move right; walk 14 18; until 15 18 rock; wait 1; move right; walk 9 15; use right; walk 18 16; snap left; walk 17 16; snap down; walk 21 14; use up; walk 15 18; move right; walk 24 13; use right; walk 18 16; snap left; walk 17 16; snap down; snap down; walk 24 15; use right; walk 3 19; use left; clear 19 23; walk 17 23; move left; wait 1; walk 14 23",
+    "lookouts": [
+      {
+        "at": {
+          "x": 24,
+          "y": 13
+        },
+        "room": {
+          "x": 15,
+          "y": 10,
+          "width": 12,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 4
+        },
+        "room": {
+          "x": 5,
+          "y": 1,
+          "width": 10,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 15
+        },
+        "room": {
+          "x": 8,
+          "y": 10,
+          "width": 13,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 14,
+          "y": 11
+        },
+        "room": {
+          "x": 8,
+          "y": 9,
+          "width": 11,
+          "height": 11
+        }
+      }
+    ],
+    "width": 29,
+    "height": 28,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##########D################X",
+      "X##.......#M#.....##########X",
+      "X##.#############.##########X",
+      "X##....####D#####.##########X",
+      "X##.#############.##########X",
+      "X##.#############.##########X",
+      "X##.######! .............###X",
+      "X##.P  R  #R#####..#####.###X",
+      "X##.#############..#####.###X",
+      "X##....... #...........#.###X",
+      "X##.######   ..####D##.#.###X",
+      "X##...       ..:###M##.#.###X",
+      "X##.###########:#D####.#.###X",
+      "X##.###########:### ...#.###X",
+      "X##.......#####:##  ####.###X",
+      "X##.#####.#####:#  R####.###X",
+      "X##.#####.##### ! R#.....###X",
+      "X##.#####       #R####.#####X",
+      "X##.##################.#####X",
+      "X##.############ #####.#####X",
+      "X##.############ #####.#####X",
+      "X##.############ #####.#####X",
+      "X##.##########E #  ~~  #####X",
+      "X##############!############X",
+      "X###########################X",
+      "X###########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "difficulty": 3,
+    "solution": "Setze den Schiebefels unter die obere Säurelippe. Q1 lässt das Erz auf den runden Sortierstein fallen. Hole den ersten Diamanten durchs Fenster. U1 senkt den Sortierstein ab. Schiebe den Pfropfen auf dessen alten Platz. Erst dort trägt er die V1-Reserve unmittelbar. Räume die Erde vor dem Sandkanal von oben. T1 senkt den Pfropfen auf die Transportschiene. Schiebe ihn in den Sand und unten unter die zweite Säurelippe, bevor du Q2 öffnest. Birg den ersten Stein, senke mit U2 den zweiten Sortierstein und schiebe den Pfropfen unter die gestufte V2-Ader. Leere beide Fangfenster. T2 senkt den Pfropfen in den Ausgang. Entwässere mit S1 die Schiebeseite und versenke ihn in der Säure.",
+    "rulesVersion": "emerald-hollows/8",
+    "timeSeconds": 600
+  },
+  {
+    "id": "68",
+    "name": "Der voreilige Bohrer",
+    "subtitle": "Ein Bernsteinkäfer zwischen zwei Flözen.",
+    "hint": "Mit B rufst du den Bernsteinkäfer. Nur er kann die erste Wand bohren. Stelle Z auf das Nebengleis, wenn du das tiefe Flöz durch den ersten Stollen zurücktragen willst. Lässt du den Käfer geradeaus, öffnet er auch den Wurzelgang. Schließe K am oberen Umgang, sobald er in die Kehre abgetaucht ist. Lass die Erddecke über dem Kern stehen, bis du den Diamanten von oben bergen kannst.",
+    "english": {
+      "name": "The Impatient Borer",
+      "subtitle": "An amber beetle between two seams.",
+      "hint": "B calls the amber beetle. Only it can bore the first wall. Set Z to divert it if you want to carry the lower seam back through its tunnel. Left on course, the beetle also opens the root passage. Shut K from the upper gallery once the beetle has entered the bend. Leave the earth cap above the bud intact until you can dig down and claim its diamond."
+    },
+    "solution": "Mit B rufst du den Bernsteinkäfer. Nur er kann die erste Wand bohren. Stelle Z auf das Nebengleis, wenn du das tiefe Flöz durch den ersten Stollen zurücktragen willst. Lässt du den Käfer geradeaus, öffnet er auch den Wurzelgang. Schließe K am oberen Umgang, sobald er in die Kehre abgetaucht ist. Lass die Erddecke über dem Kern stehen, bis du den Diamanten von oben bergen kannst.",
+    "width": 23,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXX",
+      "X#####################X",
+      "X##..E.............###X",
+      "X##.########.#####.###X",
+      "X##.#############..###X",
+      "X##.#   H      #HW####X",
+      "X##.############ #####X",
+      "X##P###.##.### #######X",
+      "X##.###.##.### # #####X",
+      "X##.....##.### #     #X",
+      "X#######M...M# ##### #X",
+      "X##########.## ##### #X",
+      "X##########D## ##### #X",
+      "X#############       #X",
+      "X#####################X",
+      "XXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 6 9; use up; walk 3 7; use right; clear 8 5; wait 16; walk 10 10; harvest 8 10 5 3; walk 7 5; walk 3 2; walk 5 2",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 60,
+    "parTicks": 89,
+    "difficulty": 3,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 15,
+          "y": 5,
+          "open": true
+        },
+        {
+          "id": "Y",
+          "label": "Y",
+          "x": 14,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "K1",
+          "label": "K1",
+          "x": 16,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "H1",
+          "label": "H1",
+          "x": 12,
+          "y": 4,
+          "open": true
+        },
+        {
+          "id": "B1",
+          "label": "B1",
+          "x": 7,
+          "y": 6,
+          "open": true
+        },
+        {
+          "id": "B2",
+          "label": "B2",
+          "x": 10,
+          "y": 6,
+          "open": true
+        }
+      ],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "B",
+          "label": "B",
+          "x": 4,
+          "y": 7,
+          "gates": [],
+          "dispensers": [],
+          "pits": [
+            "A"
+          ]
+        },
+        {
+          "id": "Z",
+          "label": "Z",
+          "x": 6,
+          "y": 8,
+          "gates": [
+            "F",
+            "Y"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "x": 13,
+          "y": 1,
+          "gates": [
+            "K1",
+            "H1",
+            "B1",
+            "B2"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "mining": {
+      "pits": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 4,
+          "y": 5,
+          "direction": "right",
+          "delay": 1,
+          "interval": 0,
+          "maxAlive": 1,
+          "stock": 1,
+          "active": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "76",
+    "name": "Der zweite Fall",
+    "subtitle": "Was du jetzt erntest, fehlt der nächsten Wand.",
+    "hint": "F öffnet fünf Zuführungen zu A. Auf den oberen Klappen warten Smaragde. Sammle einen Teil und öffne dann B mit T am linken Abstieg. Vier Smaragde, ein Diamant und beide Seitenfunde reichen genau. Zwei Diamanten erlauben eine verlorene Ladung. Wer sämtliche Smaragde oben nimmt, erreicht die Quote nicht.",
+    "english": {
+      "name": "The Second Fall",
+      "subtitle": "What you harvest now cannot feed the next wall.",
+      "hint": "F opens five feeds to A. Emeralds wait on the upper shutters. Harvest a share, then use T on the left stairs to feed B. Four emeralds, one diamond and both side finds meet the quota exactly. Two diamonds allow a lost load. Taking every emerald leaves too little value."
+    },
+    "solution": "F öffnet fünf Zuführungen zu A. Auf den oberen Klappen warten Smaragde. Sammle einen Teil und öffne dann B mit T am linken Abstieg. Vier Smaragde, ein Diamant und beide Seitenfunde reichen genau. Zwei Diamanten erlauben eine verlorene Ladung. Wer sämtliche Smaragde oben nimmt, erreicht die Quote nicht.",
+    "width": 24,
+    "height": 15,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "X######################X",
+      "X##.##R##R##R##R##R####X",
+      "X##M###################X",
+      "X##.## ## ## ## ## ####X",
+      "X##.###################X",
+      "X##                  ##X",
+      "X##P                M##X",
+      "X##.###################X",
+      "X##.## ## ## ## ## ####X",
+      "X##.###################X",
+      "X##                  E#X",
+      "X##.###################X",
+      "X######################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 9,
+    "route": "walk 3 3; walk 3 2; use right; walk 3 6; walk 20 6; walk 20 7; walk 18 7; walk 9 7; walk 9 6; walk 3 6; walk 3 9; use right; wait 6; harvest 5 11 15 1; walk 21 11",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 79,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 12,
+              "y": 5
+            },
+            {
+              "x": 15,
+              "y": 5
+            },
+            {
+              "x": 18,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 12,
+              "y": 10
+            },
+            {
+              "x": 15,
+              "y": 10
+            },
+            {
+              "x": 18,
+              "y": 10
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F0",
+          "label": "F0",
+          "x": 6,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T0",
+          "label": "T0",
+          "x": 6,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F1",
+          "label": "F1",
+          "x": 9,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 9,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F2",
+          "label": "F2",
+          "x": 12,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T2",
+          "label": "T2",
+          "x": 12,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F3",
+          "label": "F3",
+          "x": 15,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T3",
+          "label": "T3",
+          "x": 15,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F4",
+          "label": "F4",
+          "x": 18,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T4",
+          "label": "T4",
+          "x": 18,
+          "y": 8,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 4,
+          "y": 2,
+          "gates": [
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 4,
+          "y": 9,
+          "gates": [
+            "T0",
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "90",
+    "name": "Das Herz der Anlage",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Heart of the Works",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Watch the key carrier on the rail and time F. The key opens the workshop door below. B releases two rocks into the magic wall. Their emeralds land on A’s rail. Recover both before A opens the exit. A’s exit position also blocks workshop access."
+    },
+    "hint": "Beobachte den Schlüsselträger auf der Schiene und löse F passend aus. Der Schlüssel öffnet die Werkstür unten. B gibt zwei Felsen zur Umwandlung frei. Ihre Smaragde landen auf As Fahrbahn. Berge beide, bevor A den Ausgang öffnet. As Ausgangslage sperrt zugleich den Werkzugang.",
+    "solution": "Beobachte den Schlüsselträger auf der Schiene und löse F passend aus. Der Schlüssel öffnet die Werkstür unten. B gibt zwei Felsen zur Umwandlung frei. Ihre Smaragde landen auf As Fahrbahn. Berge beide, bevor A den Ausgang öffnet. As Ausgangslage sperrt zugleich den Werkzugang.",
+    "width": 32,
+    "height": 23,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXX..#.......RR.....XXXXXXXXXXXX",
+      "XXXP....XXXXX     X.XXXXXXXXXXXX",
+      "XXX..#..XX#XX  XXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XX XX##XXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXXX.XXXXXXXXXXXX",
+      "XXXXXX                     XXXXX",
+      "XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XXXXXXXXXXX.XXXXXXXXXXXX",
+      "XXXXXXX...#.XXXXXXX.XXXXXXXXXXXX",
+      "XXXXXXX.XXX.XXXXXXX.XXXXXXXXXXXX",
+      "XXXXXXX.....XXXXXXXEXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 2,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 137,
+    "route": "walk 5 6; strike key up; key key; walk 11 16; use left; until 13 12 emerald; harvest 13 12 2 1; walk 5 6; use down; walk 19 18",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 18,
+        "y": 12,
+        "width": 9,
+        "height": 1,
+        "toX": 6,
+        "initial": 0
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "x": 13,
+        "y": 6,
+        "width": 2,
+        "height": 1,
+        "toX": 16,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [
+        {
+          "id": "trap",
+          "label": "F",
+          "x": 10,
+          "y": 7,
+          "stock": 1
+        }
+      ],
+      "levers": [
+        {
+          "id": "fall",
+          "label": "F",
+          "x": 5,
+          "y": 5,
+          "gates": [],
+          "dispensers": [
+            "trap"
+          ],
+          "view": {
+            "x": 3,
+            "y": 4,
+            "width": 25,
+            "height": 10
+          }
+        },
+        {
+          "id": "route",
+          "label": "A",
+          "x": 5,
+          "y": 7,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "production",
+          "label": "B",
+          "x": 10,
+          "y": 16,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "B"
+          ]
+        }
+      ]
+    },
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "workshop",
+          "seal": "sun",
+          "x": 7,
+          "y": 14
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key",
+        "seal": "sun",
+        "x": 16,
+        "y": 12,
+        "direction": "left"
+      }
+    ],
+    "magic": {
+      "groups": [
+        {
+          "id": "M",
+          "label": "M",
+          "durationTicks": 200,
+          "tiles": [
+            {
+              "x": 13,
+              "y": 9
+            },
+            {
+              "x": 14,
+              "y": 9
+            }
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 5
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 6
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 4,
+          "y": 5
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 6
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 7
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 4,
+          "y": 7
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 16
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 13,
+          "height": 16
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 16
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 13,
+          "height": 16
+        }
+      }
+    ]
+  }
+]

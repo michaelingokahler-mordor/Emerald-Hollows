@@ -27,6 +27,7 @@ footer{align-items:center;font:12px/1.6 system-ui,sans-serif;letter-spacing:.6px
 @media(prefers-reduced-motion:reduce){.guide-portrait{animation:none}}
 .guide-modal{max-height:100%;overflow-y:auto}
 .hint-reveal{display:block;margin-top:12px;min-height:44px}.guide-speech [hidden]{display:none}
+.guide-speech summary{cursor:pointer;min-height:44px;padding:12px 0;color:var(--gold)}
 
 .chapter-heading{grid-column:1/-1;margin:28px 0 0;color:var(--mint);font:26px Georgia,serif}.chapter-heading:first-child{margin-top:0}.modal{max-height:100%;overflow-y:auto}
 #touch .equip-button{font-size:18px;padding:8px 12px}#touch .equip-button[hidden]{display:none}#tool-status{color:#ffd19a;min-width:78px}
