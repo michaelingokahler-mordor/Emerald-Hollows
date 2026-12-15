@@ -1,6 +1,6 @@
 import {afterEach,beforeEach,describe,expect,it,vi} from 'vitest';
 import {OnlineService} from '../src/online';
-import {compactRuns,defaultSave,parseSave,serializeSave,type SaveData} from '../src/storage';
+import {compactRuns,setProfile,defaultSave,parseSave,serializeSave,type SaveData} from '../src/storage';
 import {LEVELS} from '../src/levels';
 import {solve} from '../tools/solution';
 
@@ -165,4 +165,25 @@ describe('configuration after offline startup',()=>{
     expect(uploaded).toEqual([firstId,secondId]);
     expect(online.busy).toBe(false);
   });
+});
+
+it('stops verifying a pending run when the active profile changes mid-upload',async()=>{
+  const save=queuedSave(),original=save.profile!;
+  save.pending=save.pending.slice(0,1);
+  const calls:string[]=[];
+  vi.stubGlobal('fetch',async(url:string,options:RequestInit)=>{
+    calls.push(url);
+    expect((options.headers as Record<string,string>).Authorization).toBe('Bearer '+original.id+'.'+original.token);
+    if(url.endsWith('/verify'))return json({status:'confirmed'});
+    setProfile(save,{id:secondId,token:'b'.repeat(64)});
+    return json({id:firstId},201);
+  });
+  const online=new OnlineService();online.base='http://local';
+  await online.sync(save,()=>{});
+  expect(calls).toEqual(['http://local/runs']);
+  expect(save.pending).toEqual([]);
+  setProfile(save,original);
+  expect(save.pending[0].serverId).toBe(firstId);
+  await online.sync(save,()=>{});
+  expect(save.pending[0].status).toBe('confirmed');
 });

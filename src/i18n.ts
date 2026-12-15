@@ -8,6 +8,9 @@ import { LEVELS } from './levels';
 import {replayChoices} from './replay-choices';
 export type Language='de'|'en';
 const english:Record<string,string>={
+ 'Neuerer Spielstand in einem anderen Tab':'Newer save in another tab',
+ 'Dieser Tab speichert nicht mehr. Lade den aktuellen Spielstand neu. Vorher kannst du die lokalen Erfolge dieses Tabs als Datei sichern.':'Saving has stopped in this tab. Reload the latest save. You can export your local achievements from this tab first.',
+ 'Spielstand neu laden':'Reload latest save',
  'DAS HERZ DES BERGES':'THE HEART OF THE MOUNTAIN','X · Das Herz des Berges':'X · The Heart of the Mountain','/ KAPITEL I–X':'/ CHAPTERS I–X',
 ...BEETLE_HELP,...SILK_HELP,...HYDRO_HELP,...ROOT_HELP,...MAGIC_HELP,
  '/ KAPITEL I–VIII':'/ CHAPTERS I–VIII','Alle Höhlen im Normalspiel geschafft!':'All caves completed in timed mode!','Spinnen, Netze, Kokons, Rubine, Feuer und Runen: eigene Vektorgrafik für Emerald Hollows.':'Spiders, webs, cocoons, rubies, fire and runes: original vector artwork for Emerald Hollows.',

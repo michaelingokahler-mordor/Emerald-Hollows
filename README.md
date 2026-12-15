@@ -104,6 +104,10 @@ Continuous pushing carries a rock across an empty shaft. On the first tick witho
 
 **Continue adventure** resumes an unfinished attempt. The game saves approximately once per second and when paused, and keeps a previous validated copy. An abrupt shutdown may lose the last second. Imported or older local results do not create public leaderboard entries.
 
+If another tab updates your save, the older tab stops saving and offers to reload the latest progress. You can export that tab's local achievements before reloading. Empty backup files are rejected. Portable exports omit the current attempt, online credentials and queued runs.
+
+Restoring the same online profile keeps its pending runs. Switching profiles stores outstanding runs locally under their original profile ID. Restore that profile and choose **Sync now** to resume submitting them.
+
 Set your display name under **Profile & backup**. An online profile is optional and requires no email address. Keep its secret recovery code to restore the profile on another device. Your name and confirmed best times are public; the server recalculates results from recorded inputs.
 
 The website runs on GitHub Pages; the API uses Cloudflare Workers Free and D1. During outages or quota limits, the game remains playable locally and signed-in players retain pending submissions. There is no automatic switch to paid hosting.

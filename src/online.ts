@@ -27,14 +27,16 @@ export class OnlineService {
     try{
       if(!this.base)await this.configure();
       if(!this.base||!save.profile)return;
+      // Never continue a multi-request proof with another profile's credentials.
+      const profile=save.profile;
       if(save.pending.some(r=>r.status==='pending'&&!r.serverId&&advancedRules.has(r.replay.rulesVersion??'')))await this.capabilities();
       const supported=(run:SaveData['pending'][number])=>!!run.serverId||!advancedRules.has(run.replay.rulesVersion??'')||this.supportedRules.includes(run.replay.rulesVersion!);
       let refusalMessage:string|undefined;
       const refused=new Set<string>();
-      while(save.pending.some(r=>r.status==='pending'&&!refused.has(r.id)&&supported(r))){
+      while(save.profile?.id===profile.id&&save.pending.some(r=>r.status==='pending'&&!refused.has(r.id)&&supported(r))){
         const run=save.pending.find(r=>r.status==='pending'&&!refused.has(r.id)&&supported(r))!;
         if(!run.serverId){
-          try{const started=await this.request('/runs',{id:run.id,replay:run.replay},save.profile);run.serverId=started.id;persist();}
+          try{const started=await this.request('/runs',{id:run.id,replay:run.replay},profile);run.serverId=started.id;persist();}
           catch(error){
             // A refusal can come from an older server. Preserve the pending
             // proof for a later sync and let unrelated runs upload this time.
@@ -44,11 +46,12 @@ export class OnlineService {
           }
         }
         let status='pending';
-        while(status==='pending'){
-          const result=await this.request(`/runs/${run.serverId}/verify`,{},save.profile);status=result.status;
+        while(status==='pending'&&save.profile?.id===profile.id){
+          const result=await this.request(`/runs/${run.serverId}/verify`,{},profile);status=result.status;
           if(status==='confirmed'||status==='rejected'){run.status=status;persist();}
         }
       }
+      if(save.profile?.id!==profile.id)return;
       this.message=refusalMessage??(save.pending.some(r=>r.status==='pending')?'Neue Höhlen warten noch auf die Online-Prüfung. Deine Durchläufe bleiben gespeichert.':'Alle wartenden Durchläufe wurden geprüft.');
     }catch(error){this.message=error instanceof Error?error.message:'Offline – Ergebnisse warten auf Verbindung.';}
     finally{this.busy=false;}

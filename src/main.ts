@@ -13,7 +13,7 @@ import { Simulation, levelHash, hash, runReplay } from './core/simulation';
 import { rulesFor, type GameEvent, type Replay } from './core/types';
 import { CaveScene } from './scene';
 import { InputBuffer } from './input';
-import { defaultSave, parseSave, recordWin, loadSave, writeSave, exportSave, normalizeName, validName, compactRuns, currentRecord } from './storage';
+import { defaultSave, importProgress, recordWin, openSaveSession, SAVE_KEY, setProfile, exportSave, normalizeName, validName, compactRuns, currentRecord } from './storage';
 import { nextLevel, unlockedLevels } from './campaign';
 import { OnlineService, type RankedEntry } from './online';
 import { installTouch } from './touch';
@@ -26,8 +26,11 @@ const app=document.querySelector<HTMLDivElement>('#app')!;
 app.innerHTML='<div id="stage" aria-label="Spielfeld"></div><div id="ui"></div><div id="touch" aria-label="Touchsteuerung"><div class="dpad"><button data-key="ArrowUp" aria-label="Nach oben">▲</button><button data-key="ArrowLeft" aria-label="Nach links">◀</button><button data-key="ArrowDown" aria-label="Nach unten">▼</button><button data-key="ArrowRight" aria-label="Nach rechts">▶</button></div><button class="equip-button" data-key="KeyE" aria-label="Ausrüstung wechseln" hidden>⇄<br><small>Ausrüstung</small></button><button class="dig-button" data-key="Space" aria-label="Nebenan graben: halten und Richtung drücken">Graben<br><small>halten + Richtung</small></button></div><div id="notice" role="status" data-verbatim></div>';
 const stage=document.querySelector<HTMLDivElement>('#stage')!,ui=document.querySelector<HTMLDivElement>('#ui')!;
 let noticeTimeout:number|undefined;let noticeSource='';
-let save=defaultSave(),storageOk=true;
-try{const loaded=loadSave(localStorage);save=loaded.save;if(loaded.recovered)notice('Beschädigten Speicher erkannt. Die letzte lesbare Sicherung wurde geladen.');}catch{storageOk=false;}
+let session:ReturnType<typeof openSaveSession>|undefined;
+try{session=openSaveSession(localStorage,navigator.locks);}catch{/* Storage is unavailable. Play in memory. */}
+const save=session?.save??defaultSave();
+let stale=false;
+if(session?.recovered)notice('Beschädigten Speicher erkannt. Die letzte lesbare Sicherung wurde geladen.');
 let simulation:Simulation|undefined,index=save.lastLevel,screen='home',ready=false,replay:Replay|undefined,replayCursor=0;
 let loadingReplay=false;let blockedUntil=0;let runeLossUntil=0;
 const input=new InputBuffer();
@@ -35,8 +38,13 @@ const online=new OnlineService();let ranking:RankedEntry[]=[],rankingLevel=0,ran
 const clearTouch=installTouch(document.querySelector('#touch')!,input,()=>screen==='play'&&!replay);
 function unlocked():Set<string>{return unlockedLevels([...Object.keys(save.timed),...Object.keys(save.training)]);}
 function download(name:string,text:string):void{const url=URL.createObjectURL(new Blob([text],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-function checkpoint():void{if(simulation&&!replay&&simulation.state.status==='playing'&&simulation.inputs.length)save.suspended=simulation.exportReplay();persist();}
-async function sync():Promise<void>{await online.sync(save,persist);if(screen==='profile'||screen==='ranking')render();}
+function checkpoint():void{
+  if(stale||!simulation||replay||simulation.state.status!=='playing'||!simulation.inputs.length)return;
+  if(save.suspended?.inputs.length===simulation.inputs.length)return;
+  save.suspended=simulation.exportReplay();
+  void persist();
+}
+async function sync():Promise<void>{if(stale)return;await online.sync(save,persist);if(screen==='profile'||screen==='ranking')render();}
 async function loadRanking():Promise<void>{
   const request=++rankingRequest,level=LEVELS[rankingLevel].id;
   ranking=[];rankingMessage='Bestzeiten werden geladen …';render();
@@ -48,7 +56,24 @@ async function loadRanking():Promise<void>{
   if(screen==='ranking')render();
 }
 const escapeHtml=(s:string)=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
-function persist():void{try{writeSave(localStorage,save);storageOk=true;}catch{storageOk=false;}if(!storageOk)notice('Der Browser kann Fortschritt gerade nicht speichern. Bitte exportiere eine Sicherung unter Profil & Sicherung.');}
+function saveConflict():void{
+  if(stale)return;
+  stale=true;
+  input.clear();
+  render();
+}
+async function persist():Promise<boolean>{
+  if(stale)return false;
+  try{
+    if(session){
+      if(await session.persist(save))return true;
+      saveConflict();
+      return false;
+    }
+  }catch{/* Still allow an export if the browser blocks storage or runs out of space. */}
+  notice('Der Browser kann Fortschritt gerade nicht speichern. Bitte exportiere eine Sicherung unter Profil & Sicherung.');
+  return false;
+}
 function notice(text:string):void{noticeSource=text;document.querySelector('#notice')!.textContent=translate(text,save.language);window.clearTimeout(noticeTimeout);noticeTimeout=window.setTimeout(()=>{noticeSource='';document.querySelector('#notice')!.textContent='';},9000);}
 const scene=new CaveScene({simulation:()=>simulation,active:()=>screen==='play',input:()=>replay?replay.inputs[replayCursor++]??{}:input.consume(performance.now()),changed,ready:()=>{ready=true;render();recordGameStatistic('game_loaded');},interrupted:()=>pause(),volume:()=>({music:save.music,sfx:save.sfx})});
 const game=new Phaser.Game({type:Phaser.AUTO,parent:stage,backgroundColor:'#101b20',width:1280,height:720,scene:[scene],antialias:true,pixelArt:false,scale:{mode:Phaser.Scale.NONE},audio:{disableWebAudio:false},render:{roundPixels:false}});
@@ -103,12 +128,17 @@ function modal(kicker:string,title:string,body:string,actions:string):string{ret
 function guideMessage(text:string,hidden=false):string{return `<div class="guide-message"><img class="guide-portrait" src="${import.meta.env.BASE_URL}assets/pseudodragon-guide.webp" alt="Grün-roter Pseudodrache" width="192" height="192"><div class="guide-speech"><span class="eyebrow gold">DEIN HÖHLENBEGLEITER</span>${hidden?`<button class="secondary hint-reveal" data-action="reveal-hint" aria-expanded="false" aria-controls="optional-hint">Hint</button><p id="optional-hint" hidden>${text}</p>`:`<p>${text}</p>`}</div></div>`;}
 function settings():string{return `<label class="field">Language / Sprache <select id="language"><option value="en" ${save.language==='en'?'selected':''}>English</option><option value="de" ${save.language==='de'?'selected':''}>Deutsch</option></select></label><label class="slider">Musik <input type="range" data-volume="music" aria-label="Musiklautstärke" min="0" max="1" step="0.01" value="${save.music}"></label><label class="slider">Geräusche <input type="range" data-volume="sfx" aria-label="Geräuschlautstärke" min="0" max="1" step="0.01" value="${save.sfx}"></label>`;}
 function render():void{
+  if(stale)screen='conflict';
   const inGame=['ready','play','pause','hint','won','dead','error'].includes(screen);
   document.documentElement.lang=save.language;
   document.body.classList.toggle('objective-level',inGame&&(!!LEVELS[index].objective||!!LEVELS[index].mechanisms));
   clearTouch();document.body.classList.toggle('playing',screen==='play'&&!replay);
   stage.classList.toggle('visible',inGame);document.body.classList.toggle('in-game',inGame);
-  if(screen==='home'){
+  if(screen==='conflict'){
+    ui.innerHTML='<section class="page">'+modal('LATHMAR: EMERALD HOLLOWS','Neuerer Spielstand in einem anderen Tab',
+      '<p>Dieser Tab speichert nicht mehr. Lade den aktuellen Spielstand neu. Vorher kannst du die lokalen Erfolge dieses Tabs als Datei sichern.</p>',
+      button('reload','Spielstand neu laden','primary')+button('save-export','Spielstand exportieren','secondary'))+'</section>';
+  }else if(screen==='home'){
     const completed=Object.keys(save.timed).length;
     ui.innerHTML=`<section class="home">${brand()}<div class="hero-copy"><div class="eyebrow gold">EIN ABENTEUER IN LATHMAR</div><h1>Emerald<br><em>Hollows</em><span class="title-dot">.</span></h1><p class="tagline">Jeder Stein hat sein Gewicht.<br>Jeder Schritt seine Folgen.</p><p class="intro">Grabe dich durch die alte Mine. Sammle ihre Kristalle.<br>Und finde einen Weg zurück ans Licht.</p><div class="home-actions">${button('continue',save.suspended||completed||save.lastLevel?'Abenteuer fortsetzen <span>→</span>':'In die Mine <span>→</span>','primary',ready?'':'disabled')}${button('levels',LEVELS.length+' Höhlen','secondary')}</div><div class="home-links">${button('settings','Einstellungen','text-button')}${button('help','So wird gespielt','text-button')}${button('new','Neues Spiel','text-button')}${button('profile','Profil & Sicherung','text-button')}${button('ranking','Bestzeiten','text-button')}${button('credits','Credits','text-button')}${button('language',save.language==='de'?'English':'Deutsch','text-button')}</div><div class="progress-note">${ready?`${completed} / ${LEVELS.length} Höhlen im Normalspiel geschafft`:'Die Mine wird vorbereitet …'}</div></div><div class="art-caption"><span class="gold">01—${LEVELS.at(-1)!.id}</span> &nbsp; ${Math.ceil(LEVELS.length/10)} KAPITEL<br><small>Ein Höhlenrätsel mit Amiga-Seele.</small></div>${footer()}</section>`;
   }else if(screen==='levels'){
@@ -145,6 +175,7 @@ function render():void{
 ui.addEventListener('click',async event=>{
   const el=(event.target as HTMLElement).closest<HTMLButtonElement>('button[data-action]');if(!el)return;
   const action=el.dataset.action;
+  if(action==='reload'){location.reload();return;}
   if(action==='reveal-hint'){const hint=document.getElementById('optional-hint');if(hint){hint.hidden=!hint.hidden;el.setAttribute('aria-expanded',String(!hint.hidden));}return;}
   if(action==='language'){save.language=save.language==='de'?'en':'de';persist();render();}
   else if(action==='level')start(Number(el.dataset.level));
@@ -171,7 +202,7 @@ ui.addEventListener('click',async event=>{
       const name=normalizeName(document.querySelector<HTMLInputElement>('#nickname')!.value);
       if(!validName(name))throw new Error('Bitte 2–24 Zeichen verwenden: Buchstaben, Zahlen, Leerzeichen, _ oder -.');
       if(action==='create-profile'){
-        button.disabled=true;const result=await online.request('/profiles',{nickname:name});save.profile={id:result.id,token:result.token};recoveryCode=`${result.id}.${result.token}`;online.message='Online-Profil angelegt. Sichere jetzt deinen geheimen Code.';
+        button.disabled=true;const result=await online.request('/profiles',{nickname:name});setProfile(save,{id:result.id,token:result.token});recoveryCode=`${result.id}.${result.token}`;online.message='Online-Profil angelegt. Sichere jetzt deinen geheimen Code.';
       }else if(save.profile){await online.request('/profile',{nickname:name},save.profile);}
       save.nickname=name;persist();render();
     }else if(action==='show-code'&&save.profile){recoveryCode=`${save.profile.id}.${save.profile.token}`;render();}
@@ -182,10 +213,13 @@ ui.addEventListener('click',async event=>{
       const code=document.querySelector<HTMLInputElement>('#recovery')!.value.trim();
       const match=/^([0-9a-f-]{36})\.([0-9a-f]{64})$/.exec(code);if(!match)throw new Error('Bitte den vollständigen Wiederherstellungscode einsetzen.');
       button.disabled=true;const profile={id:match[1],token:match[2]};const restored=await online.request('/profile',undefined,profile);
-      save.profile=profile;save.nickname=restored.nickname;save.pending=[];
+      setProfile(save,profile);
+      recoveryCode='';
+      save.nickname=restored.nickname;
       for(const r of restored.archivedRecords??[])if(!save.timed[r.level_id])save.timed[r.level_id]={ticks:r.ticks,points:r.points,score:r.score,levelHash:r.level_hash};
       for(const r of restored.records)recordWin(save,r.level_id,r.ticks,r.points,false,r.score??r.points);
-      persist();online.message='Profil und bestätigte Bestzeiten wiederhergestellt.';render();
+      if(await persist())online.message='Profil und bestätigte Bestzeiten wiederhergestellt.';
+      render();
     }
   }catch(error){notice(error instanceof Error?error.message:'Die Aktion konnte nicht abgeschlossen werden.');button.disabled=false;}
 });
@@ -195,7 +229,17 @@ ui.addEventListener('change',async event=>{
   if(el.id==='ranking-level'){rankingLevel=Number(el.value);void loadRanking();}
   if(el.id==='practice'){save.practice=el.checked;persist();render();}
   if(el.id==='save-import'&&el.files?.[0]){
-    try{if(el.files[0].size>2_000_000)throw new Error('Die Sicherungsdatei ist zu groß.');const imported=parseSave(await el.files[0].text(),true);save={...imported,profile:save.profile,pending:save.pending,suspended:undefined};simulation=undefined;persist();render();notice('Persönliche Erfolge importiert. Öffentliche Rekorde wurden nicht verändert.');}catch{notice('Die Sicherung ist beschädigt oder stammt aus einer unbekannten Version. Dein Spielstand bleibt erhalten.');}
+    try{
+      if(el.files[0].size>2_000_000)throw new Error('Die Sicherungsdatei ist zu groß.');
+      const imported=importProgress(await el.files[0].text(),save);
+      Object.assign(save,imported);
+      simulation=undefined;
+      if(await persist())notice('Persönliche Erfolge importiert. Öffentliche Rekorde wurden nicht verändert.');
+      render();
+    }catch{
+      el.value='';
+      notice('Die Sicherung ist beschädigt oder stammt aus einer unbekannten Version. Dein Spielstand bleibt erhalten.');
+    }
   }
 });
 ui.addEventListener('input',event=>{const el=event.target as HTMLInputElement;const key=el.dataset.volume;if(key==='music'||key==='sfx'){save[key]=Number(el.value);scene.applyVolumes();persist();}});
@@ -210,6 +254,9 @@ window.addEventListener('keydown',event=>{
 window.addEventListener('keyup',event=>input.up(event.code));
 window.addEventListener('blur',()=>{input.clear();pause();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){input.clear();pause();}});
+window.addEventListener('storage',event=>{
+  if(session&&(event.key===SAVE_KEY||event.key===null)&&!session.isCurrent())saveConflict();
+});
 window.addEventListener('pagehide',checkpoint);
 window.addEventListener('game-interrupt',pause);
 window.addEventListener('orientationchange',()=>{pause();input.clear();});

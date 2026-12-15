@@ -20,6 +20,8 @@ export function compactRuns(runs:PendingRun[]):PendingRun[]{
 export interface SaveData {
   version:2;language:'de'|'en';lastLevel:number;practice:boolean;timed:Record<string,RecordEntry>;training:Record<string,RecordEntry>;
   music:number;sfx:number;nickname:string;profile?:{id:string;token:string};pending:PendingRun[];
+  // Only the active profile has credentials or may submit its pending runs.
+  pendingByProfile?:Record<string,PendingRun[]>;
   suspended?:Replay;branchProgress:Record<string,string>;
 }
 const LEGACY_HASHES:Record<string,string>={"10": "592c4b7d", "01": "29fef008", "02": "2159bbe9", "03": "e120b85c", "04": "40ed9567", "05": "e7a38645", "06": "1469a043", "07": "cc4a57a4", "08": "41597140", "09": "a3033323"};
@@ -37,8 +39,40 @@ function decodeSave(raw:string){
   if(!x||![1,2].includes(x.version))throw new Error('Unbekannte Speicherversion.');
   return x;
 }
+const profileId=/^[0-9a-f-]{36}$/;
+function parseRuns(value:unknown):PendingRun[]{
+  if(!Array.isArray(value))return [];
+  const runs:PendingRun[]=[];
+  for(const p of value){
+    try{
+      if(typeof p.id!=='string'||!profileId.test(p.id)||!['pending','confirmed','rejected'].includes(p.status))continue;
+      const replay=checkedReplay(p.replay,false,true);
+      runs.push({id:p.id,replay,status:p.status,...(typeof p.serverId==='string'?{serverId:p.serverId}:{})});
+    }catch{/* Invalid queue items never prevent loading. */}
+  }
+  return compactRuns(runs);
+}
+
+export function setProfile(save:SaveData,profile:NonNullable<SaveData['profile']>):void{
+  const previous=save.profile?.id;
+  if(previous!==profile.id){
+    const waiting=save.pending.filter(run=>run.status==='pending');
+    if(previous&&waiting.length)(save.pendingByProfile??={})[previous]=waiting;
+    save.pending=save.pendingByProfile?.[profile.id]??[];
+    if(save.pendingByProfile){
+      delete save.pendingByProfile[profile.id];
+      if(!Object.keys(save.pendingByProfile).length)delete save.pendingByProfile;
+    }
+  }
+  save.profile=profile;
+}
+
 export function parseSave(raw:string|null,strict=false):SaveData {
-  const base=defaultSave();if(!raw)return base;
+  const base=defaultSave();
+  if(!raw){
+    if(strict)throw new Error('Leere Sicherung.');
+    return base;
+  }
   try{
     const x=decodeSave(raw);
     for(const bucket of ['timed','training'] as const){
@@ -53,11 +87,15 @@ export function parseSave(raw:string|null,strict=false):SaveData {
     if(x.version===2){
       if(x.language==='de'||x.language==='en')base.language=x.language;
       if(typeof x.nickname==='string')base.nickname=normalizeName(x.nickname);
-      if(x.profile&&typeof x.profile.id==='string'&&/^[0-9a-f-]{36}$/.test(x.profile.id)&&typeof x.profile.token==='string'&&/^[0-9a-f]{64}$/.test(x.profile.token))base.profile=x.profile;
-      if(Array.isArray(x.pending))for(const p of x.pending){
-        try{const replay=checkedReplay(p.replay,false,true);if(typeof p.id==='string'&&/^[0-9a-f-]{36}$/.test(p.id)&&['pending','confirmed','rejected'].includes(p.status))base.pending.push({id:p.id,replay,status:p.status,...(typeof p.serverId==='string'?{serverId:p.serverId}:{})});}catch{/* Invalid queue items never prevent loading. */}
+      if(x.profile&&typeof x.profile.id==='string'&&profileId.test(x.profile.id)&&typeof x.profile.token==='string'&&/^[0-9a-f]{64}$/.test(x.profile.token))base.profile=x.profile;
+      base.pending=parseRuns(x.pending);
+      if(x.pendingByProfile&&typeof x.pendingByProfile==='object'){
+        for(const [id,value] of Object.entries(x.pendingByProfile)){
+          if(!profileId.test(id)||id===base.profile?.id)continue;
+          const waiting=parseRuns(value).filter(run=>run.status==='pending');
+          if(waiting.length)(base.pendingByProfile??={})[id]=waiting;
+        }
       }
-      base.pending=compactRuns(base.pending);
       if(x.suspended){try{
         const r=checkedReplay(x.suspended,true,true),l=LEVELS.find(l=>l.id===r.levelId)!;
         const original=runReplay(replayLevel(r,true)!,r);
@@ -72,23 +110,54 @@ export function parseSave(raw:string|null,strict=false):SaveData {
   }catch(error){if(strict)throw error;return base;}
 }
 export function serializeSave(save:SaveData):string{return JSON.stringify({format:'emerald-hollows-save',checksum:hash(save),data:save});}
-export function loadSave(storage:Pick<Storage,'getItem'>):{save:SaveData;recovered:boolean}{
+export function loadSave(storage:Pick<Storage,'getItem'>,primary=storage.getItem(SAVE_KEY)):{save:SaveData;recovered:boolean}{
   let damaged=false;
   for(const key of [SAVE_KEY,SAVE_KEY+'.backup',LEGACY_KEY]){
-    const raw=storage.getItem(key);if(!raw)continue;
+    const raw=key===SAVE_KEY?primary:storage.getItem(key);if(!raw)continue;
     try{return{save:parseSave(raw,true),recovered:damaged};}catch{damaged=true;}
   }
   return{save:defaultSave(),recovered:damaged};
 }
-export function writeSave(storage:Pick<Storage,'getItem'|'setItem'>,save:SaveData):void{
-  const previous=storage.getItem(SAVE_KEY);
+type SaveStorage=Pick<Storage,'getItem'|'setItem'>;
+interface SaveLocks {request(name:string,commit:()=>boolean):Promise<boolean>}
+
+function writeSnapshot(storage:SaveStorage,previous:string|null,next:string):void{
+  if(previous===next&&storage.getItem(SAVE_KEY+'.backup'))return;
   // Backup rotation checks integrity; full replay validation belongs to load/import.
   if(previous){try{decodeSave(previous);storage.setItem(SAVE_KEY+'.backup',previous);}catch{/* Never rotate corrupt data over a good backup. */}}
-  storage.setItem(SAVE_KEY,serializeSave(save));
+  storage.setItem(SAVE_KEY,next);
+}
+
+export function writeSave(storage:SaveStorage,save:SaveData):void{
+  writeSnapshot(storage,storage.getItem(SAVE_KEY),serializeSave(save));
+}
+
+// The exact bytes read at startup also cover absent, legacy and corrupt primary
+// saves. Never adopt another tab's revision without loading its contents.
+export function openSaveSession(storage:SaveStorage,locks?:SaveLocks){
+  let expected=storage.getItem(SAVE_KEY);
+  const loaded=loadSave(storage,expected);
+  const isCurrent=()=>storage.getItem(SAVE_KEY)===expected;
+  async function persist(save:SaveData):Promise<boolean>{
+    const next=serializeSave(save);
+    const commit=()=>{
+      if(!isCurrent())return false;
+      writeSnapshot(storage,expected,next);
+      expected=next;
+      return true;
+    };
+    return locks?locks.request(SAVE_KEY,commit):commit();
+  }
+  return {...loaded,isCurrent,persist};
+}
+
+export function importProgress(raw:string,save:SaveData):SaveData{
+  const imported=parseSave(raw,true);
+  return {...imported,profile:save.profile,pending:save.pending,pendingByProfile:save.pendingByProfile,suspended:undefined};
 }
 export function exportSave(save:SaveData):string{
   // Portable progress excludes account secrets and unverified runs.
-  return serializeSave({...save,profile:undefined,pending:[],suspended:undefined});
+  return serializeSave({...save,profile:undefined,pending:[],pendingByProfile:undefined,suspended:undefined});
 }
 export function recordWin(save:SaveData,id:string,ticks:number,points:number,practice:boolean,score=points):void{
   const bucket=practice?save.training:save.timed;
