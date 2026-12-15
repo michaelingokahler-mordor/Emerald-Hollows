@@ -91,6 +91,12 @@ async page=>{
     await tab.waitForFunction(async k=>(await navigator.locks.query()).pending.some(lock=>lock.name===k),key);
     await volume(other,0.7);
     await tab.waitForFunction(async k=>(await navigator.locks.query()).pending.filter(lock=>lock.name===k).length===2,key);
+    // A renderer may acquire the lock before its localStorage cache updates.
+    // Freeze its view until reload so only the shared revision can catch this.
+    await other.evaluate(([k,old])=>{
+      const get=Storage.prototype.getItem;
+      Storage.prototype.getItem=function(key){return key===k?old:get.call(this,key);};
+    },[key,before]);
     await tab.evaluate(()=>window.releaseSaveLock());
     await button(other,'reload').waitFor();
     check((await data(tab)).music===0.3&&JSON.parse(await copies(tab))[1]===before,'Simultaneous writes lost primary or backup');

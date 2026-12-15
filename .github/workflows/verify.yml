@@ -14,6 +14,17 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run verify:levels
+      - name: Verify API against a fresh local D1 database
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          state=$(mktemp -d)
+          npm run server:migrate -- --persist-to "$state"
+          node_modules/.bin/wrangler dev --local --config server/wrangler.jsonc --ip 127.0.0.1 --port 8787 --persist-to "$state" > "$state/worker.log" 2>&1 &
+          worker=$!
+          trap 'kill "$worker" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 30 --retry-connrefused --retry-delay 1 http://127.0.0.1:8787/health
+          npx tsx tools/verify-api.ts
       - run: node tools/verify-backup.mjs
       - run: npm run build
       - run: npx wrangler deploy --dry-run --config server/wrangler.jsonc

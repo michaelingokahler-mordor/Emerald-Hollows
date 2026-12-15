@@ -8,6 +8,7 @@ import { LEVELS } from './levels';
 import {replayChoices} from './replay-choices';
 export type Language='de'|'en';
 const english:Record<string,string>={
+ 'Ein Durchlauf wartet auf die nächste Online-Prüfung.':'A run is waiting for the next online check.',
  'Neuerer Spielstand in einem anderen Tab':'Newer save in another tab',
  'Dieser Tab speichert nicht mehr. Lade den aktuellen Spielstand neu. Vorher kannst du die lokalen Erfolge dieses Tabs als Datei sichern.':'Saving has stopped in this tab. Reload the latest save. You can export your local achievements from this tab first.',
  'Spielstand neu laden':'Reload latest save',

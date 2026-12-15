@@ -9,10 +9,12 @@ import {BEETLE_HELP_HTML} from './beetle-help';
 import Phaser from 'phaser';
 import { LEVELS } from './levels';
 import {replayChoices} from './replay-choices';
-import { Simulation, levelHash, hash, runReplay } from './core/simulation';
+import {captureAttempt,resumeAttempt} from './attempt';
+import { Simulation, levelHash, hash } from './core/simulation';
 import { rulesFor, type GameEvent, type Replay } from './core/types';
 import { CaveScene } from './scene';
 import { InputBuffer } from './input';
+import {browserSaveLocks} from './save-locks';
 import { defaultSave, importProgress, recordWin, openSaveSession, SAVE_KEY, setProfile, exportSave, normalizeName, validName, compactRuns, currentRecord } from './storage';
 import { nextLevel, unlockedLevels } from './campaign';
 import { OnlineService, type RankedEntry } from './online';
@@ -27,12 +29,12 @@ app.innerHTML='<div id="stage" aria-label="Spielfeld"></div><div id="ui"></div><
 const stage=document.querySelector<HTMLDivElement>('#stage')!,ui=document.querySelector<HTMLDivElement>('#ui')!;
 let noticeTimeout:number|undefined;let noticeSource='';
 let session:ReturnType<typeof openSaveSession>|undefined;
-try{session=openSaveSession(localStorage,navigator.locks);}catch{/* Storage is unavailable. Play in memory. */}
+try{session=openSaveSession(localStorage,browserSaveLocks(SAVE_KEY,localStorage,navigator.locks));}catch{/* Storage is unavailable. Play in memory. */}
 const save=session?.save??defaultSave();
 let stale=false;
 if(session?.recovered)notice('Beschädigten Speicher erkannt. Die letzte lesbare Sicherung wurde geladen.');
 let simulation:Simulation|undefined,index=save.lastLevel,screen='home',ready=false,replay:Replay|undefined,replayCursor=0;
-let loadingReplay=false;let blockedUntil=0;let runeLossUntil=0;
+let loadingReplay:AbortController|undefined;let blockedUntil=0;let runeLossUntil=0;
 const input=new InputBuffer();
 const online=new OnlineService();let ranking:RankedEntry[]=[],rankingLevel=0,rankingRequest=0,rankingMessage='',recoveryCode='';
 const clearTouch=installTouch(document.querySelector('#touch')!,input,()=>screen==='play'&&!replay);
@@ -41,7 +43,7 @@ function download(name:string,text:string):void{const url=URL.createObjectURL(ne
 function checkpoint():void{
   if(stale||!simulation||replay||simulation.state.status!=='playing'||!simulation.inputs.length)return;
   if(save.suspended?.inputs.length===simulation.inputs.length)return;
-  save.suspended=simulation.exportReplay();
+  save.suspended=captureAttempt(simulation);
   void persist();
 }
 async function sync():Promise<void>{if(stale)return;await online.sync(save,persist);if(screen==='profile'||screen==='ranking')render();}
@@ -86,10 +88,19 @@ function footer():string{return '<footer><div class="footer-campaign"><span>'+LE
 function start(i:number,solution?:Replay):void{
   if(!ready||!LEVELS[i]||!unlocked().has(LEVELS[i].id))return;index=i;replay=solution;replayCursor=0;
   simulation=new Simulation(LEVELS[i],solution?false:save.practice);
-  if(!solution){save.lastLevel=i;delete save.suspended;persist();}
   blockedUntil=0;runeLossUntil=0;input.clear();screen='ready';render();scene.begin();resize();
 }
-function resume():void{const newAttempt=screen==='ready'&&!replay;input.clear();scene.clock.reset();screen='play';render();scene.startMusic();if(newAttempt)recordGameStatistic('run_start');}
+function resume():void{
+  const newAttempt=screen==='ready'&&!replay;
+  if(newAttempt){
+    // Opening the briefing alone must leave the previous checkpoint intact.
+    save.lastLevel=index;
+    delete save.suspended;
+    void persist();
+  }
+  input.clear();scene.clock.reset();screen='play';render();scene.startMusic();
+  if(newAttempt)recordGameStatistic('run_start');
+}
 function pause():void{if(screen==='play'){screen='pause';input.clear();clearTouch();scene.clock.reset();checkpoint();render();}}
 function changed(_events:GameEvent[]):void{
   if(_events.some(e=>e.type==='torch'))notice('Fackel gefunden. E oder Ausrüstung wechselt das Werkzeug. Mit Fackel kannst du nicht graben.');
@@ -129,6 +140,10 @@ function guideMessage(text:string,hidden=false):string{return `<div class="guide
 function settings():string{return `<label class="field">Language / Sprache <select id="language"><option value="en" ${save.language==='en'?'selected':''}>English</option><option value="de" ${save.language==='de'?'selected':''}>Deutsch</option></select></label><label class="slider">Musik <input type="range" data-volume="music" aria-label="Musiklautstärke" min="0" max="1" step="0.01" value="${save.music}"></label><label class="slider">Geräusche <input type="range" data-volume="sfx" aria-label="Geräuschlautstärke" min="0" max="1" step="0.01" value="${save.sfx}"></label>`;}
 function render():void{
   if(stale)screen='conflict';
+  if(screen!=='levels'&&loadingReplay){
+    loadingReplay.abort();
+    loadingReplay=undefined;
+  }
   const inGame=['ready','play','pause','hint','won','dead','error'].includes(screen);
   document.documentElement.lang=save.language;
   document.body.classList.toggle('objective-level',inGame&&(!!LEVELS[index].objective||!!LEVELS[index].mechanisms));
@@ -179,7 +194,7 @@ ui.addEventListener('click',async event=>{
   if(action==='reveal-hint'){const hint=document.getElementById('optional-hint');if(hint){hint.hidden=!hint.hidden;el.setAttribute('aria-expanded',String(!hint.hidden));}return;}
   if(action==='language'){save.language=save.language==='de'?'en':'de';persist();render();}
   else if(action==='level')start(Number(el.dataset.level));
-  else if(action==='continue'){if(save.suspended){try{const r=save.suspended;index=LEVELS.findIndex(l=>l.id===r.levelId);simulation=runReplay(LEVELS[index],r);replay=undefined;save.practice=r.practice;screen='pause';render();scene.begin();resize();}catch{delete save.suspended;start(save.lastLevel);}}else{const i=unlocked().has(LEVELS[save.lastLevel].id)?save.lastLevel:0;start(i);}}
+  else if(action==='continue'){if(save.suspended){try{const r=save.suspended;index=LEVELS.findIndex(l=>l.id===r.levelId);simulation=resumeAttempt(LEVELS[index],r);replay=undefined;save.practice=r.practice;screen='pause';render();scene.begin();resize();}catch{delete save.suspended;start(save.lastLevel);}}else{const i=unlocked().has(LEVELS[save.lastLevel].id)?save.lastLevel:0;start(i);}}
   else if(action==='equip'&&screen==='play'&&!replay&&simulation?.state.silk?.hasTorch)input.down('KeyE',false,performance.now());
   else if(action==='resume')resume();
   else if(action==='restart')start(index,replay);
@@ -190,8 +205,24 @@ ui.addEventListener('click',async event=>{
   else if(action==='reset'){save.timed={};save.training={};save.lastLevel=0;delete save.suspended;persist();start(0);}
   else if(action==='export'&&simulation){const blob=new Blob([JSON.stringify(simulation.exportReplay(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`emerald-hollows-${LEVELS[index].id}-replay.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   else if(action==='replay'){
-    const i=Number(el.dataset.level);loadingReplay=true;render();
-    try{const response=await fetch(`${import.meta.env.BASE_URL}replays/${LEVELS[i].id}${el.dataset.variant&&Object.hasOwn(replayChoices[LEVELS[i].id]??{},el.dataset.variant)?'-'+el.dataset.variant:''}.json`);if(!response.ok)throw new Error('Download');const r=await response.json() as Replay;if(r.rulesVersion!==rulesFor(LEVELS[i])||r.levelHash!==levelHash(LEVELS[i]))throw new Error('Version');start(i,r);}catch{notice('Die aufgezeichnete Lösung konnte nicht geladen werden.');}finally{loadingReplay=false;if(screen==='levels')render();}
+    const i=Number(el.dataset.level),level=LEVELS[i];
+    const variant=el.dataset.variant;
+    const suffix=variant&&Object.hasOwn(replayChoices[level.id]??{},variant)?'-'+variant:'';
+    const request=new AbortController();
+    loadingReplay=request;
+    render();
+    try{
+      const response=await fetch(`${import.meta.env.BASE_URL}replays/${level.id}${suffix}.json`,{signal:request.signal});
+      if(!response.ok)throw new Error('Download');
+      const solution=await response.json() as Replay;
+      if(loadingReplay!==request||screen!=='levels')return;
+      if(solution.levelId!==level.id||solution.rulesVersion!==rulesFor(level)||solution.levelHash!==levelHash(level))throw new Error('Version');
+      start(i,solution);
+    }catch{
+      if(loadingReplay===request)notice('Die aufgezeichnete Lösung konnte nicht geladen werden.');
+    }finally{
+      if(loadingReplay===request){loadingReplay=undefined;render();}
+    }
   }else if(action==='ranking'){checkpoint();input.clear();screen='ranking';void loadRanking();}else if(['home','levels','settings','help','new','profile','credits'].includes(action??'')){checkpoint();input.clear();recoveryCode='';screen=action!;render();}
 });
 ui.addEventListener('click',async event=>{

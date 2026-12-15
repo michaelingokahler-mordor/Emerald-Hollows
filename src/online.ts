@@ -32,7 +32,7 @@ export class OnlineService {
       if(save.pending.some(r=>r.status==='pending'&&!r.serverId&&advancedRules.has(r.replay.rulesVersion??'')))await this.capabilities();
       const supported=(run:SaveData['pending'][number])=>!!run.serverId||!advancedRules.has(run.replay.rulesVersion??'')||this.supportedRules.includes(run.replay.rulesVersion!);
       let refusalMessage:string|undefined;
-      const refused=new Set<string>();
+      const refused=new Set<string>(),retried=new Set<string>();
       while(save.profile?.id===profile.id&&save.pending.some(r=>r.status==='pending'&&!refused.has(r.id)&&supported(r))){
         const run=save.pending.find(r=>r.status==='pending'&&!refused.has(r.id)&&supported(r))!;
         if(!run.serverId){
@@ -47,7 +47,24 @@ export class OnlineService {
         }
         let status='pending';
         while(status==='pending'&&save.profile?.id===profile.id){
-          const result=await this.request(`/runs/${run.serverId}/verify`,{},profile);status=result.status;
+          try{
+            const result=await this.request(`/runs/${run.serverId}/verify`,{},profile);
+            status=result.status;
+          }catch(error){
+            if(!(error instanceof OnlineRequestError)||error.status!==404)throw error;
+            // A restored server may lack an already uploaded proof. Reuse its
+            // original idempotency key once per sync, then allow other proofs through.
+            delete run.serverId;
+            persist();
+            if(retried.has(run.id)){
+              refused.add(run.id);
+              refusalMessage='Ein Durchlauf wartet auf die nächste Online-Prüfung.';
+            }else{
+              retried.add(run.id);
+              if(advancedRules.has(run.replay.rulesVersion))await this.capabilities();
+            }
+            break;
+          }
           if(status==='confirmed'||status==='rejected'){run.status=status;persist();}
         }
       }

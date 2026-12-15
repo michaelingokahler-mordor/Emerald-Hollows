@@ -187,3 +187,68 @@ it('stops verifying a pending run when the active profile changes mid-upload',as
   await online.sync(save,()=>{});
   expect(save.pending[0].status).toBe('confirmed');
 });
+
+describe('recovery after a server run goes missing',()=>{
+  it('resubmits the same proof and ID when a stored server ID returns 404',async()=>{
+    const save=queuedSave();
+    save.pending.length=1;
+    save.pending[0].serverId='lost';
+    const calls:string[]=[],uploads:unknown[]=[],snapshots:string[]=[];
+    vi.stubGlobal('fetch',async(url:string,options:RequestInit)=>{
+      calls.push(url);
+      if(url.endsWith('/lost/verify'))return json({error:'run'},404);
+      if(url.endsWith('/verify'))return json({status:'confirmed'});
+      uploads.push(JSON.parse(String(options.body)));
+      return json({id:firstId},201);
+    });
+    const online=new OnlineService();online.base='http://local';
+    await online.sync(save,()=>snapshots.push(serializeSave(save)));
+    expect(uploads).toEqual([{id:firstId,replay}]);
+    expect(calls).toHaveLength(3);
+    expect(parseSave(snapshots[0],true).pending[0].serverId).toBeUndefined();
+    expect(save.pending[0]).toMatchObject({status:'confirmed',serverId:firstId});
+  });
+
+  it('bounds repeated 404s, lets later runs upload and retries on a later sync',async()=>{
+    const save=queuedSave();
+    save.pending[0].serverId=firstId;
+    save.pending[1].replay=solve(LEVELS[1]).exportReplay();
+    let missing=true,attempts=0;
+    vi.stubGlobal('fetch',async(url:string,options:RequestInit)=>{
+      if(url.endsWith('/verify')){
+        if(url.includes(firstId)&&missing){
+          if(++attempts>2)throw Error('Unbounded retry');
+          return json({error:'run'},404);
+        }
+        return json({status:'confirmed'});
+      }
+      return json({id:JSON.parse(String(options.body)).id},201);
+    });
+    const online=new OnlineService();online.base='http://local';
+    await online.sync(save,()=>{});
+    expect(attempts).toBe(2);
+    expect(save.pending.map(r=>r.status)).toEqual(['pending','confirmed']);
+    const restored=parseSave(serializeSave(save),true);
+    expect(restored.pending[0].serverId).toBeUndefined();
+    missing=false;
+    await online.sync(restored,()=>{});
+    expect(restored.pending.map(r=>r.status)).toEqual(['confirmed','confirmed']);
+  });
+
+  it('checks server support again before re-uploading a missing advanced replay',async()=>{
+    const save=queuedSave();
+    save.pending[0].serverId=firstId;
+    save.pending[0].replay=solve(LEVELS[40]).exportReplay();
+    const uploaded:string[]=[];
+    vi.stubGlobal('fetch',async(url:string,options:RequestInit)=>{
+      if(url.endsWith('/health'))return json({supportedRules:[]});
+      if(url.endsWith('/verify'))return url.includes(firstId)?json({},404):json({status:'confirmed'});
+      const {id}=JSON.parse(String(options.body));uploaded.push(id);return json({id},201);
+    });
+    const online=new OnlineService();online.base='http://local';
+    await online.sync(save,()=>{});
+    expect(uploaded).toEqual([secondId]);
+    expect(save.pending[0].serverId).toBeUndefined();
+    expect(save.pending[0].status).toBe('pending');
+  });
+});

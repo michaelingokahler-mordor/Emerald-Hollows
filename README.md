@@ -102,11 +102,11 @@ Continuous pushing carries a rock across an empty shaft. On the first tick witho
 
 ## Saves, online profiles, and backups
 
-**Continue adventure** resumes an unfinished attempt. The game saves approximately once per second and when paused, and keeps a previous validated copy. An abrupt shutdown may lose the last second. Imported or older local results do not create public leaderboard entries.
+**Continue adventure** resumes an unfinished attempt. Previewing a cave or watching a solution keeps that attempt available until you start playing a new one. After an hour of practice, the game stores a snapshot and compresses the input history so you can resume without replaying the entire session. The game saves approximately once per second and when paused, and keeps a previous validated copy. An abrupt shutdown may lose the last second. Imported or older local results do not create public leaderboard entries.
 
-If another tab updates your save, the older tab stops saving and offers to reload the latest progress. You can export that tab's local achievements before reloading. Empty backup files are rejected. Portable exports omit the current attempt, online credentials and queued runs.
+If another tab updates your save, the older tab stops saving and offers to reload the latest progress. Browsers with Web Locks and IndexedDB also check a shared revision number before writing. The save and its backup stay in local storage. You can export that tab's local achievements before reloading. Empty backup files are rejected. Portable exports omit the current attempt, online credentials and queued runs.
 
-Restoring the same online profile keeps its pending runs. Switching profiles stores outstanding runs locally under their original profile ID. Restore that profile and choose **Sync now** to resume submitting them.
+Restoring the same online profile keeps its pending runs. Switching profiles stores outstanding runs locally under their original profile ID. Restore that profile and choose **Sync now** to resume submitting them. If a previously uploaded run is missing on the server, the game retries it once per sync using the same ID and continues with the remaining runs.
 
 Set your display name under **Profile & backup**. An online profile is optional and requires no email address. Keep its secret recovery code to restore the profile on another device. Your name and confirmed best times are public; the server recalculates results from recorded inputs.
 
@@ -130,6 +130,8 @@ node tools/verify-backup.mjs
 npm run package
 node tools/verify-package.mjs
 ```
+
+The API test uses a local Worker and creates test profiles. CI starts it with a fresh local D1 database. The test submits the published solutions in batches of 50 per profile, verifies each run in steps, and checks rankings and recovered records for current and historical caves.
 
 The project uses strict TypeScript, Phaser 4.2.1, Vite, and Vitest with pinned dependencies. Its independent simulation runs on a fixed 100 ms tick. Thirty revised caves use `emerald-hollows/6`; unchanged caves retain their previous rules and hashes. Versions 1–5 and historical map snapshots remain available for queued offline runs. Existing `crystal-delve.save.v1` saves migrate automatically. Server support must be deployed before a new client build.
 

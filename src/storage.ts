@@ -1,3 +1,4 @@
+import {decodeAttempt,encodeAttempt,resumeAttempt,type SavedAttempt} from './attempt';
 import { LEVELS } from './levels';
 import {compatibleRecord} from './record-compatibility';
 import { Simulation, hash, runReplay, levelHash } from './core/simulation';
@@ -22,7 +23,7 @@ export interface SaveData {
   music:number;sfx:number;nickname:string;profile?:{id:string;token:string};pending:PendingRun[];
   // Only the active profile has credentials or may submit its pending runs.
   pendingByProfile?:Record<string,PendingRun[]>;
-  suspended?:Replay;branchProgress:Record<string,string>;
+  suspended?:SavedAttempt;branchProgress:Record<string,string>;
 }
 const LEGACY_HASHES:Record<string,string>={"10": "592c4b7d", "01": "29fef008", "02": "2159bbe9", "03": "e120b85c", "04": "40ed9567", "05": "e7a38645", "06": "1469a043", "07": "cc4a57a4", "08": "41597140", "09": "a3033323"};
 export const SAVE_KEY='emerald-hollows.save.v2';
@@ -67,7 +68,7 @@ export function setProfile(save:SaveData,profile:NonNullable<SaveData['profile']
   save.profile=profile;
 }
 
-export function parseSave(raw:string|null,strict=false):SaveData {
+export function parseSave(raw:string|null,strict=false,includeAttempt=true):SaveData {
   const base=defaultSave();
   if(!raw){
     if(strict)throw new Error('Leere Sicherung.');
@@ -96,9 +97,9 @@ export function parseSave(raw:string|null,strict=false):SaveData {
           if(waiting.length)(base.pendingByProfile??={})[id]=waiting;
         }
       }
-      if(x.suspended){try{
-        const r=checkedReplay(x.suspended,true,true),l=LEVELS.find(l=>l.id===r.levelId)!;
-        const original=runReplay(replayLevel(r,true)!,r);
+      if(includeAttempt&&x.suspended){try{
+        const r=checkedReplay(decodeAttempt(x.suspended),true,true),l=LEVELS.find(l=>l.id===r.levelId)!;
+        const original=resumeAttempt(replayLevel(r,true)!,r);
         if(original.state.status==='playing'&&compatibleRecord(l,{levelHash:r.levelHash,ticks:r.inputs.length},r.practice)){
           if(r.levelHash===levelHash(l))base.suspended=r;
           else{const resumed=new Simulation(l,r.practice);for(const input of r.inputs)resumed.step(input);if(resumed.state.status==='playing')base.suspended=resumed.exportReplay();}
@@ -109,7 +110,10 @@ export function parseSave(raw:string|null,strict=false):SaveData {
     return base;
   }catch(error){if(strict)throw error;return base;}
 }
-export function serializeSave(save:SaveData):string{return JSON.stringify({format:'emerald-hollows-save',checksum:hash(save),data:save});}
+export function serializeSave(save:SaveData):string{
+  const data=save.suspended?.practiceState?{...save,suspended:encodeAttempt(save.suspended)}:save;
+  return JSON.stringify({format:'emerald-hollows-save',checksum:hash(data),data});
+}
 export function loadSave(storage:Pick<Storage,'getItem'>,primary=storage.getItem(SAVE_KEY)):{save:SaveData;recovered:boolean}{
   let damaged=false;
   for(const key of [SAVE_KEY,SAVE_KEY+'.backup',LEGACY_KEY]){
@@ -152,7 +156,7 @@ export function openSaveSession(storage:SaveStorage,locks?:SaveLocks){
 }
 
 export function importProgress(raw:string,save:SaveData):SaveData{
-  const imported=parseSave(raw,true);
+  const imported=parseSave(raw,true,false);
   return {...imported,profile:save.profile,pending:save.pending,pendingByProfile:save.pendingByProfile,suspended:undefined};
 }
 export function exportSave(save:SaveData):string{
