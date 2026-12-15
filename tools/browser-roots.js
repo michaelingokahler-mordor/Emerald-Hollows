@@ -92,6 +92,7 @@ async page => {
       const start=Number(url.searchParams.get('from')??61), end=Number(url.searchParams.get('through')??70);
       if(!Number.isInteger(start)||!Number.isInteger(end)||start<61||end>70||start>end)throw Error('Cave range 61–70 required');
       for(let id=start;id<=end;id++){
+        const nextUnlocked=id<campaignSize && await explore(id+1).isEnabled();
         const choices=await card(id).locator('[data-action="replay"]').evaluateAll(buttons=>buttons.map(b=>b.dataset.variant||'main'));
         for(const variant of choices){
           await tab.evaluate(({id,variant})=>{
@@ -125,7 +126,7 @@ async page => {
             const {scene,seen}=window.rootQA, sim=scene.bridge.simulation();
             return {status:sim.state.status,ticks:sim.state.tick,hash:sim.exportReplay().expectedHash,seen,overflow:document.documentElement.scrollWidth>innerWidth+1};
           });
-          if(result.status!=='won' || result.overflow || !!(await modal.locator('[data-action="next"]').count())!==(id<campaignSize))throw Error('Result '+id+' '+variant);
+          if(result.status!=='won' || result.overflow || !!(await modal.locator('[data-action="next"]').count())!==nextUnlocked)throw Error('Result '+id+' '+variant);
           if(variant==='main' && (id===63||id===70) && !captures.length)throw Error('No framed workstation '+id);
           results.push({id,variant,...result,captures});
           await press(modal.locator('[data-action="levels"]'));
@@ -154,7 +155,8 @@ async page => {
       const pulse=await tab.evaluate(()=>window.rootQA.scene.bridge.simulation().state.roots.colonies[0].nextPulse);
       if(pulse!==13)throw Error('Live input did not wake the bud on tick one');
       await press(tab.locator('[data-action="pause"]'));
-      const checkpoint=await tab.evaluate(()=>JSON.parse(localStorage.getItem('emerald-hollows.save.v2')).data.suspended);
+      const checkpointHash=await tab.evaluate(()=>window.rootQA.scene.bridge.simulation().exportReplay().expectedHash);
+      await tab.waitForFunction(expected=>JSON.parse(localStorage.getItem('emerald-hollows.save.v2')).data.suspended?.expectedHash===expected,checkpointHash);
       await tab.reload();await ready.waitFor();
       await tab.evaluate(async()=>{
         const source=performance.getEntriesByType('resource').find(r=>r.name.includes('/src/scene.ts'));
@@ -164,7 +166,7 @@ async page => {
       await press(ready);
       await tab.getByRole('dialog',{name:'Pause',exact:true}).waitFor();
       const restored=await tab.evaluate(()=>({hash:window.restoredRoot.exportReplay().expectedHash,pulse:window.restoredRoot.state.roots.colonies[0].nextPulse}));
-      if(restored.hash!==checkpoint.expectedHash||restored.pulse!==pulse)throw Error('Restored bud differs from the paused game');
+      if(restored.hash!==checkpointHash||restored.pulse!==pulse)throw Error('Restored bud differs from the paused game');
       if(errors.length)throw Error(errors.join('\n'));
       reports.push({device,language,viewport,unlockChecked:true,progressPreserved:true,liveWakeRestored:restored,results});
     } finally {await context.close();}

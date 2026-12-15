@@ -112,6 +112,7 @@ async page => {
       const from=Number(url.searchParams.get('from') ?? 51),through=Number(url.searchParams.get('through') ?? 60);
       if(!Number.isInteger(from)||!Number.isInteger(through)||from<51||through>60||from>through)throw Error('Invalid cave range');
       for (let id=from;id<=through;id++) {
+        const nextUnlocked=id<campaignSize && await control(id+1).isEnabled();
         const selector=control(id,'replay');
         const variants=await selector.evaluateAll(buttons=>buttons.map(b=>b.dataset.variant || 'main'));
         if (!variants.includes('main') || id===57 && !variants.includes('recovery')) throw Error('Missing replay button for '+id);
@@ -158,7 +159,7 @@ async page => {
               levelHash:replay.levelHash,stateHash:replay.expectedHash,overflow:document.documentElement.scrollWidth>innerWidth+1};
           });
           if(result.id!==String(id)||result.status!=='won'||result.overflow ||
-              !!(await modal.locator('[data-action="next"]').count()) !== (id<campaignSize))throw Error(JSON.stringify(result));
+              !!(await modal.locator('[data-action="next"]').count()) !== nextUnlocked)throw Error(JSON.stringify(result));
           results.push({id,variant,ticks:result.ticks,points:result.points,levelHash:result.levelHash,stateHash:result.stateHash});
           await press(modal.locator('[data-action="levels"]'));
           if(initialProgress!==await progress())throw Error('Replay altered local progress '+id);
@@ -214,7 +215,8 @@ async page => {
       });
       if(!sluice.opened || sluice.next<=sluice.current)throw Error('Failed to operate live sluice '+device);
       await press(tab.locator('[data-action="pause"]'));
-      const checkpoint=await tab.evaluate(()=>JSON.parse(localStorage.getItem('emerald-hollows.save.v2')).data.suspended);
+      const checkpointHash=await tab.evaluate(()=>window.hydroQA.scene.bridge.simulation().exportReplay().expectedHash);
+      await tab.waitForFunction(expected=>JSON.parse(localStorage.getItem('emerald-hollows.save.v2')).data.suspended?.expectedHash===expected,checkpointHash);
       await tab.reload();await ready.waitFor();
       await tab.evaluate(async()=>{
         const sceneUrl=performance.getEntriesByType('resource').find(item=>item.name.includes('/src/scene.ts')).name;
@@ -229,7 +231,7 @@ async page => {
         const sim=window.hydroResume;
         return {hash:sim.exportReplay().expectedHash,hydrology:sim.state.hydrology};
       });
-      if(verified.hash!==checkpoint.expectedHash||!verified.hydrology.opened||verified.hydrology.nextDrainTick!==sluice.next)throw Error('Lost sluice checkpoint after reload');
+      if(verified.hash!==checkpointHash||!verified.hydrology.opened||verified.hydrology.nextDrainTick!==sluice.next)throw Error('Lost sluice checkpoint after reload');
       await press(tab.getByRole('dialog').locator('[data-action="levels"]'));
       if(errors.length)throw Error(errors.join('\n'));
       reports.push({device,language,viewport,chapter,unlockChecked:true,progressPreserved:true,results,captures,liveSluice:sluice,restoredCheckpoint:verified.hash,errors});

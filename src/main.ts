@@ -176,8 +176,21 @@ function render():void{
     if(screen==='dead')overlay=modal('DER BERG HAT ZEIT','Noch ein Versuch',`<p>${s.deathReason}</p>${guideMessage(l.hint,true)}`,button('restart','Erneut versuchen','primary')+button('practice-restart','Ohne Zeitlimit üben','secondary')+button('levels','Höhlenübersicht','text-button'));
     if(screen==='won'){
       const allDone=Object.keys(save.timed).length===LEVELS.length;
-      const ending=index===LEVELS.length-1;
-      overlay=modal(replay?'LÖSUNG ERFOLGREICH ABGESPIELT':ending?'ZURÜCK ANS LICHT':'HÖHLE GESCHAFFT',ending?'Das Herz der Mine':'Ein Stück tiefer',`<p>${ending?'Du hast den letzten Ausgang erreicht. Die alte Mine gibt ihre Schätze nur den Aufmerksamen preis.':'Der Weg ist frei. Die nächste Höhle wartet.'}</p><div class="result"><span><strong>${scoreBreakdown(l,s).total}</strong> Punkte</span><span><strong>${(s.tick/10).toFixed(1)} s</strong> ${replay?'Lösungsdauer':s.practice?'Übungszeit':'Spielzeit'}</span></div><p class="score-breakdown"><span>Kristallpunkte:</span> ${s.points} · <span>Gegnerbonus:</span> ${scoreBreakdown(l,s).enemyPoints}</p><p class="muted">${replay?'Dieser Durchlauf zählt nicht als eigener Erfolg.':s.practice?'Übungserfolg gespeichert. Zeitrekorde bleiben unverändert.':allDone?'Alle Höhlen im Normalspiel geschafft!':`${Object.keys(save.timed).length} von ${LEVELS.length} Höhlen im Normalspiel geschafft.`}</p>`,(!ending?button('next','Nächste Höhle →','primary'):'')+button('levels','Höhlenübersicht',ending?'primary':'secondary')+button('export','Replay speichern','text-button')+(ending?button('credits','Credits','text-button'):''));
+      const next=nextLevel(l.id);
+      const ending=next===undefined;
+      const canAdvance=!ending&&unlocked().has(next);
+      const title=ending?'Das Herz der Mine':canAdvance?'Ein Stück tiefer':'Jetzt bist du dran';
+      const message=ending?'Du hast den letzten Ausgang erreicht. Die alte Mine gibt ihre Schätze nur den Aufmerksamen preis.':
+        canAdvance?'Der Weg ist frei. Die nächste Höhle wartet.':'Schließe diese Höhle selbst ab, um die nächste freizuschalten.';
+      const primary=ending?'':canAdvance?button('next','Nächste Höhle →','primary'):
+        button('level','Selbst spielen','primary',`data-level="${index}"`);
+      const score=scoreBreakdown(l,s);
+      overlay=modal(replay?'LÖSUNG ERFOLGREICH ABGESPIELT':ending?'ZURÜCK ANS LICHT':'HÖHLE GESCHAFFT',title,
+        `<p>${message}</p><div class="result"><span><strong>${score.total}</strong> Punkte</span><span><strong>${(s.tick/10).toFixed(1)} s</strong> ${replay?'Lösungsdauer':s.practice?'Übungszeit':'Spielzeit'}</span></div>`+
+        `<p class="score-breakdown"><span>Kristallpunkte:</span> ${s.points} · <span>Gegnerbonus:</span> ${score.enemyPoints}</p>`+
+        `<p class="muted">${replay?'Dieser Durchlauf zählt nicht als eigener Erfolg.':s.practice?'Übungserfolg gespeichert. Zeitrekorde bleiben unverändert.':allDone?'Alle Höhlen im Normalspiel geschafft!':`${Object.keys(save.timed).length} von ${LEVELS.length} Höhlen im Normalspiel geschafft.`}</p>`,
+        primary+button('levels','Höhlenübersicht',ending?'primary':'secondary')+button('export','Replay speichern','text-button')+(ending?button('credits','Credits','text-button'):'')
+      );
     }
     if(screen==='error')overlay=modal('PRÜFUNG','Durchlauf abgebrochen','<p>Die Wiedergabe stimmt nicht mit dem gespeicherten Ergebnis überein.</p>',button('levels','Höhlenübersicht','primary'));
     ui.innerHTML=hud()+overlay;
