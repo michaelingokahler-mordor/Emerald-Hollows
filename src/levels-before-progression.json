@@ -1,0 +1,6082 @@
+[
+  {
+    "id": "51",
+    "name": "Der Säureschlund",
+    "subtitle": "Zwei Steine, zwei Aufgaben",
+    "hint": "Schieb den ersten Stein über die Säure. Beim zweiten liegt ein Diamant auf. Hole ihn von der rechten Seitenstufe aus, bevor du den Stein vom Ausgang schiebst. Die drei Smaragde im unteren Gang kannst du zuerst oder auf dem Rückweg nehmen.",
+    "english": {
+      "name": "The Acid Maw",
+      "subtitle": "Two stones, two jobs",
+      "hint": "Push the first rock over acid. The second supports a diamond. Take it from the side ledge on the right before pushing the rock off the exit. Visit the three emeralds below first or on your way back."
+    },
+    "width": 17,
+    "height": 11,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "X###############X",
+      "X###############X",
+      "X######.......##X",
+      "X######.#####.##X",
+      "X######.##.D..##X",
+      "X######.## R!###X",
+      "X#P R ..###E####X",
+      "X####!.#########X",
+      "X#####.M.MM#####X",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 300,
+    "parTicks": 66,
+    "rulesVersion": "emerald-hollows/8",
+    "difficulty": 1,
+    "route": "walk 3 7; move right; wait 1; walk 12 5; snap left; harvest 6 9 5 1; walk 10 6; move right; walk 11 7",
+    "solution": "Schieb den ersten Stein über die Säure. Beim zweiten liegt ein Diamant auf. Hole ihn von der rechten Seitenstufe aus, bevor du den Stein vom Ausgang schiebst. Die drei Smaragde im unteren Gang kannst du zuerst oder auf dem Rückweg nehmen."
+  },
+  {
+    "id": "52",
+    "name": "Unter der Wasserlinie",
+    "subtitle": "Der Stein bestimmt den Rückweg",
+    "hint": "S öffnet die Falltür direkt unter dem Stein. Schieb ihn vorher vom trockenen Steg in einen Seitenschacht. Seine Landestelle sperrt den dortigen Zugang. Hole beide Uferfunde und untersuche den freien Schacht. Der äußere Treppenschacht führt zum unteren Rückstollen.",
+    "english": {
+      "name": "Below the Waterline",
+      "subtitle": "One rock chooses the return route",
+      "hint": "S opens the trapdoor beneath the rock. First use the dry walkway to push it into either side shaft. It blocks that entrance where it lands. Collect both bank emeralds and explore the free shaft. Take the outer stairs to the return tunnel beneath the drains."
+    },
+    "width": 21,
+    "height": 17,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXX",
+      "X###................X",
+      "X###.#########.####.X",
+      "X#MP.    R    . M##.X",
+      "X####~#######~#####.X",
+      "X####~:::::::~#####.X",
+      "X####~:::::::~#####.X",
+      "X####~:::::::~#####.X",
+      "X#~R~~:::::::~..M##.X",
+      "X#!.##:::::::##.###.X",
+      "X##D##:::::::#M..M#.X",
+      "X#####:::::::######.X",
+      "X##.         E#####.X",
+      "X##.###############.X",
+      "X##.................X",
+      "X###################X",
+      "XXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "timeSeconds": 600,
+    "parTicks": 124,
+    "rulesVersion": "emerald-hollows/8",
+    "difficulty": 2,
+    "route": "walk 10 3; move left; move left; move left; move left; walk 9 3; use up; walk 2 3; walk 16 3; harvest 14 8 4 3; walk 13 12",
+    "solution": "S öffnet die Falltür direkt unter dem Stein. Schieb ihn vorher vom trockenen Steg in einen Seitenschacht. Seine Landestelle sperrt den dortigen Zugang. Hole beide Uferfunde und untersuche den freien Schacht. Der äußere Treppenschacht führt zum unteren Rückstollen.",
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "floor0",
+          "label": "S",
+          "x": 6,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor1",
+          "label": "S",
+          "x": 7,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor2",
+          "label": "S",
+          "x": 8,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor3",
+          "label": "S",
+          "x": 9,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor4",
+          "label": "S",
+          "x": 10,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor5",
+          "label": "S",
+          "x": 11,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "floor6",
+          "label": "S",
+          "x": 12,
+          "y": 4,
+          "open": false
+        }
+      ],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "sluice",
+          "label": "S",
+          "x": 9,
+          "y": 2,
+          "gates": [
+            "floor0",
+            "floor1",
+            "floor2",
+            "floor3",
+            "floor4",
+            "floor5",
+            "floor6"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "hydrology": {
+      "sluice": "sluice"
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 3,
+          "y": 3
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 14,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 3
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 14,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 3
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 14,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "name": "Wenn der Sand nachgibt",
+    "subtitle": "Zwei Sanduhren über einem Quergang",
+    "hint": "Unter beiden Sandstreifen liegt der einzige Quergang. Grabe seitlich eine Fangbucht unter der Kreuzung, bevor du den jeweiligen Fels hineinschiebst. Jeder Sandabschnitt hält den Fels fünf Takte. Folge früh dem Quergang oder arbeite zuerst oben und kreuze nach dem Aufprall. Unter beiden Fangbuchten liegt eine weitere Ader. Öffne ihre Klappen W und O in den jeweiligen Hochadern. Schieb gelandete Steine von außen in die Seitennischen.",
+    "english": {
+      "name": "When the Sand Gives Way",
+      "subtitle": "Two sand clocks over one crossing",
+      "hint": "The only crosscut passes under both sand shafts. Dig a catch bay from the side beneath each crossing before pushing its rock in. Each square of sand holds it for five ticks. Cross early or mine the upper seam first and cross after impact. Another seam lies under each bay. Open latches W and O in the corresponding upper seams. Push the landed rocks into the side recesses from the outer banks."
+    },
+    "width": 21,
+    "height": 14,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXX",
+      "X###################X",
+      "X###D.M.############X",
+      "X######.######.M..D#X",
+      "X## .  R:#####.#####X",
+      "X###.###:####:R   ##X",
+      "X###.###:####:###.##X",
+      "X###.###:####:###.##X",
+      "X###P### #### ###.##X",
+      "X##E     .       .##X",
+      "X###### . ## . #####X",
+      "X#######.####.######X",
+      "X#####D#.####.#.D###X",
+      "XXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 14,
+    "timeSeconds": 600,
+    "parTicks": 138,
+    "rulesVersion": "emerald-hollows/8",
+    "difficulty": 2,
+    "route": "walk 7 10; snap right; walk 6 4; move right; walk 10 9; walk 14 10; snap left; walk 15 5; move left; walk 16 3; use up; harvest 14 3 5 1; walk 14 9; until 13 10 rock; walk 14 10; move left; harvest 13 12 4 1; walk 5 2; use up; harvest 4 2 4 1; walk 7 10; move right; harvest 6 12 3 1; walk 3 9",
+    "solution": "Unter beiden Sandstreifen liegt der einzige Quergang. Grabe seitlich eine Fangbucht unter der Kreuzung, bevor du den jeweiligen Fels hineinschiebst. Jeder Sandabschnitt hält den Fels fünf Takte. Folge früh dem Quergang oder arbeite zuerst oben und kreuze nach dem Aufprall. Unter beiden Fangbuchten liegt eine weitere Ader. Öffne ihre Klappen W und O in den jeweiligen Hochadern. Schieb gelandete Steine von außen in die Seitennischen.",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "westSeam",
+          "label": "W",
+          "x": 7,
+          "y": 12,
+          "open": false
+        },
+        {
+          "id": "eastSeam",
+          "label": "O",
+          "x": 14,
+          "y": 12,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "westLatch",
+          "label": "W",
+          "x": 5,
+          "y": 1,
+          "gates": [
+            "westSeam"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "eastLatch",
+          "label": "O",
+          "x": 16,
+          "y": 2,
+          "gates": [
+            "eastSeam"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 4
+        },
+        "room": {
+          "x": 4,
+          "y": 3,
+          "width": 8,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 15,
+          "y": 5
+        },
+        "room": {
+          "x": 10,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "name": "Zwei Wege zur Ausbeute",
+    "subtitle": "Ein Amboss für zwei Erzladungen",
+    "hint": "Schiebe den einzigen Stützstein vom Steg in den westlichen oder östlichen Sandschacht. S senkt den Westsee und löst seine Ladung. L löst den Ostdiamanten. Nur über dem Stützstein rollt Erz seitlich ins Fangfach. F öffnet die Fächer und spült die senkrechten Schächte aus. Im Westen liegen zwei Reserven. Im Osten stützt der vordere Smaragd den Fels vor der hinteren Ader. Hacke seine Erdscholle von der Seite weg und fange ihn, bevor der Fels nachkommt. Kehre auf die obere Strecke zurück und baue die hintere Ader über der Säure ab.",
+    "english": {
+      "name": "Two Ways to Make Quota",
+      "subtitle": "One anvil for two ore loads",
+      "hint": "Push the single support stone from the walkway into the western or eastern sand shaft. S drains the western lake and releases its load. L releases the eastern diamond. Ore rolls sideways into a catch only above the support. F opens the catches and flushes the shafts. Two reserves lie beneath the western bank. In the east the near emerald supports a rock that blocks the far seam. Cut its earth shelf from the side and catch it before the rock follows. Return to the upper heading and mine the far seam above acid."
+    },
+    "width": 34,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X..................##############X",
+      "X.#.#.############.##############X",
+      "X.#. .     .R     . .E###########X",
+      "X.#~###:###.####:###.############X",
+      "X.#~### ###P#### ###.############X",
+      "X.#~M## D######D ###.....#####M##X",
+      "X.#~### ######## ###.###. R....##X",
+      "X##~###  ######  ###.###.#M###!##X",
+      "X##~### R######R ###.###. .######X",
+      "X##~## ########## ##.#####!######X",
+      "X##~##  ########  ##.############X",
+      "X##..# ########## .#.############X",
+      "X##~###!########!.  #############X",
+      "X#...M###########!###############X",
+      "X################################X",
+      "X################################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "timeSeconds": 600,
+    "parTicks": 130,
+    "rulesVersion": "emerald-hollows/8",
+    "difficulty": 3,
+    "route": "walk 13 3; move left; move left; move left; move left; move left; walk 1 7; use right; walk 3 3; clear 3 6; harvest 4 6 1 1; clear 3 10; walk 3 10; use right; clear 3 13; harvest 5 14 1 1; walk 5 12; snap right; walk 21 3",
+    "solution": "Schiebe den einzigen Stützstein vom Steg in den westlichen oder östlichen Sandschacht. S senkt den Westsee und löst seine Ladung. L löst den Ostdiamanten. Nur über dem Stützstein rollt Erz seitlich ins Fangfach. F öffnet die Fächer und spült die senkrechten Schächte aus. Im Westen liegen zwei Reserven. Im Osten stützt der vordere Smaragd den Fels vor der hinteren Ader. Hacke seine Erdscholle von der Seite weg und fange ihn, bevor der Fels nachkommt. Kehre auf die obere Strecke zurück und baue die hintere Ader über der Säure ab.",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "westFeed",
+          "label": "S",
+          "x": 8,
+          "y": 7,
+          "open": false
+        },
+        {
+          "id": "eastFeed",
+          "label": "L",
+          "x": 15,
+          "y": 7,
+          "open": false
+        },
+        {
+          "id": "westScreen",
+          "label": "F",
+          "x": 7,
+          "y": 10,
+          "open": true
+        },
+        {
+          "id": "eastScreen",
+          "label": "F",
+          "x": 16,
+          "y": 10,
+          "open": true
+        },
+        {
+          "id": "westFloor",
+          "label": "F",
+          "x": 7,
+          "y": 12,
+          "open": false
+        },
+        {
+          "id": "eastFloor",
+          "label": "F",
+          "x": 16,
+          "y": 12,
+          "open": false
+        },
+        {
+          "id": "westHatch",
+          "label": "F",
+          "x": 5,
+          "y": 12,
+          "open": false
+        },
+        {
+          "id": "eastHatch",
+          "label": "F",
+          "x": 19,
+          "y": 12,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "load",
+          "label": "L",
+          "x": 19,
+          "y": 5,
+          "gates": [
+            "eastFeed"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "flush",
+          "label": "F",
+          "x": 19,
+          "y": 10,
+          "gates": [
+            "westFloor",
+            "eastFloor",
+            "westHatch",
+            "eastHatch",
+            "westScreen",
+            "eastScreen"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "westFlush",
+          "label": "F",
+          "x": 4,
+          "y": 10,
+          "gates": [
+            "westFloor",
+            "eastFloor",
+            "westHatch",
+            "eastHatch",
+            "westScreen",
+            "eastScreen"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "lake",
+          "label": "S",
+          "x": 2,
+          "y": 7,
+          "gates": [
+            "westFeed"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "hydrology": {
+      "sluice": "lake"
+    }
+  },
+  {
+    "id": "55",
+    "name": "Die Handsortierung",
+    "subtitle": "Zwei Ladungen, ein Fangboden",
+    "hint": "Welches Fangfenster ist frei, wenn K die Ladung schickt? Beobachte, was hinter den Kristallen nachrutscht.",
+    "solution": "Schließe F, bevor K die untere Ladung vor das rechte Fenster schickt. Hinter den Steinen kommt Geröll. Stelle K zurück und schiebe es von links bis in den Sand oder öffne F zum Ablassen. Halte den Stand vor Z frei. W: verschließe die linke Wassertasche. O: grabe den Erdfuß unter dem Amboss seitlich frei und schiebe ihn in den gefluteten Sitz. Beide Adern brauchen ihren Hebel. Der erste öffnet die Hochbrücke zum anderen Bedienstand, der zweite schließt sie. Der mittlere Amboss rollt zuerst nach links: Schiebe den losen Fels in die blinde Wassertasche. Z gibt die Diamanten frei und wechselt das Entnahmefenster. Öffne K erneut und räume beide Diamanten vom unteren Westzugang aus ab.",
+    "english": {
+      "name": "Hand Sorting",
+      "subtitle": "Two loads, one catch floor",
+      "hint": "Which catch window is clear when K releases the load? Watch what follows the gems."
+    },
+    "width": 22,
+    "height": 30,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "X#.......#.......####X",
+      "X#.#############.####X",
+      "X#.##D#######D#R.####X",
+      "X#.############..####X",
+      "X#.#   #####  # .####X",
+      "X# R~R  ###  ~   ####X",
+      "X#.###R  #  R###.####X",
+      "X#.####R   R####.####X",
+      "X#.#####R R#####.####X",
+      "X#.###### ######.####X",
+      "X#.###### ######.####X",
+      "X#.###### ######.####X",
+      "X#.#############.####X",
+      "X#.######  #####.####X",
+      "X#.#####   #####.####X",
+      "X#.### R~R #####.####X",
+      "X#.###.### #####.####X",
+      "X#.###.###R#####.####X",
+      "X#.....###D#####.####X",
+      "X#####.###M####..####X",
+      "X#####....#####.#####X",
+      "X#####.###~####.#####X",
+      "X#####.##  #   .#####X",
+      "X#####.#####:##.#####X",
+      "X#####.##.!#!##.#####X",
+      "X#####.##.#####.#####X",
+      "X####E.......P...####X",
+      "X####################X",
+      "XXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 10,
+    "route": "walk 14 27; use up; walk 15 23; use right; walk 11 23; until 10 23 emerald; snap left; until 10 23 diamond; snap left; walk 15 23; use right; walk 9 23; move right; move right; walk 6 16; move right; walk 2 6; move right; use up; walk 16 4; snap left; walk 16 6; wait 1; move left; move left; walk 16 6; use right; walk 9 23; use left; walk 15 23; use right; walk 9 23; until 10 23 diamond; snap right; until 10 23 diamond; snap right; walk 5 27",
+    "timeSeconds": 600,
+    "parTicks": 184,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/8",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "westFeed",
+          "label": "W",
+          "x": 5,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "eastFeed",
+          "label": "O",
+          "x": 13,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "bridge",
+          "label": "W/O",
+          "x": 9,
+          "y": 1,
+          "open": false
+        },
+        {
+          "id": "feed",
+          "label": "Z",
+          "x": 9,
+          "y": 13,
+          "open": false
+        },
+        {
+          "id": "east",
+          "label": "Z",
+          "x": 11,
+          "y": 23,
+          "open": true
+        },
+        {
+          "id": "westLower",
+          "label": "Z",
+          "x": 9,
+          "y": 24,
+          "open": false
+        },
+        {
+          "id": "floor",
+          "label": "F",
+          "x": 10,
+          "y": 24,
+          "open": true
+        },
+        {
+          "id": "lower",
+          "label": "K",
+          "x": 10,
+          "y": 21,
+          "open": false
+        },
+        {
+          "id": "westDoor",
+          "label": "K",
+          "x": 9,
+          "y": 22,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "W",
+          "label": "W",
+          "x": 3,
+          "y": 5,
+          "gates": [
+            "westFeed",
+            "bridge"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "O",
+          "label": "O",
+          "x": 17,
+          "y": 6,
+          "gates": [
+            "eastFeed",
+            "bridge"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "Z",
+          "label": "Z",
+          "x": 8,
+          "y": 23,
+          "gates": [
+            "feed",
+            "east",
+            "westLower"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "F",
+          "label": "F",
+          "x": 14,
+          "y": 26,
+          "gates": [
+            "floor"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "x": 16,
+          "y": 23,
+          "gates": [
+            "lower",
+            "westDoor"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 3,
+          "y": 6
+        },
+        "room": {
+          "x": 1,
+          "y": 1,
+          "width": 12,
+          "height": 13
+        }
+      },
+      {
+        "at": {
+          "x": 16,
+          "y": 6
+        },
+        "room": {
+          "x": 8,
+          "y": 1,
+          "width": 11,
+          "height": 13
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 23
+        },
+        "room": {
+          "x": 5,
+          "y": 11,
+          "width": 13,
+          "height": 15
+        }
+      }
+    ],
+    "followUpHint": {
+      "de": "W liegt links über der Wassertasche. O liegt rechts am Amboss mit dem Erdfuß. Schau nach dem ersten Hebel zur Hochbrücke. Wo kannst du das Geröll abstellen, damit Z erreichbar bleibt?",
+      "en": "W is on the left above the water pocket. O is on the right beside the earth-supported anvil. Check the high bridge after the first switch. Where can you park the rubble to keep Z accessible?"
+    }
+  },
+  {
+    "id": "56",
+    "name": "Die Wache am anderen Ufer",
+    "subtitle": "Zwei Arme für eine Wache",
+    "hint": "Öffne unter der westlichen Luke die Erdtür zum Seitenarm. Schließe H über dem Arm. Sobald die Wache hineingelaufen ist, schließe G hinter ihr. S legt den Weg zur Erzbank frei. Bei offenem G grabe bis in die Südnische. N öffnet den Hauptgang und schließt den Rückweg hinter dir. Nach einer Westpassage kommst du zum Stein unter dem östlichen Gleisende. Der zweite sitzt über der Erdstütze in der Nordnische. Dort kannst du die Wache nach Osten passieren lassen. Öffne N auf dem Heimweg.",
+    "solution": "Öffne unter der westlichen Luke die Erdtür zum Seitenarm. Schließe H über dem Arm. Sobald die Wache hineingelaufen ist, schließe G hinter ihr. S legt den Weg zur Erzbank frei. Bei offenem G grabe bis in die Südnische. N öffnet den Hauptgang und schließt den Rückweg hinter dir. Nach einer Westpassage kommst du zum Stein unter dem östlichen Gleisende. Der zweite sitzt über der Erdstütze in der Nordnische. Dort kannst du die Wache nach Osten passieren lassen. Öffne N auf dem Heimweg.",
+    "english": {
+      "name": "The Guard on the Far Bank",
+      "subtitle": "One guard, two arms",
+      "hint": "Dig the earth below the western hatch to admit the guard. Close H above the arm. Once the guard enters it, close G behind it. S drains the crossing to the ore bank. With G open, dig into the south refuge. N opens the main crossing and shuts the retreat behind you. Let the guard pass west to reach the gem below the far end of the track. The second rests above the earth in the north refuge. You can let the guard pass east there. Reopen N on the way home."
+    },
+    "width": 26,
+    "height": 14,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X########################X",
+      "X####E###################X",
+      "X.....P......####D#######X",
+      "X.######.########.#######X",
+      "X.###############.#######X",
+      "X.#     .#   <~#       ##X",
+      "X.########...#########D##X",
+      "X.#######################X",
+      "X.........~##############X",
+      "X########################X",
+      "X########################X",
+      "X########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "route": "walk 8 5; snap down; walk 8 4; use right; walk 6 3; until 5 6 beetle; use down; walk 11 3; use down; clear 10 9; walk 22 6; snap down; walk 17 5; snap up; snap up; walk 5 2",
+    "timeSeconds": 600,
+    "parTicks": 120,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/8",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "west",
+          "label": "G",
+          "x": 9,
+          "y": 6,
+          "open": true
+        },
+        {
+          "id": "cap",
+          "label": "H",
+          "x": 8,
+          "y": 5,
+          "open": true
+        },
+        {
+          "id": "shelter",
+          "label": "N",
+          "x": 10,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "transit",
+          "label": "G/N",
+          "x": 15,
+          "y": 6,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "G",
+          "label": "G",
+          "x": 6,
+          "y": 4,
+          "gates": [
+            "west",
+            "transit"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "H",
+          "label": "H",
+          "x": 9,
+          "y": 4,
+          "gates": [
+            "cap"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "x": 12,
+          "y": 8,
+          "gates": [
+            "shelter",
+            "transit"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "x": 11,
+          "y": 4,
+          "gates": [],
+          "dispensers": []
+        }
+      ]
+    },
+    "hydrology": {
+      "sluice": "S"
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 3
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 15,
+          "height": 7
+        }
+      },
+      {
+        "at": {
+          "x": 12,
+          "y": 7
+        },
+        "room": {
+          "x": 8,
+          "y": 3,
+          "width": 16,
+          "height": 7
+        }
+      },
+      {
+        "at": {
+          "x": 17,
+          "y": 5
+        },
+        "room": {
+          "x": 8,
+          "y": 3,
+          "width": 16,
+          "height": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "name": "Ein Stein zu früh",
+    "subtitle": "Zwei Schächte über einer Patrouille",
+    "hint": "Links steht der Fels direkt vor dem kurzen Sandschacht. Schließe erst F über der Säure. Rechts trägt Sand den Diamanten ohne Vorbereitung. Der Ersatzfels steht weiter zurück und sickert durch mehr Sand. Schiebe links, sobald der Käfer unter dem einzelnen Stahlblock nach Westen läuft. Schiebe rechts, wenn er den langen Auslass ostwärts passiert. Nach einem Fehlschuss kannst du über die obere Galerie die Gegenseite erreichen.",
+    "solution": "Links steht der Fels direkt vor dem kurzen Sandschacht. Schließe erst F über der Säure. Rechts trägt Sand den Diamanten ohne Vorbereitung. Der Ersatzfels steht weiter zurück und sickert durch mehr Sand. Schiebe links, sobald der Käfer unter dem einzelnen Stahlblock nach Westen läuft. Schiebe rechts, wenn er den langen Auslass ostwärts passiert. Nach einem Fehlschuss kannst du über die obere Galerie die Gegenseite erreichen.",
+    "english": {
+      "name": "One Rock Too Soon",
+      "subtitle": "Two chutes above one patrol",
+      "hint": "The left rock stands at the short chute. Close F over the acid first. On the right, sand catches the diamond without preparation. Its rock starts farther back and sinks through more sand. Push on the left as the beetle passes west under the single steel block. Push on the right as it passes east beneath the long chute. After a miss, the upper gallery leads to the opposite side."
+    },
+    "width": 25,
+    "height": 15,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X#######################X",
+      "X##...................##X",
+      "X##.####.########: R .##X",
+      "X##.####.########:###...X",
+      "X## P    R:######:###.#.X",
+      "X##.######:######:###.#.X",
+      "X#..######:####X#:#####.X",
+      "X#.###C               #.X",
+      "X#..######~######~#####.X",
+      "X##....... ###### ....#.X",
+      "X##..############:###...X",
+      "X##E.#####!##########.##X",
+      "X##...................##X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "route": "walk 7 10; use down; walk 8 5; until 16 8 crystal-crawler; until 15 8 crystal-crawler; move right; walk 9 10; until 10 10 diamond; snap right; walk 3 12",
+    "timeSeconds": 600,
+    "parTicks": 92,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/8",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "catch",
+          "label": "F",
+          "x": 10,
+          "y": 11,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 7,
+          "y": 11,
+          "gates": [
+            "catch"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 8,
+          "y": 5
+        },
+        "room": {
+          "x": 5,
+          "y": 4,
+          "width": 18,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 19,
+          "y": 3
+        },
+        "room": {
+          "x": 5,
+          "y": 2,
+          "width": 18,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "name": "Das verschüttete Portal",
+    "subtitle": "Zwei Schiebeseiten an einem Landepunkt.",
+    "hint": "Was landet auf A, wenn du den grünen Tragstein nimmst? Schau dir vor dem Abbau die Ankunft auf beiden Seiten an.",
+    "english": {
+      "name": "The Buried Portal",
+      "subtitle": "Two pushing faces at one landing.",
+      "hint": "What will land on A when you take the green support? Check both landing spots before digging."
+    },
+    "hydrology": {
+      "sluice": "S1"
+    },
+    "mechanisms": {
+      "levers": [
+        {
+          "id": "R1",
+          "label": "R1",
+          "x": 12,
+          "y": 5,
+          "gates": [
+            "EXIT"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S1",
+          "label": "S1",
+          "x": 27,
+          "y": 15,
+          "gates": [],
+          "dispensers": []
+        },
+        {
+          "id": "H1",
+          "label": "H1",
+          "x": 18,
+          "y": 5,
+          "gates": [
+            "BACK"
+          ],
+          "dispensers": []
+        }
+      ],
+      "gates": [
+        {
+          "id": "EXIT",
+          "label": "R1",
+          "x": 37,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "BACK",
+          "label": "H1",
+          "x": 13,
+          "y": 11,
+          "open": false
+        }
+      ],
+      "dispensers": []
+    },
+    "keyCarriers": [
+      {
+        "id": "BRANCH",
+        "seal": "sun",
+        "x": 25,
+        "y": 11,
+        "direction": "up"
+      }
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "CROWN",
+          "seal": "sun",
+          "x": 27,
+          "y": 8
+        },
+        {
+          "id": "SUMP",
+          "seal": "sun",
+          "x": 28,
+          "y": 10
+        }
+      ],
+      "portals": [
+        {
+          "id": "A1",
+          "pair": "A",
+          "x": 10,
+          "y": 8
+        },
+        {
+          "id": "A2",
+          "pair": "A",
+          "x": 22,
+          "y": 9
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 9,
+          "y": 6
+        },
+        "room": {
+          "x": 6,
+          "y": 3,
+          "width": 9,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 22,
+          "y": 3
+        },
+        "room": {
+          "x": 18,
+          "y": 1,
+          "width": 10,
+          "height": 7
+        }
+      },
+      {
+        "at": {
+          "x": 12,
+          "y": 3
+        },
+        "room": {
+          "x": 6,
+          "y": 2,
+          "width": 13,
+          "height": 6
+        }
+      }
+    ],
+    "quota": 14,
+    "parTicks": 160,
+    "route": "walk 9 8; move right; walk 24 9; strike BRANCH right; walk 24 11; snap right; key BRANCH; walk 27 7; walk 20 5; snap down; walk 22 3; snap left; until 21 3 diamond; snap left; until 21 5 rock; walk 22 5; move left; until 20 6 rock; walk 19 5; use left; walk 23 9; move left; walk 9 6; snap right; until 10 6 diamond; move right; walk 11 5; use right; until 10 8 rock; walk 11 8; move left; walk 33 9; walk 33 8; snap right; walk 38 9",
+    "width": 41,
+    "height": 21,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X####################D##################X",
+      "X####################R##################X",
+      "X######      R   ####M.....#############X",
+      "X######.##D###. #####:####.#############X",
+      "X###....##R ##    #D      . ############X",
+      "X###.####.M#### ####.######.############X",
+      "X##.......:################.############X",
+      "X## P         ###########R#.#####.D#####X",
+      "X##.##### ###.########   .        #  #E#X",
+      "X##.#########.##########. ##.####....###X",
+      "X##.####################. ##.#D#########X",
+      "X##.#########.##############..~~D....###X",
+      "X##...........##############.###M###.###X",
+      "X###########################.###.....###X",
+      "X###########################.### ###.###X",
+      "X###########################....!....###X",
+      "X##############################...######X",
+      "X#######################################X",
+      "X#######################################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "difficulty": 3,
+    "solution": "Der grüne Tragstein hält den Fels über A. Reise zuerst durch A und öffne mit dem Sonnenschlüssel des eingeklemmten Käfers den oberen Stollen. Räume dort die Felsgrube, bevor du den Tragstein der Krone abbaust, und schalte H1 von Osten. Im unteren Stollen liegen stattdessen eine geflutete Tasche und ein Zwillingsfund auf einer Erdstütze. Ein Sonnenschlüssel reicht für einen Stollen. Kehre zurück, löse den Tragstein und birg den nachrutschenden Diamanten. Betätige R1 in der frei werdenden Nische. Der untere Gang führt hinter den verschütteten Landepunkt. Fällt der Fels zu früh, schiebe im oberen Stollen den zweiten Fels über den Sumpf. Unter der freigewordenen Kurve erreichst du die andere Seite von H1.",
+    "rulesVersion": "emerald-hollows/8",
+    "timeSeconds": 600,
+    "followUpHint": {
+      "de": "A ist schon verschüttet? Schiebe den zweiten Fels im oberen Stollen über den Sumpf. Unter der freien Kurve kommst du an die Rückseite von H1.",
+      "en": "Is A already buried? Push the second rock over the sump in the upper gallery. Turn down at the cleared bend to reach the back of H1."
+    }
+  },
+  {
+    "id": "59",
+    "name": "Die letzte Erdstütze",
+    "subtitle": "Drei Pfeiler zwischen zwei Erzflözen.",
+    "mechanisms": {
+      "levers": [
+        {
+          "id": "O",
+          "label": "O",
+          "x": 21,
+          "y": 5,
+          "gates": [
+            "EAST"
+          ],
+          "dispensers": []
+        }
+      ],
+      "gates": [
+        {
+          "id": "EAST",
+          "label": "O",
+          "x": 20,
+          "y": 6,
+          "open": false
+        }
+      ],
+      "dispensers": []
+    },
+    "hint": "Alle neun Funde zählen. Durch das Wasser sinkt nur die Ladung. Der Boden zwischen den beiden Westadern schützt vor der gemeinsamen Säuretasche. Im Osten löst O auch den Deckfels. Halte den linken Säurerand geschlossen und bereite rechts einen trockenen Fang vor. Oder greife die Ladung direkt an der Klappe.",
+    "english": {
+      "name": "The Last Earth Pillar",
+      "subtitle": "Three pillars between two ore seams.",
+      "hint": "You need all nine gems. Ore sinks through the water but you cannot follow it. The ground between the western seams shields them from their shared acid pocket. O also releases the eastern roof rock. Keep the left acid lip sealed and prepare a dry catch on the right, or grab the ore right at the shutter."
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 8,
+          "y": 6
+        },
+        "room": {
+          "x": 5,
+          "y": 2,
+          "width": 9,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 21,
+          "y": 6
+        },
+        "room": {
+          "x": 17,
+          "y": 2,
+          "width": 8,
+          "height": 9
+        }
+      }
+    ],
+    "quota": 19,
+    "parTicks": 197,
+    "route": "walk 7 3; snap down; move down; snap down; move up; walk 6 9; snap right; walk 3 12; walk 24 12; walk 25 9; walk 25 2; walk 9 3; snap down; move down; snap down; move up; walk 10 9; snap left; walk 3 12; walk 24 12; walk 25 9; walk 25 6; walk 21 9; snap up; walk 25 9; walk 21 6; use up; walk 25 6; walk 25 9; walk 22 9; walk 22 8; snap left; harvest 19 7 4 3; walk 25 11",
+    "width": 29,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X###########################X",
+      "X############.............##X",
+      "X##.....#......#####R####.##X",
+      "X##.###D#D##########M####.##X",
+      "X##.###M#D##########D####.##X",
+      "X##.............#...#.....##X",
+      "X##.###~#~##########~####.##X",
+      "X##.##! ! .########! ..##.##X",
+      "X##P...M.M......#...D.....##X",
+      "X##.##############.#####..##X",
+      "X##.##############.#####.E##X",
+      "X##.......................##X",
+      "X###########################X",
+      "X###########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "difficulty": 3,
+    "solution": "Alle neun Funde zählen. Durch das Wasser sinkt nur die Ladung. Der Boden zwischen den beiden Westadern schützt vor der gemeinsamen Säuretasche. Im Osten löst O auch den Deckfels. Halte den linken Säurerand geschlossen und bereite rechts einen trockenen Fang vor. Oder greife die Ladung direkt an der Klappe.",
+    "rulesVersion": "emerald-hollows/8",
+    "timeSeconds": 600
+  },
+  {
+    "id": "60",
+    "name": "Der Pfropfen",
+    "subtitle": "Ein Fels für beide Erzlieferungen.",
+    "hint": "Ein Pfropfen für zwei Säurelippen. Q löst die erste Ladung. Nach ihrer Bergung senkt U den Sortierstein. Jetzt kann der Pfropfen dessen Platz unter der Reserve V einnehmen. Unten rollt die Reserve über eine Stufe zum zweiten Fenster. S1 legt eine Abkürzung bei U2 und die Schiebeseite am Ausgang trocken. Wohin fällt der Pfropfen nach T1 und T2?",
+    "english": {
+      "name": "The Plug",
+      "subtitle": "One rock for both ore shipments.",
+      "hint": "One plug for two acid lips. Q releases the first load. After collection, U lowers the sizing stone. The plug can now take its place below reserve V. At the lower station the reserve rolls over a step to the second window. S1 drains a shortcut at U2 and the pushing side by the exit. Where will the plug land after T1 and T2?"
+    },
+    "mechanisms": {
+      "levers": [
+        {
+          "id": "Q1",
+          "label": "Q1",
+          "x": 7,
+          "y": 4,
+          "gates": [
+            "LOAD1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "V1",
+          "label": "V1",
+          "x": 18,
+          "y": 3,
+          "gates": [
+            "SEAM1",
+            "LIP1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "V2",
+          "label": "V2",
+          "x": 25,
+          "y": 13,
+          "gates": [
+            "SEAM2",
+            "LIP2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "U1",
+          "label": "U1",
+          "x": 14,
+          "y": 6,
+          "gates": [
+            "BED1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "U2",
+          "label": "U2",
+          "x": 21,
+          "y": 13,
+          "gates": [
+            "BED2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 4,
+          "y": 11,
+          "gates": [
+            "TRACK",
+            "LIP1",
+            "WEIGHT1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "Q2",
+          "label": "Q2",
+          "x": 10,
+          "y": 15,
+          "gates": [
+            "LOAD2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T2",
+          "label": "T2",
+          "x": 25,
+          "y": 15,
+          "gates": [
+            "OUT",
+            "RETURN",
+            "LIP2",
+            "WEIGHT2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S1",
+          "label": "S1",
+          "x": 2,
+          "y": 19,
+          "gates": [],
+          "dispensers": []
+        }
+      ],
+      "gates": [
+        {
+          "id": "WEIGHT1",
+          "label": "Q1",
+          "x": 11,
+          "y": 5,
+          "open": true
+        },
+        {
+          "id": "WEIGHT2",
+          "label": "Q2",
+          "x": 17,
+          "y": 14,
+          "open": true
+        },
+        {
+          "id": "BED1",
+          "label": "U1",
+          "x": 11,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "LIP1",
+          "label": "V1",
+          "x": 10,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "BED2",
+          "label": "U2",
+          "x": 17,
+          "y": 19,
+          "open": false
+        },
+        {
+          "id": "LIP2",
+          "label": "V2",
+          "x": 16,
+          "y": 18,
+          "open": true
+        },
+        {
+          "id": "SEAM1",
+          "label": "V1",
+          "x": 11,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "SEAM2",
+          "label": "V2",
+          "x": 19,
+          "y": 13,
+          "open": false
+        },
+        {
+          "id": "LOAD1",
+          "label": "Q1",
+          "x": 11,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "TRACK",
+          "label": "T1",
+          "x": 10,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "LOAD2",
+          "label": "Q2",
+          "x": 17,
+          "y": 15,
+          "open": false
+        },
+        {
+          "id": "OUT",
+          "label": "T2",
+          "x": 16,
+          "y": 19,
+          "open": false
+        },
+        {
+          "id": "RETURN",
+          "label": "T2",
+          "x": 16,
+          "y": 23,
+          "open": false
+        }
+      ],
+      "dispensers": []
+    },
+    "hydrology": {
+      "sluice": "S1"
+    },
+    "quota": 14,
+    "parTicks": 536,
+    "route": "walk 6 8; move right; move right; move right; walk 6 4; use right; walk 12 7; snap left; walk 14 7; use up; walk 9 8; move right; walk 17 3; use right; walk 12 7; snap left; snap left; walk 13 11; snap down; walk 14 11; snap down; walk 4 12; use up; walk 9 12; until 10 12 rock; move right; move right; move right; move right; move right; walk 14 18; until 15 18 rock; wait 1; move right; walk 9 15; use right; walk 18 16; snap left; walk 17 16; snap down; walk 21 14; use up; walk 15 18; move right; walk 24 13; use right; walk 18 16; snap left; walk 17 16; snap down; snap down; walk 24 15; use right; walk 3 19; use left; clear 19 23; walk 17 23; move left; wait 1; walk 14 23",
+    "lookouts": [
+      {
+        "at": {
+          "x": 24,
+          "y": 13
+        },
+        "room": {
+          "x": 15,
+          "y": 10,
+          "width": 12,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 4
+        },
+        "room": {
+          "x": 5,
+          "y": 1,
+          "width": 10,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 15
+        },
+        "room": {
+          "x": 8,
+          "y": 10,
+          "width": 13,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 14,
+          "y": 11
+        },
+        "room": {
+          "x": 8,
+          "y": 9,
+          "width": 11,
+          "height": 11
+        }
+      }
+    ],
+    "width": 29,
+    "height": 28,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##########D################X",
+      "X##.......#M#.....##########X",
+      "X##.#############.##########X",
+      "X##....####D#####.##########X",
+      "X##.#############.##########X",
+      "X##.#############.##########X",
+      "X##.######! .............###X",
+      "X##.P  R  #R#####..#####.###X",
+      "X##.#############.....##.###X",
+      "X##....... #.......X...#.###X",
+      "X##.######   ..####D##.#.###X",
+      "X##...       ..:###M##.#.###X",
+      "X##.###########:#D####.#.###X",
+      "X##.###########:### ...~.###X",
+      "X##.......#####:##  ####.###X",
+      "X##.#####.#####:#  R####.###X",
+      "X##.#####.##### ! R#.....###X",
+      "X##.#####       #R####.#####X",
+      "X##.##################.#####X",
+      "X##.############ #####.#####X",
+      "X##.############ #####.#####X",
+      "X##.############ #####.#####X",
+      "X##.##########E #  ~~  #####X",
+      "X##############!############X",
+      "X###########################X",
+      "X###########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "difficulty": 3,
+    "solution": "Ein Pfropfen für zwei Säurelippen. Q löst die erste Ladung. Nach ihrer Bergung senkt U den Sortierstein. Jetzt kann der Pfropfen dessen Platz unter der Reserve V einnehmen. Unten rollt die Reserve über eine Stufe zum zweiten Fenster. S1 legt eine Abkürzung bei U2 und die Schiebeseite am Ausgang trocken. Wohin fällt der Pfropfen nach T1 und T2?",
+    "rulesVersion": "emerald-hollows/8",
+    "timeSeconds": 600
+  },
+  {
+    "id": "61",
+    "width": 17,
+    "height": 12,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "X###############X",
+      "X###########MMM#X",
+      "X###########...#X",
+      "X##E.P.   .....#X",
+      "X##.####.#####.#X",
+      "X##.###W   ###.#X",
+      "X##.##########.#X",
+      "X##.########...#X",
+      "X##..........###X",
+      "X###############X",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 30,
+    "parTicks": 27,
+    "difficulty": 1,
+    "name": "Die dünne Naht",
+    "subtitle": "Ein Erdfeld unter dem Steg",
+    "hint": "Unter dem Steg läuft die Corruption durch einen schmalen Spalt. Lass die Scholle zwischen Spalt und Steg stehen, während du rechts oben die drei Smaragde holst. Bricht die Front durch, führt die Außentreppe rechts unten zum Ausgang zurück.",
+    "solution": "Unter dem Steg läuft die Corruption durch einen schmalen Spalt. Lass die Scholle zwischen Spalt und Steg stehen, während du rechts oben die drei Smaragde holst. Bricht die Front durch, führt die Außentreppe rechts unten zum Ausgang zurück.",
+    "english": {
+      "name": "The Thin Seam",
+      "subtitle": "One patch of earth beneath the bridge",
+      "hint": "Corruption is growing in the fissure under the bridge. Leave the patch between them intact while you collect the three emeralds above the right bank. If the front breaks through, take the outer stairs down on the right to get home."
+    },
+    "rulesVersion": "emerald-hollows/9",
+    "route": "walk 14 4; harvest 12 2 3 2; walk 3 4",
+    "lookouts": [
+      {
+        "at": {
+          "x": 5,
+          "y": 4
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 12,
+          "height": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "width": 15,
+    "height": 12,
+    "map": [
+      "XXXXXXXXXXXXXXX",
+      "X#############X",
+      "X#############X",
+      "X###.M...W####X",
+      "X###.#### ####X",
+      "X##P  R     E#X",
+      "X##.###### ###X",
+      "X##.###### ###X",
+      "X##....... ###X",
+      "X#####.#######X",
+      "X###MM.#######X",
+      "XXXXXXXXXXXXXXX"
+    ],
+    "quota": 4,
+    "timeSeconds": 30,
+    "parTicks": 48,
+    "difficulty": 2,
+    "name": "Der Schlussstein",
+    "subtitle": "Ein Fels vor der Mündung",
+    "hint": "Schieb den Fels unter den Wurzelschacht. Ein Feld weiter rechts kreuzt dein Heimweg die Schiebebahn. Warte mit dem letzten Erdgriff am Kern, bis sein Diamant sichtbar ist. Oben liegt ein Smaragd auf dem Weg, zwei weitere in der unteren Tasche.",
+    "solution": "Schieb den Fels unter den Wurzelschacht. Ein Feld weiter rechts kreuzt dein Heimweg die Schiebebahn. Warte mit dem letzten Erdgriff am Kern, bis sein Diamant sichtbar ist. Oben liegt ein Smaragd auf dem Weg, zwei weitere in der unteren Tasche.",
+    "english": {
+      "name": "The Keystone",
+      "subtitle": "One rock at the mouth",
+      "hint": "Push the rock under the root shaft. Your way home crosses the runway one square farther right. Leave the last earth beside the core until you see its diamond. There is one emerald on the upper approach and two in the lower pocket."
+    },
+    "rulesVersion": "emerald-hollows/9",
+    "route": "walk 5 5; move right; move right; move right; walk 7 3; until 9 3 diamond; walk 8 3; snap right; walk 12 5"
+  },
+  {
+    "id": "63",
+    "width": 18,
+    "height": 14,
+    "map": [
+      "XXXXXXXXXXXXXXXXXX",
+      "X################X",
+      "X########D#######X",
+      "X################X",
+      "X######## ##P   #X",
+      "X########D##E.#.#X",
+      "X############M#.#X",
+      "X######## #####.#X",
+      "X######## #####.#X",
+      "X#########......#X",
+      "X######W  #######X",
+      "X########!#######X",
+      "X################X",
+      "XXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 30,
+    "parTicks": 71,
+    "difficulty": 2,
+    "name": "Über dem Säurespiegel",
+    "subtitle": "Zwei Ladungen und eine Wurzelspitze",
+    "hint": "Lass K geschlossen, bis die Wurzel unter der Klappe versteinert. Öffne K und löse mit A die erste Ladung. Die Bergungsluke erreichst du rechts herum. B hält einen zweiten Diamanten zurück. Ging A in der Säure verloren, schließe K, solange die Spitze noch in den Schacht wächst.",
+    "solution": "Lass K geschlossen, bis die Wurzel unter der Klappe versteinert. Öffne K und löse mit A die erste Ladung. Die Bergungsluke erreichst du rechts herum. B hält einen zweiten Diamanten zurück. Ging A in der Säure verloren, schließe K, solange die Spitze noch in den Schacht wächst.",
+    "english": {
+      "name": "Above the Acid Line",
+      "subtitle": "Two loads and a root tip",
+      "hint": "Keep K closed until the root hardens under the shutter. Open K and release the first load with A. Follow the right-hand passage to the recovery window. B holds a second diamond. If the first falls into acid, close K again while the tip is still growing into the shaft."
+    },
+    "rulesVersion": "emerald-hollows/9",
+    "route": "walk 13 6; until 7 10 diamond; walk 12 4; use up; walk 13 4; use up; walk 10 9; snap left; walk 12 5",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "reserve",
+          "label": "B",
+          "x": 9,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "firstLoad",
+          "label": "A",
+          "x": 9,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "cap",
+          "label": "K",
+          "x": 9,
+          "y": 9,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "reserveLever",
+          "label": "B",
+          "x": 14,
+          "y": 3,
+          "gates": [
+            "reserve"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 6,
+            "y": 1,
+            "width": 11,
+            "height": 12
+          }
+        },
+        {
+          "id": "firstLever",
+          "label": "A",
+          "x": 13,
+          "y": 3,
+          "gates": [
+            "firstLoad"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 6,
+            "y": 1,
+            "width": 11,
+            "height": 12
+          }
+        },
+        {
+          "id": "capLever",
+          "label": "K",
+          "x": 12,
+          "y": 3,
+          "gates": [
+            "cap"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 6,
+            "y": 1,
+            "width": 11,
+            "height": 12
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "64",
+    "width": 26,
+    "height": 17,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##############M.......##X",
+      "X###############E#####.##X",
+      "X########...............#X",
+      "X##########.#.#########.#X",
+      "X##########.#.#########.#X",
+      "X#MMM##.... #.######R##.#X",
+      "X###M##.#####.###DRDD##.#X",
+      "X###....### # .......##.#X",
+      "X###.#####WR######!#!M..#X",
+      "X#MM.######R###########.#X",
+      "X###M######.............#X",
+      "X#####P.....#############X",
+      "X########################X",
+      "X########################X",
+      "X########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 8,
+    "timeSeconds": 30,
+    "parTicks": 104,
+    "difficulty": 3,
+    "name": "Eine Ader bleibt offen",
+    "subtitle": "Zwei Tore vor getrennten Abbaugebieten",
+    "hint": "Y hält den Westzulauf anfangs geschlossen. So bleiben die verstreuten Smaragde im Westen frei. Für die Diamanten im Osten kannst du Y vor dem Abbau umlegen. Tritt unter den beiden Felsen sofort nach rechts aus der Falllinie.",
+    "solution": "Y hält den Westzulauf anfangs geschlossen. So bleiben die verstreuten Smaragde im Westen frei. Für die Diamanten im Osten kannst du Y vor dem Abbau umlegen. Tritt unter den beiden Felsen sofort nach rechts aus der Falllinie.",
+    "english": {
+      "name": "One Vein Stays Open",
+      "subtitle": "Two gates, two mining claims",
+      "hint": "Y starts with the west feed closed, keeping the scattered western emeralds clear. For the eastern diamonds, switch Y before digging. Step right immediately to get out from under the two rocks."
+    },
+    "rulesVersion": "emerald-hollows/9",
+    "route": "walk 11 12; move up; move right; walk 23 9; harvest 21 9 1 1; walk 22 1; harvest 15 1 1 1; walk 11 3; walk 11 6; quota 2 6 3 6; walk 16 2",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "westFeed",
+          "label": "Y",
+          "x": 11,
+          "y": 7,
+          "open": false
+        },
+        {
+          "id": "eastFeed",
+          "label": "Y",
+          "x": 12,
+          "y": 8,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "fork",
+          "label": "Y",
+          "x": 8,
+          "y": 11,
+          "gates": [
+            "westFeed",
+            "eastFeed"
+          ],
+          "dispensers": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "65",
+    "width": 21,
+    "height": 15,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXX",
+      "X###################X",
+      "X###              ##X",
+      "X### ############ ##X",
+      "X### ######R#..P. ##X",
+      "X### ####W....#E# ##X",
+      "X### ##### ###### ##X",
+      "X###     # #      ##X",
+      "X### ##### ###### ##X",
+      "X### #####D#.#### ##X",
+      "X### ..####..#### ##X",
+      "X###            r ##X",
+      "X##########MM#######X",
+      "X###################X",
+      "XXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "timeSeconds": 30,
+    "parTicks": 110,
+    "difficulty": 3,
+    "name": "Die Wache am Pfeiler",
+    "subtitle": "Eine Abzweigung in der Runde der Wache",
+    "hint": "Wo ist die Wache, wenn du die Bucht erreichst? Du kannst ihr bei intakter Scholle folgen. Oder schließe P, wenn sie draußen ist. Entferne die Scholle von der Nische aus und tritt zurück. Nach dem Versteinern kannst du P wieder öffnen.",
+    "solution": "Wo ist die Wache, wenn du die Bucht erreichst? Du kannst ihr bei intakter Scholle folgen. Oder schließe P, wenn sie draußen ist. Entferne die Scholle von der Nische aus und tritt zurück. Nach dem Versteinern kannst du P wieder öffnen.",
+    "english": {
+      "name": "The Pillar Watch",
+      "subtitle": "A junction on the guard’s beat",
+      "hint": "Where is the guard when you reach the bay? Follow it with the earth plug intact, or close P while it is outside. Dig out the plug from the niche and step back. Once the root hardens, you can reopen P."
+    },
+    "rulesVersion": "emerald-hollows/9",
+    "route": "walk 14 4; use down; walk 11 5; snap left; move right; walk 13 4; until 9 5 diamond; walk 14 4; use down; walk 12 9; walk 11 9; snap left; harvest 11 12 2 1; walk 15 5",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "westDoor",
+          "label": "P",
+          "x": 9,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "eastDoor",
+          "label": "P",
+          "x": 11,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "bayDoor",
+          "label": "P",
+          "x": 11,
+          "y": 9,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "watch",
+          "label": "P",
+          "x": 14,
+          "y": 5,
+          "gates": [
+            "westDoor",
+            "eastDoor",
+            "bayDoor"
+          ],
+          "dispensers": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "66",
+    "name": "Unter dem Wurzelwehr",
+    "subtitle": "Zwei Abstiege zum versunkenen Diamanten.",
+    "hint": "Lass das Wasser stehen, während du die oberen Smaragde holst. Sobald der Kern versteinert ist, legt S das Becken für den direkten Abstieg trocken. Wenn du gleich pumpst, kannst du mit G zuerst das Wehr schließen. Dann bleibt das Erz geschützt, aber die nahe Treppe ist ebenfalls zu. Am Gegenhang kannst du auch ohne Abschirmung zur Beute eilen, ehe die Front den Grund erreicht.",
+    "english": {
+      "name": "Beneath the Root Weir",
+      "subtitle": "Two descents to a drowned diamond.",
+      "hint": "Collect the upper emeralds while deep water holds the root. When the bud turns to diamond, drain the basin with S and take the near stairs. If you pump early, G can shield the ore. It also shuts the near stairs, so descend the far bank. You can also race down that bank without the shield before the root reaches the ore."
+    },
+    "solution": "Lass das Wasser stehen, während du die oberen Smaragde holst. Sobald der Kern versteinert ist, legt S das Becken für den direkten Abstieg trocken. Wenn du gleich pumpst, kannst du mit G zuerst das Wehr schließen. Dann bleibt das Erz geschützt, aber die nahe Treppe ist ebenfalls zu. Am Gegenhang kannst du auch ohne Abschirmung zur Beute eilen, ehe die Front den Grund erreicht.",
+    "width": 23,
+    "height": 15,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXX",
+      "X#####################X",
+      "X##.P..........M...E##X",
+      "X##.######.#######.###X",
+      "X##.##############.###X",
+      "X##...M###.#######.###X",
+      "X######W #~#######.###X",
+      "X#########~#######.###X",
+      "X#########~##D####.###X",
+      "X#########~##~####.###X",
+      "X#########~~~~~~~~~###X",
+      "X#########~~~~~~~~~###X",
+      "X#####################X",
+      "X#####################X",
+      "XXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 6 5; walk 15 2; until 7 6 diamond; walk 5 2; use down; clear 10 11; walk 10 11; walk 13 11; walk 19 2",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 30,
+    "parTicks": 103,
+    "difficulty": 3,
+    "hydrology": {
+      "sluice": "S"
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "M",
+          "label": "M",
+          "x": 9,
+          "y": 6,
+          "open": true
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "x": 10,
+          "y": 4,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "G",
+          "label": "G",
+          "x": 4,
+          "y": 3,
+          "gates": [
+            "M",
+            "N"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "x": 5,
+          "y": 3,
+          "gates": [],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "67",
+    "name": "Noch eine Bucht",
+    "subtitle": "Drei Buchten und ein versteckter Aufstieg.",
+    "hint": "Der Westdiamant und beide äußeren Smaragde reichen aus. An den drei Mündungen wächst die Wurzel. Hinter den beiden Ostdiamanten liegt eine eigene Schleuse. Wie viel Zeit bleibt für die mittlere Bucht?",
+    "english": {
+      "name": "One More Bay",
+      "subtitle": "Three bays and a hidden ascent.",
+      "hint": "The western diamond and both outer emeralds are enough. The root is spreading past the three mouths. Beyond the two eastern diamonds is a separate airlock. How much time can you spare for the middle bay?"
+    },
+    "solution": "Der Westdiamant und beide äußeren Smaragde reichen aus. An den drei Mündungen wächst die Wurzel. Hinter den beiden Ostdiamanten liegt eine eigene Schleuse. Wie viel Zeit bleibt für die mittlere Bucht?",
+    "width": 28,
+    "height": 28,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##########################X",
+      "X##########################X",
+      "X##########################X",
+      "X##########################X",
+      "X###M..............ME......X",
+      "X##########################X",
+      "X####### ## ## ########### X",
+      "X##########################X",
+      "X####W.        ###########.X",
+      "X#####P#.##.##.###########.X",
+      "X#######.##.##.###########.X",
+      "X#######.##.##.###########.X",
+      "X#######.##.##.###########.X",
+      "X#######.##.##.###########.X",
+      "X#######.##.##...........#.X",
+      "X#######.##.############.#.X",
+      "X##D.....##.############.#.X",
+      "X##########.############D#.X",
+      "X##########.############.#.X",
+      "X##########.############.#.X",
+      "X##########.############.#.X",
+      "X##########.############.#.X",
+      "X##########.############.#.X",
+      "X######MMM..############.#.X",
+      "X####################D.....X",
+      "X##########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 6 9; walk 3 17; walk 8 7; use left; walk 8 5; walk 4 5; walk 19 5; walk 20 5",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 35,
+    "parTicks": 55,
+    "difficulty": 3,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "I1",
+          "label": "I1",
+          "x": 8,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O1",
+          "label": "O1",
+          "x": 8,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "I2",
+          "label": "I2",
+          "x": 11,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O2",
+          "label": "O2",
+          "x": 11,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "I3",
+          "label": "I3",
+          "x": 14,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O3",
+          "label": "O3",
+          "x": 14,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "I4",
+          "label": "I4",
+          "x": 26,
+          "y": 8,
+          "open": true
+        },
+        {
+          "id": "O4",
+          "label": "O4",
+          "x": 26,
+          "y": 6,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "x": 7,
+          "y": 7,
+          "gates": [
+            "I1",
+            "O1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "x": 10,
+          "y": 7,
+          "gates": [
+            "I2",
+            "O2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "x": 13,
+          "y": 7,
+          "gates": [
+            "I3",
+            "O3"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "L4",
+          "label": "L4",
+          "x": 25,
+          "y": 7,
+          "gates": [
+            "I4",
+            "O4"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "68",
+    "name": "Der voreilige Bohrer",
+    "subtitle": "Ein Bernsteinkäfer zwischen zwei Flözen.",
+    "hint": "B ruft den einzigen Bohrer. Welche Wand soll er nach dem ersten Durchbruch öffnen? Mit Z lenkst du ihn zum tiefen Diamanten. Geradeaus weckt er die Wurzel. Schließe dann K vom oberen Umgang, sobald der Käfer in der Kehre ist. Lass die Erde über dem Kern stehen, bis du von oben einen Diamanten bergen kannst.",
+    "english": {
+      "name": "The Impatient Borer",
+      "subtitle": "An amber beetle between two seams.",
+      "hint": "B calls the only borer. Which wall should it open after the first breach? Z diverts it to the deep diamond. Straight ahead it wakes the root. In that case, shut K from the upper gallery once the beetle enters the bend. Leave the earth above the bud intact until you can collect a diamond from above."
+    },
+    "solution": "B ruft den einzigen Bohrer. Welche Wand soll er nach dem ersten Durchbruch öffnen? Mit Z lenkst du ihn zum tiefen Diamanten. Geradeaus weckt er die Wurzel. Schließe dann K vom oberen Umgang, sobald der Käfer in der Kehre ist. Lass die Erde über dem Kern stehen, bis du von oben einen Diamanten bergen kannst.",
+    "width": 23,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXX",
+      "X#####################X",
+      "X##..E.............###X",
+      "X##.########.#####.###X",
+      "X##.#############..###X",
+      "X##.#   H      #HW####X",
+      "X##.############ #####X",
+      "X##P###.##.### #######X",
+      "X##.###.##.### # #####X",
+      "X##.....##.### #     #X",
+      "X#######M...M.HD#### #X",
+      "X############# ####  #X",
+      "X#############    #  #X",
+      "X#############    #  #X",
+      "X#####################X",
+      "XXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 6 9; use up; walk 3 7; use right; clear 8 5; wait 16; walk 10 10; walk 8 10; clear 14 10; walk 12 10; walk 14 10; snap right; walk 7 5; walk 3 2; walk 5 2",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 60,
+    "parTicks": 93,
+    "difficulty": 3,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 15,
+          "y": 5,
+          "open": true
+        },
+        {
+          "id": "Y",
+          "label": "Y",
+          "x": 14,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "K1",
+          "label": "K1",
+          "x": 16,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "H1",
+          "label": "H1",
+          "x": 12,
+          "y": 4,
+          "open": true
+        },
+        {
+          "id": "B1",
+          "label": "B1",
+          "x": 7,
+          "y": 6,
+          "open": true
+        },
+        {
+          "id": "B2",
+          "label": "B2",
+          "x": 10,
+          "y": 6,
+          "open": true
+        }
+      ],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "B",
+          "label": "B",
+          "x": 4,
+          "y": 7,
+          "gates": [],
+          "dispensers": [],
+          "pits": [
+            "A"
+          ]
+        },
+        {
+          "id": "Z",
+          "label": "Z",
+          "x": 6,
+          "y": 8,
+          "gates": [
+            "F",
+            "Y"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "x": 13,
+          "y": 1,
+          "gates": [
+            "K1",
+            "H1",
+            "B1",
+            "B2"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "mining": {
+      "pits": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 4,
+          "y": 5,
+          "direction": "right",
+          "delay": 1,
+          "interval": 0,
+          "maxAlive": 1,
+          "stock": 1,
+          "active": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "69",
+    "name": "Das Nadelöhr",
+    "subtitle": "Der Kern sitzt im einzigen Durchlass.",
+    "hint": "Der Schieber am Werkstollen öffnet das blinde Steigrohr über der Knospe. Lass die beiden seitlichen Erdpfropfen stehen, während die Corruption nach oben wächst. In der unteren Werkstatt liegt ein Smaragd. Erst wenn der Kern zum Diamanten wird, grabe quer durch seine alte Stelle. In der Schatzkammer verzweigt sich die Ader.",
+    "english": {
+      "name": "The Needle’s Eye",
+      "subtitle": "A bud in the only crossing.",
+      "hint": "Open the shutter from the workshop to give the bud a blind pipe overhead. Leave both earth plugs beside it intact while it grows upward. The lower workshop holds an emerald. Once the bud turns to diamond, dig across its former site into the forked treasure seam."
+    },
+    "solution": "Der Schieber am Werkstollen öffnet das blinde Steigrohr über der Knospe. Lass die beiden seitlichen Erdpfropfen stehen, während die Corruption nach oben wächst. In der unteren Werkstatt liegt ein Smaragd. Erst wenn der Kern zum Diamanten wird, grabe quer durch seine alte Stelle. In der Schatzkammer verzweigt sich die Ader.",
+    "width": 22,
+    "height": 14,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "X########X###########X",
+      "X########X###########X",
+      "X##....## ###########X",
+      "X##.##### ####....D##X",
+      "X##P##### ####.######X",
+      "X##.##########.######X",
+      "X##......W......E####X",
+      "X##.#####X####.######X",
+      "X##.#####X####.######X",
+      "X##....M#X####..M.M.#X",
+      "X########X###########X",
+      "X########X###########X",
+      "XXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 7,
+    "route": "walk 6 3; use right; walk 7 10; until 9 7 diamond; walk 10 7; walk 18 4; walk 16 7",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 35,
+    "parTicks": 100,
+    "difficulty": 3,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "V",
+          "label": "V",
+          "x": 9,
+          "y": 6,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "V1",
+          "label": "V1",
+          "x": 7,
+          "y": 3,
+          "gates": [
+            "V"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "70",
+    "name": "Die Wurzelbrücke",
+    "subtitle": "Die westliche Spitze trägt den östlichen Verschluss.",
+    "hint": "Lass die Erddecke vor dem Stahlanschlag stehen, bis die Westwurzel die Grube ausgefüllt hat. Grabe sie von der Felsbahn aus auf und öffne am Anschlag mit T den Abstieg. Schiebe den Fels bis an den Anschlag. S unten legt die Ostmündung und die Bergungsluke trocken. Wenn die Front die Felsbahn erreicht, muss der Fels dort auf der Kruste liegen. Öffne das Erdfenster am Ostkern erst, wenn der Diamant da ist. Dein Heimweg kreuzt die Felsbahn unmittelbar vor dem Fels.",
+    "english": {
+      "name": "The Root Bridge",
+      "subtitle": "The western tip carries the eastern plug.",
+      "hint": "Leave the earth lid by the steel stop until the western root has filled the pit. Dig the lid from the track, open the descent with T at the stop, and push the rock right up to the stop. S below drains the eastern vent and recovery hatch. The rock must rest on the crust by the time the eastern tip reaches the track. Open the earth window beside the eastern bud after the diamond appears. The way home crosses the track just short of the rock."
+    },
+    "solution": "Lass die Erddecke vor dem Stahlanschlag stehen, bis die Westwurzel die Grube ausgefüllt hat. Grabe sie von der Felsbahn aus auf und öffne am Anschlag mit T den Abstieg. Schiebe den Fels bis an den Anschlag. S unten legt die Ostmündung und die Bergungsluke trocken. Wenn die Front die Felsbahn erreicht, muss der Fels dort auf der Kruste liegen. Öffne das Erdfenster am Ostkern erst, wenn der Diamant da ist. Dein Heimweg kreuzt die Felsbahn unmittelbar vor dem Fels.",
+    "width": 23,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXX",
+      "X######M##############X",
+      "X######.##############X",
+      "X####......###########X",
+      "X####.####.#W.~.M..###X",
+      "X####.####.#~#####.###X",
+      "X####.####.# #####.###X",
+      "X##EP  R    .#X###.###X",
+      "X########### #####.###X",
+      "X#####...... #####.###X",
+      "X#####.##### #####.###X",
+      "X#####.#W    #####.###X",
+      "X#####.#!#########.###X",
+      "X#####.###########.###X",
+      "X#####.............###X",
+      "X##############.######X",
+      "X##############M######X",
+      "XXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "route": "walk 7 1; walk 11 7; until 8 11 diamond; walk 12 7; use right; walk 6 7; move right; move right; move right; move right; move right; walk 9 9; use down; walk 16 4; until 12 4 diamond; walk 13 4; snap left; walk 11 8; walk 3 7",
+    "rulesVersion": "emerald-hollows/9",
+    "timeSeconds": 65,
+    "parTicks": 220,
+    "difficulty": 3,
+    "hydrology": {
+      "sluice": "S"
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 11,
+          "y": 8,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "S",
+          "label": "S",
+          "x": 9,
+          "y": 10,
+          "gates": [],
+          "dispensers": []
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 13,
+          "y": 7,
+          "gates": [
+            "T1"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 7
+        },
+        "room": {
+          "x": 5,
+          "y": 4,
+          "width": 10,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 7
+        },
+        "room": {
+          "x": 5,
+          "y": 4,
+          "width": 10,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "width": 14,
+    "height": 11,
+    "map": [
+      "XXXXXXXXXXXXXX",
+      "X############X",
+      "X######R#R###X",
+      "X###........#X",
+      "X###.## # #.#X",
+      "X###.######.#X",
+      "X###........#X",
+      "X###.######.#X",
+      "X###PEM...M.#X",
+      "X############X",
+      "XXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 90,
+    "parTicks": 36,
+    "difficulty": 2,
+    "name": "Unter der ersten Rune",
+    "subtitle": "Erst den Auslass freilegen",
+    "hint": "Grabe die Erde direkt unter A weg. Löse danach oben seitlich die Erdstütze des linken Felsens. Zwei Smaragde liegen unten am Umgang. Ging der erste Fels verloren, bereite den rechten Auslass vor und nutze den Reservefels, solange A noch leuchtet.",
+    "solution": "Grabe die Erde direkt unter A weg. Löse danach oben seitlich die Erdstütze des linken Felsens. Zwei Smaragde liegen unten am Umgang. Ging der erste Fels verloren, bereite den rechten Auslass vor und nutze den Reservefels, solange A noch leuchtet.",
+    "english": {
+      "name": "Under the First Rune",
+      "subtitle": "Clear the outlet first",
+      "hint": "Dig the earth directly below A before removing the left rock’s support from the side above. Two emeralds lie on the lower passage. If the first rock is lost, clear the right outlet and release the reserve while A still shines."
+    },
+    "rulesVersion": "emerald-hollows/10",
+    "route": "walk 6 6; snap right; walk 6 3; snap right; walk 6 6; until 7 6 emerald; snap right; harvest 6 8 5 1; walk 5 8",
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 160,
+          "tiles": [
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 5
+            }
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 3
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 10,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 6
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 10,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "width": 25,
+    "height": 15,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X#####R###########R#####X",
+      "X#####R###########R#####X",
+      "X#####R###########R#####X",
+      "X###..#.....P.....#..###X",
+      "X###.# #####E.#### #.###X",
+      "X###.########.######.###X",
+      "X###...######.####...###X",
+      "X###.. ######.#### ..###X",
+      "X###.. ######.#### ..###X",
+      "X###.. ######.#### ..###X",
+      "X###...######.####...###X",
+      "X###.M......M......M.###X",
+      "X#######################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 8,
+    "timeSeconds": 110,
+    "parTicks": 159,
+    "difficulty": 2,
+    "name": "Der letzte Handgriff",
+    "subtitle": "Zwei Arme, eine Uhr",
+    "hint": "W und O geben je drei Felsen frei. Beide Auslässe gehören zur selben Rune A; eine Seite allein reicht auch mit den drei festen Smaragden nicht. Räume die Auslässe und den unteren Verbindungsweg vor dem Start frei. Du darfst West oder Ost zuerst öffnen.",
+    "solution": "W und O geben je drei Felsen frei. Beide Auslässe gehören zur selben Rune A; eine Seite allein reicht auch mit den drei festen Smaragden nicht. Räume die Auslässe und den unteren Verbindungsweg vor dem Start frei. Du darfst West oder Ost zuerst öffnen.",
+    "english": {
+      "name": "The Last Touch",
+      "subtitle": "Two arms, one clock",
+      "hint": "W and O each release three rocks. Both outlets share rune A; one side and all three fixed emeralds cannot meet the quota. Prepare the outlets and lower connecting passage before starting. Either side may go first."
+    },
+    "rulesVersion": "emerald-hollows/10",
+    "route": "walk 5 7; snap right; walk 19 7; snap left; walk 5 4; use up; walk 19 4; use up; harvest 6 7 1 4; harvest 18 7 1 4; harvest 5 12 15 1; walk 12 5",
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 240,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 18,
+              "y": 6
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "west",
+          "label": "W",
+          "x": 6,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "east",
+          "label": "O",
+          "x": 18,
+          "y": 4,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "westLever",
+          "label": "W",
+          "x": 5,
+          "y": 3,
+          "gates": [
+            "west"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "eastLever",
+          "label": "O",
+          "x": 19,
+          "y": 3,
+          "gates": [
+            "east"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 5,
+          "y": 4
+        },
+        "room": {
+          "x": 3,
+          "y": 2,
+          "width": 6,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 19,
+          "y": 4
+        },
+        "room": {
+          "x": 16,
+          "y": 2,
+          "width": 6,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "width": 17,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "X#######R#######X",
+      "X#######R#######X",
+      "X#######R#######X",
+      "X#######R#######X",
+      "X#######R#######X",
+      "X#######R#######X",
+      "X#######:#######X",
+      "X####### #######X",
+      "X##########...P.X",
+      "X####### ##.##E.X",
+      "X##########.##..X",
+      "X####### #####..X",
+      "X####### .......X",
+      "X#############..X",
+      "X##########MM...X",
+      "X###############X",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 110,
+    "parTicks": 88,
+    "difficulty": 2,
+    "name": "Der volle Schacht",
+    "subtitle": "Zwei Plätze unter sechs Ladungen",
+    "hint": "L öffnet die Ladeklappe. Der Sand trennt die Felsen zeitlich; unter A passen nur zwei Smaragde. Unterbrich die Förderung zum Räumen von rechts, oder bleib unten und greife jeden eintreffenden Smaragd rechtzeitig. Zwei verlorene Ladungen sind mit den zwei festen Smaragden noch ersetzbar.",
+    "solution": "L öffnet die Ladeklappe. Der Sand trennt die Felsen zeitlich; unter A passen nur zwei Smaragde. Unterbrich die Förderung zum Räumen von rechts, oder bleib unten und greife jeden eintreffenden Smaragd rechtzeitig. Zwei verlorene Ladungen sind mit den zwei festen Smaragden noch ersetzbar.",
+    "english": {
+      "name": "The Full Shaft",
+      "subtitle": "Two places beneath six loads",
+      "hint": "L opens the loading gate. Sand spaces the rocks out; only two emeralds fit below A. Pause the supply to collect from the right below, or stay there and catch each arriving emerald in time. With the two fixed emeralds you may lose two loads and still finish."
+    },
+    "rulesVersion": "emerald-hollows/10",
+    "route": "walk 11 9; use up; until 8 13 emerald; until 8 12 emerald; walk 11 9; use up; walk 9 13; until 8 13 emerald; snap left; wait 1; snap left; walk 11 9; use up; until 8 13 emerald; until 8 12 emerald; walk 11 9; use up; walk 9 13; until 8 13 emerald; snap left; wait 1; snap left; harvest 11 15 2 1; walk 14 10",
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 8,
+              "y": 11
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "feed",
+          "label": "L",
+          "x": 8,
+          "y": 9,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "load",
+          "label": "L",
+          "x": 11,
+          "y": 8,
+          "gates": [
+            "feed"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 7,
+            "y": 7,
+            "width": 9,
+            "height": 9
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "74",
+    "width": 30,
+    "height": 23,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X#######################R####X",
+      "X#................######R####X",
+      "X#.##R#.#########.######R####X",
+      "X#.##R#.#########.######R####X",
+      "X#....#.M......P..######R####X",
+      "X#..# #########E#.######R####X",
+      "X#..######R######.......#...#X",
+      "X#..# ####R############# ##.#X",
+      "X#... ###..################.#X",
+      "X#........ ############# ##.#X",
+      "X#.###..#.############## ##.#X",
+      "X#.##R.M#. ############# ##.MX",
+      "X#.##R###. ############# ##.#X",
+      "X#....################## ##.#X",
+      "X#..# #################. ##.#X",
+      "X#..###################.....#X",
+      "X#..# #####################.#X",
+      "X#... #############M#######.#X",
+      "X#M################.#######.#X",
+      "X#..........................#X",
+      "X############################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 10,
+    "timeSeconds": 160,
+    "parTicks": 182,
+    "difficulty": 3,
+    "name": "Zwei Werkstätten",
+    "subtitle": "Verzweigte Erzbuchten oder tiefe Ernte",
+    "hint": "Im Westen liegen drei einzelne Abwürfe neben den Erzbuchten. Im Osten öffnet O den ganzen Vorrat über einem tiefen Auffangschacht; der Abstieg liegt rechts. W und O haben getrennte Uhren. Sammle die fünf verstreuten Smaragde und produziere mindestens fünf weitere. Auch eine Mischung beider Werkstätten ist möglich.",
+    "solution": "Im Westen liegen drei einzelne Abwürfe neben den Erzbuchten. Im Osten öffnet O den ganzen Vorrat über einem tiefen Auffangschacht; der Abstieg liegt rechts. W und O haben getrennte Uhren. Sammle die fünf verstreuten Smaragde und produziere mindestens fünf weitere. Auch eine Mischung beider Werkstätten ist möglich.",
+    "english": {
+      "name": "Two Workshops",
+      "subtitle": "Branching ore bays or a deep harvest",
+      "hint": "Three individual western drops sit beside ore bays. In the east, O releases a whole stock above a deep catch shaft, reached from the right. W and O have separate clocks. Collect the five scattered emeralds and produce at least five more. You may combine the workshops."
+    },
+    "rulesVersion": "emerald-hollows/10",
+    "route": "walk 4 5; snap right; walk 4 9; harvest 5 8 1 2; harvest 8 5 1 1; walk 9 9; snap right; walk 9 13; harvest 10 12 1 2; harvest 7 12 1 1; walk 4 14; snap right; walk 4 18; harvest 5 17 1 2; harvest 8 5 1 1; harvest 7 12 1 1; harvest 2 19 1 1; harvest 19 18 1 1; harvest 28 12 1 1; walk 15 6",
+    "magic": {
+      "groups": [
+        {
+          "id": "W",
+          "label": "W",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 10,
+              "y": 11
+            },
+            {
+              "x": 5,
+              "y": 16
+            }
+          ]
+        },
+        {
+          "id": "O",
+          "label": "O",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 24,
+              "y": 9
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "east",
+          "label": "O",
+          "x": 24,
+          "y": 7,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "eastLever",
+          "label": "O",
+          "x": 26,
+          "y": 6,
+          "gates": [
+            "east"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 5
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 8,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 9
+        },
+        "room": {
+          "x": 6,
+          "y": 6,
+          "width": 8,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 4,
+          "y": 14
+        },
+        "room": {
+          "x": 2,
+          "y": 11,
+          "width": 8,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 26,
+          "y": 7
+        },
+        "room": {
+          "x": 22,
+          "y": 6,
+          "width": 7,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "width": 24,
+    "height": 22,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "X######################X",
+      "X#######R##############X",
+      "X#######R#####.......##X",
+      "X#######R###..... ...##X",
+      "X#############.#####.##X",
+      "X#######R#####.#####.##X",
+      "X#######R#####.#####.##X",
+      "X#######R#####.#####.##X",
+      "X###########...#####.##X",
+      "X####### ###########.##X",
+      "X###################.##X",
+      "X####### ##########M.##X",
+      "X####### ###########.##X",
+      "X####### ###########.##X",
+      "X####### ###########.##X",
+      "X####### ###########.##X",
+      "X###E.P. .........M..##X",
+      "X#####.#############.##X",
+      "X#####...............##X",
+      "X######################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "timeSeconds": 150,
+    "parTicks": 81,
+    "difficulty": 3,
+    "name": "Das Laub hinter dem Stein",
+    "subtitle": "Eine Ernte belegt den Heimweg",
+    "hint": "L schickt die erste Ladung durch die Rune. Beobachte unten die Ankunft P. Kannst du von Q noch heimreisen? Am Außenabstieg liegen zwei Smaragde. Z ist eine freiwillige zweite Ladung.",
+    "solution": "L schickt die erste Ladung durch die Rune. Beobachte unten die Ankunft P. Kannst du von Q noch heimreisen? Am Außenabstieg liegen zwei Smaragde. Z ist eine freiwillige zweite Ladung.",
+    "english": {
+      "name": "Leaves Behind Stone",
+      "subtitle": "A harvest occupies the way home",
+      "hint": "L releases the first load through the rune. Watch the landing at P below. Can you still return from Q? Two emeralds lie on the outer descent. Z releases an optional second load."
+    },
+    "rulesVersion": "emerald-hollows/10",
+    "route": "walk 7 17; move right; walk 12 9; use up; walk 20 4; walk 20 17; harvest 19 12 1 1; harvest 18 17 1 1; walk 9 17; until 8 17 emerald; snap left; wait 1; snap left; wait 1; snap left; walk 6 19; walk 4 17",
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 8,
+              "y": 11
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "main",
+          "label": "L",
+          "x": 8,
+          "y": 9,
+          "open": false
+        },
+        {
+          "id": "extra",
+          "label": "Z",
+          "x": 8,
+          "y": 5,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "load",
+          "label": "L",
+          "x": 12,
+          "y": 8,
+          "gates": [
+            "main"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "extraLever",
+          "label": "Z",
+          "x": 13,
+          "y": 8,
+          "gates": [
+            "extra"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 12,
+          "y": 9
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 10,
+          "height": 15
+        }
+      },
+      {
+        "at": {
+          "x": 13,
+          "y": 9
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 10,
+          "height": 15
+        }
+      }
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": [
+        {
+          "id": "P",
+          "pair": "workshop",
+          "x": 8,
+          "y": 17
+        },
+        {
+          "id": "Q",
+          "pair": "workshop",
+          "x": 17,
+          "y": 4
+        }
+      ],
+      "secret": {
+        "branch": "twisted-elves",
+        "available": false,
+        "x": 21,
+        "y": 19
+      }
+    }
+  },
+  {
+    "id": "76",
+    "name": "Der zweite Fall",
+    "subtitle": "Was du jetzt erntest, fehlt der nächsten Wand.",
+    "hint": "F speist fünf Schächte. Unter den drei mittleren Klappen liegt Säure. Nur außen verwandelt B die Smaragde beim zweiten Fall in Diamanten. Links ist der Auslass frei, rechts liegt noch Erde darunter. Wie viel musst du oben bergen, bevor du T öffnest?",
+    "english": {
+      "name": "The Second Fall",
+      "subtitle": "What you harvest now cannot feed the next wall.",
+      "hint": "F feeds five shafts. Acid lies below the three middle shutters. Only the two outer runes B refine emeralds into diamonds on the second drop. The left outlet is clear. Earth still blocks the right one. How much must you harvest above before opening T?"
+    },
+    "solution": "F speist fünf Schächte. Unter den drei mittleren Klappen liegt Säure. Nur außen verwandelt B die Smaragde beim zweiten Fall in Diamanten. Links ist der Auslass frei, rechts liegt noch Erde darunter. Wie viel musst du oben bergen, bevor du T öffnest?",
+    "width": 24,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "X######################X",
+      "X##.##R##R##R##R##R####X",
+      "X##M###################X",
+      "X##.## ## ## ## ## ####X",
+      "X##.###################X",
+      "X##                  ##X",
+      "X##P                M##X",
+      "X##.###################X",
+      "X##.## ## ## ## ## ####X",
+      "X##.#####!##!##!#######X",
+      "X##.## ###########.####X",
+      "X##... ........... .###X",
+      "X#########E############X",
+      "X######################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 9,
+    "route": "walk 3 2; use right; walk 3 6; walk 20 6; walk 20 7; walk 9 7; walk 9 6; walk 3 6; walk 3 9; use right; walk 6 12; walk 10 13",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 63,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 12,
+              "y": 5
+            },
+            {
+              "x": 15,
+              "y": 5
+            },
+            {
+              "x": 18,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 10
+            },
+            {
+              "x": 18,
+              "y": 10
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F0",
+          "label": "F0",
+          "x": 6,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T0",
+          "label": "T0",
+          "x": 6,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F1",
+          "label": "F1",
+          "x": 9,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 9,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F2",
+          "label": "F2",
+          "x": 12,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T2",
+          "label": "T2",
+          "x": 12,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F3",
+          "label": "F3",
+          "x": 15,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T3",
+          "label": "T3",
+          "x": 15,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "F4",
+          "label": "F4",
+          "x": 18,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T4",
+          "label": "T4",
+          "x": 18,
+          "y": 8,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 4,
+          "y": 2,
+          "gates": [
+            "F0",
+            "F1",
+            "F2",
+            "F3",
+            "F4"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 4,
+          "y": 9,
+          "gates": [
+            "T0",
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "77",
+    "name": "Wieder ein Werkzeug",
+    "subtitle": "Der Schlüssel liegt neben der Falllinie.",
+    "hint": "F gibt ein Werkstück frei. A und B machen daraus einen Diamanten; T lässt ihn durch C zum Fels werden. Schiebe diesen Fels auf der Werkbank nach rechts über die Abwurfklappe. Bei K kannst du den Abwurf auf den Schlüsselträger abstimmen. Sein Schlüssel sinkt zum unteren Sammelgang. Hinter der Sonnentür liegt die fehlende Ader. Bei einem Fehlschuss schiebe den Fels unten nach rechts in die Säure, schließe K und rufe das zweite Werkstück ab; T bleibt offen.",
+    "english": {
+      "name": "A Tool Again",
+      "subtitle": "The key lies beside the falling line.",
+      "hint": "F releases one workpiece. A and B make a diamond; T sends it through C to become a rock. Push that rock right along the bench onto the drop shutter. K lets you time the drop onto the key carrier. Its key sinks to the lower passage; the missing seam lies behind the sun door. After a miss, push the fallen rock right into the acid, close K and release the spare workpiece, leaving T open."
+    },
+    "solution": "F gibt ein Werkstück frei. A und B machen daraus einen Diamanten; T lässt ihn durch C zum Fels werden. Schiebe diesen Fels auf der Werkbank nach rechts über die Abwurfklappe. Bei K kannst du den Abwurf auf den Schlüsselträger abstimmen. Sein Schlüssel sinkt zum unteren Sammelgang. Hinter der Sonnentür liegt die fehlende Ader. Bei einem Fehlschuss schiebe den Fels unten nach rechts in die Säure, schließe K und rufe das zweite Werkstück ab; T bleibt offen.",
+    "width": 27,
+    "height": 26,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X#########################X",
+      "X##.### ##################X",
+      "X##P### ##################X",
+      "X##.XXX#XXX###############X",
+      "X##.### ##################X",
+      "X##.### ##################X",
+      "X##.XXX#XXX###############X",
+      "X##.### ##################X",
+      "X##     ##################X",
+      "X##.######################X",
+      "X##.### ##################X",
+      "X##.### ##################X",
+      "X##.######################X",
+      "X##.### ##################X",
+      "X##           ############X",
+      "X##.######################X",
+      "X##.#########~############X",
+      "X##.#########     ########X",
+      "X##.#########~############X",
+      "X##.#########~############X",
+      "X##.#########~############X",
+      "X##..........  .....D.D.D#X",
+      "X##E##########!###########X",
+      "X#########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 8,
+    "route": "walk 3 3; use right; walk 3 10; use right; until 7 15 rock; wait 1; walk 6 15; move right; move right; move right; move right; move right; move right; walk 11 15; strike K up; walk 12 22; key K; walk 20 22; walk 22 22; walk 24 22; walk 3 23",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 108,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 7,
+              "y": 4
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 7,
+              "y": 7
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "durationTicks": 180,
+          "tiles": [
+            {
+              "x": 7,
+              "y": 13
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 7,
+          "y": 10,
+          "open": false
+        },
+        {
+          "id": "K1",
+          "label": "K1",
+          "x": 13,
+          "y": 16,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 4,
+          "y": 3,
+          "gates": [],
+          "dispensers": [
+            "F1"
+          ],
+          "view": {
+            "x": 2,
+            "y": 1,
+            "width": 9,
+            "height": 5
+          }
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 4,
+          "y": 10,
+          "gates": [
+            "T1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "x": 11,
+          "y": 14,
+          "gates": [
+            "K1"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": [
+        {
+          "id": "F1",
+          "label": "F",
+          "x": 7,
+          "y": 1,
+          "stock": 2
+        }
+      ]
+    },
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "S",
+          "seal": "sun",
+          "x": 18,
+          "y": 22
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "K",
+        "seal": "sun",
+        "x": 17,
+        "y": 18,
+        "direction": "left"
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "name": "Der lange Zulauf",
+    "subtitle": "Die Ladung reist, bevor die Uhr startet.",
+    "hint": "L schickt sechs Felsen durch die lange Sandstrecke. Geh während ihrer Reise zur unteren Steuerung K. Warte auf die erste Ankunft an A, bevor du den kurzen trockenen Vorrat öffnest. Die gemeinsame Rune läuft fünf Sekunden; Sandende und K liegen im selben Blickfeld. Beide Vorräte werden gebraucht, zwei Felsen dürfen verloren gehen. Du kannst auch erst die ganze Sandladung abwarten.",
+    "english": {
+      "name": "The Long Feed",
+      "subtitle": "The load travels before the clock starts.",
+      "hint": "L sends six rocks through the long sand tube. Walk to K while they travel. Wait for the first arrival at A before opening the short dry supply. The shared rune lasts five seconds; the sand outlet and K share one view. Both supplies are needed, with room to lose two rocks. Waiting for the whole sand shipment is also safe."
+    },
+    "solution": "L schickt sechs Felsen durch die lange Sandstrecke. Geh während ihrer Reise zur unteren Steuerung K. Warte auf die erste Ankunft an A, bevor du den kurzen trockenen Vorrat öffnest. Die gemeinsame Rune läuft fünf Sekunden; Sandende und K liegen im selben Blickfeld. Beide Vorräte werden gebraucht, zwei Felsen dürfen verloren gehen. Du kannst auch erst die ganze Sandladung abwarten.",
+    "width": 19,
+    "height": 35,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXX",
+      "X#################X",
+      "X#####R###########X",
+      "X#####R###########X",
+      "X##.##R###########X",
+      "X##P##R###########X",
+      "X##.##R###########X",
+      "X##.##R###########X",
+      "X##.##############X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##M##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:###########X",
+      "X##.##:####R######X",
+      "X##.##:####R######X",
+      "X##.##:####R######X",
+      "X##.##:####R######X",
+      "X##.##:###########X",
+      "X##.##:#### ######X",
+      "X##.## #### ###.##X",
+      "X##.###########.##X",
+      "X##.## #### ###.##X",
+      "X##            . #X",
+      "X##            . #X",
+      "X##            . #X",
+      "X##            M #X",
+      "X##            .E#X",
+      "X#################X",
+      "XXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 10,
+    "route": "walk 3 5; use right; walk 3 12; walk 15 25; until 6 27 emerald; use left; wait 35; harvest 4 27 12 6; walk 15 31; walk 16 32",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 167,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 50,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 26
+            },
+            {
+              "x": 11,
+              "y": 26
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "x": 6,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "K1",
+          "label": "K1",
+          "x": 11,
+          "y": 23,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "L",
+          "label": "L",
+          "x": 4,
+          "y": 5,
+          "gates": [
+            "L1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "x": 14,
+          "y": 25,
+          "gates": [
+            "K1"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 15,
+          "y": 25
+        },
+        "room": {
+          "x": 4,
+          "y": 23,
+          "width": 13,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "name": "Unter der Ernte",
+    "subtitle": "Mit dem Wasser verschwindet auch die Trennung.",
+    "hint": "F erzeugt zwei Diamanten. S legt das Becken trocken und öffnet zugleich den Weg zur Wache. G ist eine freiwillige Sicherung. Es sperrt ihren Seitenausgang. Ohne G beobachte vor dem Bergen die Patrouille.",
+    "english": {
+      "name": "Beneath the Harvest",
+      "subtitle": "Draining the water also removes a barrier.",
+      "hint": "F produces two diamonds. S drains the pool and opens the way to the guard. G is optional protection that closes its side exit. Without G, watch the patrol before collecting."
+    },
+    "solution": "F erzeugt zwei Diamanten. S legt das Becken trocken und öffnet zugleich den Weg zur Wache. G ist eine freiwillige Sicherung. Es sperrt ihren Seitenausgang. Ohne G beobachte vor dem Bergen die Patrouille.",
+    "width": 26,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X########################X",
+      "X#########R###R##########X",
+      "X########################X",
+      "X######### ### ##########X",
+      "X#####..#################X",
+      "X#####..## ### ##########X",
+      "X#####P.## ### ##########X",
+      "X#####..#################X",
+      "X######.## ### ##########X",
+      "X#####..##~~~~~~~~#   v##X",
+      "X#####..##~~~~~~~~# ## ##X",
+      "X#####M.##~~~~~~~~~### ##X",
+      "X#####..##~~~~~~~~# ## ##X",
+      "X##E....M.~~~~~~~~#    ##X",
+      "X########################X",
+      "X########################X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 7,
+    "route": "walk 7 9; use left; walk 6 7; use left; clear 10 14; walk 6 5; use left; wait 12; walk 6 12; walk 8 14; harvest 10 10 8 5; walk 3 14",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 75,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 240,
+          "tiles": [
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 14,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "durationTicks": 240,
+          "tiles": [
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 14,
+              "y": 8
+            }
+          ]
+        }
+      ]
+    },
+    "hydrology": {
+      "sluice": "S"
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F1",
+          "label": "F1",
+          "x": 10,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "F2",
+          "label": "F2",
+          "x": 14,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "G1",
+          "label": "G1",
+          "x": 19,
+          "y": 12,
+          "open": true
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 5,
+          "y": 5,
+          "gates": [
+            "F1",
+            "F2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "x": 5,
+          "y": 7,
+          "gates": [],
+          "dispensers": []
+        },
+        {
+          "id": "G",
+          "label": "G",
+          "x": 6,
+          "y": 9,
+          "gates": [
+            "G1"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "80",
+    "name": "Das Herz der Runengalerien",
+    "subtitle": "Erst eine Auflage, zuletzt der fehlende Smaragd.",
+    "hint": "F und T schicken das Werkstück durch A, B und C. Schiebe den neuen Fels ohne Halt ganz rechts ins Wasserfeld. Steige in die Griffnische und schließe mit V die Bahn unter dir. Gib die Ader einzeln an 1, 2 und 3 frei und hole jeweils den Diamanten. Mit fertiger Auflage kannst du auch zuerst 3, 2 und 1 öffnen und die gestapelte Ernte bergen. Erst nach allen drei Diamanten öffnet D am unteren Abstieg die Bodenklappe. Der Fels wird zum letzten Smaragd über dem Sand. Das Wasser bleibt stehen; versunkene Diamanten sind verloren.",
+    "english": {
+      "name": "The Heart of the Rune Galleries",
+      "subtitle": "First a support, finally the missing emerald.",
+      "hint": "F and T send the workpiece through A, B and C. Push the new rock all the way right into the water without stopping. Climb into the niche and use V to shut the track beneath you. Release the vein at 1, 2 and 3, collecting each diamond in turn. With the support ready you can also open 3, 2 and 1 first, then collect the stacked harvest. After all three diamonds, use D on the lower stairs to open the floor. The rock becomes the final emerald above the sand. The water stays; drowned diamonds are lost."
+    },
+    "solution": "F und T schicken das Werkstück durch A, B und C. Schiebe den neuen Fels ohne Halt ganz rechts ins Wasserfeld. Steige in die Griffnische und schließe mit V die Bahn unter dir. Gib die Ader einzeln an 1, 2 und 3 frei und hole jeweils den Diamanten. Mit fertiger Auflage kannst du auch zuerst 3, 2 und 1 öffnen und die gestapelte Ernte bergen. Erst nach allen drei Diamanten öffnet D am unteren Abstieg die Bodenklappe. Der Fels wird zum letzten Smaragd über dem Sand. Das Wasser bleibt stehen; versunkene Diamanten sind verloren.",
+    "width": 20,
+    "height": 26,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXX",
+      "X###########D######X",
+      "X##.##R############X",
+      "X##P######## ######X",
+      "X##.## #####D######X",
+      "X##.XX#XX##########X",
+      "X##M## ##### ######X",
+      "X##.## #####D######X",
+      "X##.XX#XX##########X",
+      "X##.## ##### ######X",
+      "X##    #.### ######X",
+      "X##.####.### ######X",
+      "X##... ..### ######X",
+      "X##.## ##### ######X",
+      "X##.######## ######X",
+      "X##          ######X",
+      "X##        #~######X",
+      "X##.#######~#######X",
+      "X##.######## ######X",
+      "X##.###############X",
+      "X##          ######X",
+      "X##.########:######X",
+      "X##.########!######X",
+      "X#EM###############X",
+      "X##################X",
+      "XXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "route": "walk 3 6; walk 3 3; use right; walk 3 9; use right; until 6 16 rock; wait 1; walk 5 16; move right; move right; move right; move right; move right; move right; walk 11 15; use up; walk 8 12; use right; walk 11 15; snap right; walk 8 11; use right; walk 11 15; snap right; walk 8 10; use right; walk 11 15; snap right; walk 3 19; use right; walk 11 20; until 12 20 emerald; snap right; walk 3 23; walk 2 23",
+    "rulesVersion": "emerald-hollows/10",
+    "timeSeconds": 100,
+    "parTicks": 185,
+    "difficulty": 3,
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 14
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 12,
+              "y": 19
+            }
+          ]
+        }
+      ]
+    },
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "F1",
+          "label": "F1",
+          "x": 6,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "T1",
+          "label": "T1",
+          "x": 6,
+          "y": 11,
+          "open": false
+        },
+        {
+          "id": "V1",
+          "label": "V1",
+          "x": 11,
+          "y": 16,
+          "open": true
+        },
+        {
+          "id": "D1",
+          "label": "D1",
+          "x": 12,
+          "y": 17,
+          "open": false
+        },
+        {
+          "id": "Q1",
+          "label": "Q1",
+          "x": 12,
+          "y": 8,
+          "open": false
+        },
+        {
+          "id": "Q2",
+          "label": "Q2",
+          "x": 12,
+          "y": 5,
+          "open": false
+        },
+        {
+          "id": "Q3",
+          "label": "Q3",
+          "x": 12,
+          "y": 2,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "F",
+          "label": "F",
+          "x": 4,
+          "y": 3,
+          "gates": [
+            "F1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 4,
+          "y": 9,
+          "gates": [
+            "T1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "V",
+          "label": "V",
+          "x": 11,
+          "y": 14,
+          "gates": [
+            "V1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 4,
+          "y": 19,
+          "gates": [
+            "D1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "1",
+          "label": "1",
+          "x": 9,
+          "y": 12,
+          "gates": [
+            "Q1"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "x": 9,
+          "y": 11,
+          "gates": [
+            "Q2"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "x": 9,
+          "y": 10,
+          "gates": [
+            "Q3"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 11,
+          "y": 15
+        },
+        "room": {
+          "x": 8,
+          "y": 9,
+          "width": 6,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "81",
+    "name": "Die versetzte Kreuzung",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Offset Crossing",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Three emeralds lie above. Bar A opens either the ascent or the exit descent. Switch from above; the lower handle can undo an early switch. The western pocket is optional."
+    },
+    "hint": "Oben liegen drei Smaragde. Riegel A öffnet entweder deinen Aufstieg oder den Abstieg zum Ausgang. Schalte erst oben um; der Hebel unten erlaubt die Rückstellung. Die Westtasche ist freiwillig.",
+    "solution": "Oben liegen drei Smaragde. Riegel A öffnet entweder deinen Aufstieg oder den Abstieg zum Ausgang. Schalte erst oben um; der Hebel unten erlaubt die Rückstellung. Die Westtasche ist freiwillig.",
+    "width": 19,
+    "height": 13,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXX#XXXXXXXX",
+      "XXXXX...MMM...XXXXX",
+      "XXXXX.XXXXXXX.XXXXX",
+      "XXXX           XXXX",
+      "XXXXX.XXXXXXX.XXXXX",
+      "XXXXX.XXXXXXX.XXXXX",
+      "XXM...XXXXXXX.XXXXX",
+      "XXXX#PXXXXXXXEXXXXX",
+      "XXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 100,
+    "difficulty": 3,
+    "parTicks": 25,
+    "route": "walk 5 4; harvest 7 4 5 1; walk 10 4; use up; walk 13 10",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 12,
+        "y": 6,
+        "width": 3,
+        "height": 1,
+        "toX": 4,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "upper",
+          "label": "A",
+          "x": 10,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "lower",
+          "label": "A",
+          "x": 4,
+          "y": 10,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 9
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 15,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 10
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 15,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "82",
+    "name": "Der Stein im Gleis",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Stone on the Rail",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "A needs a clear rail. Push the rock beyond the right marker. The upper loop reaches its other side. Then A opens the descent to the required treasure on the left."
+    },
+    "hint": "A fährt nur auf freier Bahn. Schiebe den Fels nach rechts bis hinter die rechte Markierung. Die Umgehung oben erreicht seine Rückseite. Danach öffnet A den Abstieg zur Pflichtbeute links.",
+    "solution": "A fährt nur auf freier Bahn. Schiebe den Fels nach rechts bis hinter die rechte Markierung. Die Umgehung oben erreicht seine Rückseite. Danach öffnet A den Abstieg zur Pflichtbeute links.",
+    "width": 18,
+    "height": 14,
+    "map": [
+      "XXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXX",
+      "XXXXXX#XXXXXXXXXXX",
+      "XXXP...........XXX",
+      "XXXXXXX.XXXXXX.XXX",
+      "XXXXXXX.XXXXXX.XXX",
+      "XXXXX   R     .XXX",
+      "XXXXX.X.XXXXXX.XXX",
+      "XXXXX.X  XXXXX.XXX",
+      "XXXXX.XX.......XXX",
+      "XX.D..XXXX.....XXX",
+      "XX.XXXXXXX.....XXX",
+      "XXEXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 110,
+    "difficulty": 3,
+    "parTicks": 36,
+    "route": "walk 7 6; move right; move right; move right; move right; walk 6 3; use up; walk 3 10; walk 2 12",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 5,
+        "y": 6,
+        "width": 2,
+        "height": 1,
+        "toX": 10,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "rail",
+          "label": "A",
+          "x": 6,
+          "y": 2,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 3
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 11,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "83",
+    "name": "Unter der Auflage",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "Under the Support",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "A supports two diamonds. Dig the western recovery passage before withdrawing it. An early release can also be recovered from below. Stay out of the fall line."
+    },
+    "hint": "A trägt zwei Diamanten. Öffne den westlichen Bergungszugang, bevor du die Auflage wegziehst. Nach einem frühen Abwurf kommst du auch von unten an die Ladung. Stell dich nicht unter den Fall.",
+    "solution": "A trägt zwei Diamanten. Öffne den westlichen Bergungszugang, bevor du die Auflage wegziehst. Nach einem frühen Abwurf kommst du auch von unten an die Ladung. Stell dich nicht unter den Fall.",
+    "width": 20,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX",
+      "XXXX#XXXXXXXXXXXXXXX",
+      "XXXP.XRXDDXXXXXXXXXX",
+      "XXX.XX          XXXX",
+      "XXX.XX X  XXXX..EXXX",
+      "XXX.XX X  XXXXXX.XXX",
+      "XXX..M .  XXXXXX.XXX",
+      "XXX.XX..  XXXXXX.XXX",
+      "XXX.XXX    .XXXX.XXX",
+      "XXX.XXXXXXX.XXXX.XXX",
+      "XXX............M.XXX",
+      "XXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 120,
+    "difficulty": 3,
+    "parTicks": 52,
+    "route": "walk 6 8; snap down; walk 4 4; use up; until 8 10 diamond; harvest 7 9 4 2; walk 16 6",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 6,
+        "y": 5,
+        "width": 4,
+        "height": 1,
+        "toX": 12,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "load",
+          "label": "A",
+          "x": 4,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 16,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "84",
+    "name": "Zwei Flöze, ein Weg",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "Two Seams, One Way",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "A selects the entrance. The diamond below the western rail supports a load. Where does it land if you take the gem from the west stair? Look for a crosscut to the eastern slope on the upper landing."
+    },
+    "hint": "A wählt den Zugang. Der Diamant links unter der Schiene trägt eine Last. Wo landet sie, wenn du den Stein von der Westtreppe aus nimmst? Schau am oberen Absatz nach einem Querweg zum Osthang.",
+    "solution": "A wählt den Zugang. Der Diamant links unter der Schiene trägt eine Last. Wo landet sie, wenn du den Stein von der Westtreppe aus nimmst? Schau am oberen Absatz nach einem Querweg zum Osthang.",
+    "width": 34,
+    "height": 24,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXX#XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXX.P.EXXXXXXXXXXXXXXX",
+      "XXXXXXXXXX......MM......XXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXXXXXXXX                XXXXXXXXX",
+      "XXXXXXXXXM.XXXXXXXXXXXX.XXXXXXXXXX",
+      "XXXD...XX.R.............XXXXXXXXXX",
+      "XXX....XX.DXXXXXXXXXXXX.XXXXXXXXXX",
+      "XXX....XX..XXXXXXXXX.D....R....XXX",
+      "XXX........XXXXXXXXX......D....XXX",
+      "XXXXXXXX.XXXXXXXXXXX...........XXX",
+      "XXXXXXXX.XXXXXXXXXXXXXX.XXX...RXXX",
+      "XXX.........XXXXXXXX....XXX....XXX",
+      "XXX.......D.XXXXXXXX.XXXXXX..D.XXX",
+      "XXX.........XXXXXXXX.XXXXXX....XXX",
+      "XXXXX.XXXXXXXXXXXXXX.XXXXXX....XXX",
+      "XXX....XXXXXXXXXXXXX...........XXX",
+      "XXX....XXXXXXXXXXXXX...........XXX",
+      "XXXD...XXXXXXXXXXXXX.D...M..XXXXXX",
+      "XXX...MXXXXXXXXXXXXX...M....XXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "timeSeconds": 210,
+    "difficulty": 3,
+    "parTicks": 89,
+    "route": "harvest 15 4 3 1; walk 9 9; snap right; harvest 2 7 10 15; walk 18 3",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 22,
+        "y": 6,
+        "width": 3,
+        "height": 1,
+        "toX": 9,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "fork",
+          "label": "A",
+          "x": 16,
+          "y": 2,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 16,
+          "y": 3
+        },
+        "room": {
+          "x": 7,
+          "y": 1,
+          "width": 20,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "85",
+    "name": "Der Schlüssel zum Rückweg",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "A Key for the Return",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "The carrier holds one key. Spend it on the lower maintenance loop or the eastern vault. Without a key, combine the nine western points with the unsealed eastern diamond by switching A. Both doors consume that same single key."
+    },
+    "hint": "Der Träger bewacht einen Schlüssel. Er passt zum Wartungsbogen unten oder zur östlichen Schatzkammer. Ohne Schlüssel brauchst du die neun Westpunkte und den freien Ostdiamanten; dafür musst du A umstellen. Beide Türen kosten denselben einzigen Schlüssel.",
+    "solution": "Der Träger bewacht einen Schlüssel. Er passt zum Wartungsbogen unten oder zur östlichen Schatzkammer. Ohne Schlüssel brauchst du die neun Westpunkte und den freien Ostdiamanten; dafür musst du A umstellen. Beide Türen kosten denselben einzigen Schlüssel.",
+    "width": 30,
+    "height": 23,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXX#XXXXXXXXXXXXXXXXX",
+      "XXXP.........................X",
+      "XXXXRX.XXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX...XXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XX     XX              XXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXXXXXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXX.XXXXXX.X",
+      "XXXX.XXXXX.XXXXXXXXXXDXXXXXX.X",
+      "XX.........#XXXXXXXXX.XXXXXX.X",
+      "XXXXX.XXXXXXXXXXXXXXX.XXXXXX.X",
+      "XXXXXDXXXXXXXXXXXXXXX.XXXXX..X",
+      "XXXXX.XXXXXXXXXX..........X.XX",
+      "XXXXX.XXXXXXXXXXD.......D.X..X",
+      "XXXXX...D..D..XX........D.XX.X",
+      "XXXXXEXXXXXXX.XXXXXXXXXXXXXX.X",
+      "XXXXXXXXXXXXX................X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 122,
+    "route": "walk 12 4; use up; walk 21 13; walk 12 4; use up; walk 10 13; harvest 5 13 9 6; walk 10 4; walk 5 19",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 20,
+        "y": 8,
+        "width": 3,
+        "height": 1,
+        "toX": 9,
+        "initial": 0
+      }
+    ],
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "maintenance",
+          "x": 13,
+          "y": 19,
+          "seal": "sun"
+        },
+        {
+          "id": "vault",
+          "x": 21,
+          "y": 14,
+          "seal": "sun"
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key",
+        "seal": "sun",
+        "x": 2,
+        "y": 8,
+        "direction": "right"
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "switch",
+          "label": "A",
+          "x": 12,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "return",
+          "label": "A",
+          "x": 11,
+          "y": 13,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 12,
+          "y": 4
+        },
+        "room": {
+          "x": 7,
+          "y": 2,
+          "width": 18,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 13
+        },
+        "room": {
+          "x": 7,
+          "y": 4,
+          "width": 18,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "name": "Die wandernde Wache",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Moving Guard",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Watch the guard before switching. A moves the boundary between the two loops. Two diamonds lie inside, one to the southwest. Use the recesses on the return; rerouting is a strategy, not an extra goal flag."
+    },
+    "hint": "Beobachte die Wache vor dem Schalten. A versetzt die Begrenzung zwischen oberem und unterem Umlauf. Zwei Diamanten liegen innen, einer westlich unten. Die Nischen helfen auf dem Rückweg; Umleiten ist eine Strategie, keine zusätzliche Zielbedingung.",
+    "solution": "Beobachte die Wache vor dem Schalten. A versetzt die Begrenzung zwischen oberem und unterem Umlauf. Zwei Diamanten liegen innen, einer westlich unten. Die Nischen helfen auf dem Rückweg; Umleiten ist eine Strategie, keine zusätzliche Zielbedingung.",
+    "width": 25,
+    "height": 20,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXEXXXXXXXXXXXXXXXXXXXXX",
+      "XXXP......XX       XXXXXX",
+      "XXXXXXXX#.XX XXXXXvXXXXXX",
+      "XXXXXXXXX.XX XXXXX XXXXXX",
+      "XXXXXXXXX.XX XXXXX XXXXXX",
+      "XXXXXXXX            XXXXX",
+      "XXXXXXXXX XXXXXXXX XXXXXX",
+      "XXXXXXXXX XXD...XX XXXXXX",
+      "XXXXXXXXX..........XXXXXX",
+      "XXXXXXXXX XX...DXX XXXXXX",
+      "XXXXXX..#.XXXXXXXX....XXX",
+      "XXXXXX....        ....XXX",
+      "XXXXXXD...XXXXXXXX....XXX",
+      "XXXXXXXXXXXXXXXXXX...MXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 9,
+    "timeSeconds": 200,
+    "difficulty": 3,
+    "parTicks": 62,
+    "route": "walk 9 13; bar A 1 left; harvest 6 10 10 6; walk 9 13; bar A 0 left; walk 3 3",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 17,
+        "y": 8,
+        "width": 3,
+        "height": 1,
+        "toX": 8,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "watch",
+          "label": "A",
+          "x": 8,
+          "y": 5,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "back",
+          "label": "A",
+          "x": 8,
+          "y": 13,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 8,
+          "y": 4
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 16,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 5
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 16,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 13
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 16,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 8,
+          "y": 14
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 16,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 7,
+          "y": 13
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 16,
+          "height": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "87",
+    "name": "Das geteilte Kristallwerk",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Split Crystal Works",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "1 releases the lower rock, 2 the upper reserve. Recover the first emerald above, withdraw A, then collect the second below. Withdrawing A also drops the side rock. The western passage offers a safe full harvest; beneath the stack, grab in quick succession or move clear in time. Both production rocks are needed."
+    },
+    "hint": "1 löst die untere, 2 die obere Felsladung. Hole den ersten Smaragd oben, ziehe A zurück und ernte den zweiten unten. Beim Zurückziehen fällt auch der Seitenfels. Der westliche Seitengang erlaubt eine sichere Vollernte; unter dem Stapel greife zügig nacheinander oder weiche rechtzeitig aus. Beide Produktionsfelsen werden gebraucht.",
+    "solution": "1 löst die untere, 2 die obere Felsladung. Hole den ersten Smaragd oben, ziehe A zurück und ernte den zweiten unten. Beim Zurückziehen fällt auch der Seitenfels. Der westliche Seitengang erlaubt eine sichere Vollernte; unter dem Stapel greife zügig nacheinander oder weiche rechtzeitig aus. Beide Produktionsfelsen werden gebraucht.",
+    "width": 25,
+    "height": 22,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXRXXXXXXXXXXXXXX",
+      "XXXE##XXXX#XXXXXXXXXXXXXX",
+      "XXXP...XXX XXXXXXXXXXXXXX",
+      "XXX.XX.XXXRXXXXXXXXXXXXXX",
+      "XXX.XX.XXX#XXXXXXXXXXXXXX",
+      "XXX.XX.XXX XXXXXXXXXXXXXX",
+      "XXX.XX.XXX#XXXXXXXXXXXXXX",
+      "XXX.XX.#XX XXXXXXXXXXXXXX",
+      "XXX.XX.... RXXXXXXXXXXXXX",
+      "XXX.XXXXXX         XXXXXX",
+      "XXX.XXXXXX  XXXXXXXXXXXXX",
+      "XXX.......  XXXXXXXXXXXXX",
+      "XXX.XXXXX.  ...XXXXXXXXXX",
+      "XXX.XXXXXX XXX.XXXXXXXXXX",
+      "XXX.XXXXXX.XXX.XXXXXXXXXX",
+      "XXX.XXXXXX.XXX.XXXXXXXXXX",
+      "XXX............XXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 2,
+    "timeSeconds": 160,
+    "difficulty": 3,
+    "parTicks": 82,
+    "route": "walk 4 4; use up; until 10 10 emerald; walk 9 10; snap right; walk 7 10; use up; walk 5 4; use up; until 10 15 emerald; walk 10 17; snap up; snap up; harvest 10 14 2 5; walk 3 3",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 10,
+        "y": 11,
+        "width": 2,
+        "height": 1,
+        "toX": 17,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "lower",
+          "label": "1",
+          "x": 10,
+          "y": 6,
+          "open": false
+        },
+        {
+          "id": "upper",
+          "label": "2",
+          "x": 10,
+          "y": 3,
+          "open": false
+        }
+      ],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "one",
+          "label": "1",
+          "x": 4,
+          "y": 3,
+          "gates": [
+            "lower"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "two",
+          "label": "2",
+          "x": 5,
+          "y": 3,
+          "gates": [
+            "upper"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "catch",
+          "label": "A",
+          "x": 7,
+          "y": 9,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "magic": {
+      "groups": [
+        {
+          "id": "M",
+          "label": "M",
+          "durationTicks": 300,
+          "tiles": [
+            {
+              "x": 10,
+              "y": 8
+            }
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 20,
+          "height": 19
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 20,
+          "height": 19
+        }
+      },
+      {
+        "at": {
+          "x": 7,
+          "y": 10
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 20,
+          "height": 19
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 9
+        },
+        "room": {
+          "x": 2,
+          "y": 1,
+          "width": 20,
+          "height": 19
+        }
+      }
+    ]
+  },
+  {
+    "id": "88",
+    "name": "Die verriegelte Mitte",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Locked Centre",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "A opens the way to B. The diamond at the second A handle supports a rock. Take it from the west and the rock lands on the left operating spot. Where else can you reach the handle?"
+    },
+    "hint": "A gibt den Weg zu B frei. Am zweiten A-Hebel trägt der Diamant einen Fels. Nimmst du ihn von Westen, fällt der Fels auf den linken Bedienplatz. Wo erreichst du den Hebel dann noch?",
+    "solution": "A gibt den Weg zu B frei. Am zweiten A-Hebel trägt der Diamant einen Fels. Nimmst du ihn von Westen, fällt der Fels auf den linken Bedienplatz. Wo erreichst du den Hebel dann noch?",
+    "width": 22,
+    "height": 17,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX#XXXXXXXXXXXXXXXXX",
+      "XXXP...XXXXXXXXXEXXXXX",
+      "XXXXX.XXXXXXXXXX.XXXXX",
+      "XXXXX.XXXXXXXXXX.XXXXX",
+      "XXXX             XXXXX",
+      "XXXXX.XXXXXXXX...XXXXX",
+      "XXXXX.XXXX#XXXRX.XXXXX",
+      "XXXXX.......X.D#.XXXXX",
+      "XXXXX.XXXXX.X....XXXXX",
+      "XXXXXMXXXXX.X....XXXXX",
+      "XXXXXXXXXX         XXX",
+      "XXXXXXXXXXX......XXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 3,
+    "timeSeconds": 140,
+    "difficulty": 3,
+    "parTicks": 41,
+    "route": "walk 4 4; use up; walk 10 10; use up; walk 14 14; walk 14 10; use right; move down; move right; walk 16 4",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 4,
+        "y": 7,
+        "width": 3,
+        "height": 1,
+        "toX": 14,
+        "initial": 0
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "x": 10,
+        "y": 13,
+        "width": 3,
+        "height": 1,
+        "toX": 16,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "start",
+          "label": "A",
+          "x": 4,
+          "y": 3,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "middle",
+          "label": "B",
+          "x": 10,
+          "y": 9,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "B"
+          ]
+        },
+        {
+          "id": "finish",
+          "label": "A",
+          "x": 15,
+          "y": 10,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 4,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 17,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 10,
+          "y": 10
+        },
+        "room": {
+          "x": 8,
+          "y": 8,
+          "width": 13,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 16,
+          "y": 10
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 17,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 15,
+          "y": 11
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 17,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "name": "Die verschüttete Rückfahrt",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Buried Return",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "Open A and clear the rock before the upper diamond pocket: park it right or undermine it. After releasing it, you can cross right immediately and push it back. If stranded west, the deep loop reaches its other side. After harvesting, reset A from the eastern handle to open the exit."
+    },
+    "hint": "Öffne A und räume den Fels vor der oberen Diamanttasche: rechts parken oder untergraben. Nach einem Abwurf kannst du sofort nach rechts wechseln und zurückschieben. Bist du westlich abgeschnitten, führt die tiefe Schleife auf seine andere Seite. Nach der Ernte stellst du A vom Osthebel zum Ausgang zurück.",
+    "solution": "Öffne A und räume den Fels vor der oberen Diamanttasche: rechts parken oder untergraben. Nach einem Abwurf kannst du sofort nach rechts wechseln und zurückschieben. Bist du westlich abgeschnitten, führt die tiefe Schleife auf seine andere Seite. Nach der Ernte stellst du A vom Osthebel zum Ausgang zurück.",
+    "width": 27,
+    "height": 22,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXX.DXXXXXXXXXXXXXXXXX",
+      "XX.D...X.XXXXXX.P...XXXXXXX",
+      "XX......R  XXXXX.XX.XXXXXXX",
+      "XX.......XXXXXX#.XX.XXXXXXX",
+      "XXXXXX.X XXXXXXX.XX.XXXXXXX",
+      "XXXXXX.              XXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXX.XXXXXXX",
+      "XXXXXX.XX.XXXXXXXXXEXXXXXXX",
+      "XX.D...XX.XXXXXXXXXXXXXXXXX",
+      "XX.....XX.XXXXXXXXXXXXXXXXX",
+      "XX.....XX.XXXXXXXXXXXXXXXXX",
+      "XXXXXX.XX.XXXXXXXXXXXXXXXXX",
+      "XXXXXXDXX.XXXXXXXXXXXXXXXXX",
+      "XXXXXX....XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 12,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 85,
+    "route": "walk 16 6; use left; walk 6 8; walk 6 5; walk 7 5; move right; move right; walk 8 3; snap right; harvest 2 4 5 14; walk 16 6; use left; walk 19 12",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 7,
+        "y": 8,
+        "width": 3,
+        "height": 1,
+        "toX": 18,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "east",
+          "label": "A",
+          "x": 15,
+          "y": 6,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 16,
+          "y": 6
+        },
+        "room": {
+          "x": 5,
+          "y": 4,
+          "width": 18,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "name": "Das Herz der Anlage",
+    "subtitle": "IX · Die gebrochenen Wege",
+    "english": {
+      "name": "The Heart of the Works",
+      "subtitle": "IX · The Broken Ways",
+      "hint": "F drops a rock on the key carrier and a counterweight on B’s rail. Approach from above and push it right onto A. Beyond the sun door B releases two rocks. Their emeralds land on A’s track. Where will the counterweight fall when A moves? You can reach it from the other shaft."
+    },
+    "hint": "F lässt neben dem Fels für den Schlüsselträger ein Gegengewicht auf Bs Schiene fallen. Schiebe es von oben nach rechts auf A. Hinter der Sonnentür löst B zwei Felsen. Ihre Smaragde liegen auf As Fahrbahn. Wenn A weicht, wo landet dann dein Gegengewicht? Vom Nachbarschacht aus kannst du nachschieben.",
+    "solution": "F lässt neben dem Fels für den Schlüsselträger ein Gegengewicht auf Bs Schiene fallen. Schiebe es von oben nach rechts auf A. Hinter der Sonnentür löst B zwei Felsen. Ihre Smaragde liegen auf As Fahrbahn. Wenn A weicht, wo landet dann dein Gegengewicht? Vom Nachbarschacht aus kannst du nachschieben.",
+    "width": 32,
+    "height": 23,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXX.........RXXXXXXXXXXXXXXX",
+      "XXXXXXX.XXXXXXX.#XXXXXXXXXXXXXXX",
+      "XXX..#.......RR. ...XXXXXXXXXXXX",
+      "XXXP....XXXXX       XXXXXXXXXXXX",
+      "XXX..#..XX#XX  XXX  XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXX  XXXXXXXXXXXX",
+      "XXXXXXX.XX XX##XXX  XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXX  XXXXXXXXXXXX",
+      "XXXXXXX.XX XX  XXX  XXXXXXXXXXXX",
+      "XXXXXX                     XXXXX",
+      "XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXX.XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXX...#.XXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXX.XXX.XXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXX.....XXXXXXEXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 2,
+    "timeSeconds": 230,
+    "difficulty": 3,
+    "parTicks": 182,
+    "route": "walk 5 6; strike key up; key key; walk 7 3; walk 15 3; walk 15 6; move right; move right; move right; walk 11 16; use left; until 13 12 emerald; harvest 13 12 2 1; walk 5 6; use down; walk 18 5; walk 18 18",
+    "rulesVersion": "emerald-hollows/11",
+    "sliders": [
+      {
+        "id": "A",
+        "label": "A",
+        "x": 18,
+        "y": 12,
+        "width": 9,
+        "height": 1,
+        "toX": 6,
+        "initial": 0
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "x": 13,
+        "y": 6,
+        "width": 2,
+        "height": 1,
+        "toX": 16,
+        "initial": 0
+      }
+    ],
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "counter",
+          "label": "F",
+          "x": 16,
+          "y": 4,
+          "open": false
+        }
+      ],
+      "dispensers": [
+        {
+          "id": "trap",
+          "label": "F",
+          "x": 10,
+          "y": 7,
+          "stock": 1
+        }
+      ],
+      "levers": [
+        {
+          "id": "fall",
+          "label": "F",
+          "x": 5,
+          "y": 5,
+          "gates": [
+            "counter"
+          ],
+          "dispensers": [
+            "trap"
+          ],
+          "view": {
+            "x": 3,
+            "y": 2,
+            "width": 18,
+            "height": 12
+          }
+        },
+        {
+          "id": "route",
+          "label": "A",
+          "x": 5,
+          "y": 7,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "A"
+          ]
+        },
+        {
+          "id": "production",
+          "label": "B",
+          "x": 10,
+          "y": 16,
+          "gates": [],
+          "dispensers": [],
+          "sliders": [
+            "B"
+          ]
+        }
+      ]
+    },
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "workshop",
+          "seal": "sun",
+          "x": 7,
+          "y": 14
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "key",
+        "seal": "sun",
+        "x": 16,
+        "y": 12,
+        "direction": "left"
+      }
+    ],
+    "magic": {
+      "groups": [
+        {
+          "id": "M",
+          "label": "M",
+          "durationTicks": 200,
+          "tiles": [
+            {
+              "x": 13,
+              "y": 9
+            },
+            {
+              "x": 14,
+              "y": 9
+            }
+          ]
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 6,
+          "y": 5
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 6
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 4,
+          "y": 5
+        },
+        "room": {
+          "x": 2,
+          "y": 2,
+          "width": 29,
+          "height": 20
+        }
+      },
+      {
+        "at": {
+          "x": 5,
+          "y": 6
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 6,
+          "y": 7
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 4,
+          "y": 7
+        },
+        "room": {
+          "x": 3,
+          "y": 6,
+          "width": 26,
+          "height": 11
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 16
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 13,
+          "height": 16
+        }
+      },
+      {
+        "at": {
+          "x": 9,
+          "y": 16
+        },
+        "room": {
+          "x": 6,
+          "y": 4,
+          "width": 13,
+          "height": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "91",
+    "name": "Die Rücktreppe",
+    "subtitle": "Das Herz des Berges",
+    "english": {
+      "name": "The Return Stair",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "Before the upper diamond, dig the parking tile below you on the left. Step onto the diamond, go down, then immediately right: its boulder drops into your shared return stair. Add either the two middle emeralds or the two deep ones. On your return, push the blocking boulder into the parking tile. If you omitted preparation, repair it from the lower work niche after moving that niche’s boulder. The opened niche is also a return route. With the catch pocket prepared, you can instead leave the diamond until your return."
+    },
+    "width": 24,
+    "height": 21,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXEP..XXXXXXXXXXXXXXXXX",
+      "XXXXXX.XXXXXXXXXXXXXXXXX",
+      "XXXXXX.XXRXXXXXXXXXXXXXX",
+      "XXXXXX...DXXXXXXXXXXXXXX",
+      "XXXXXXX....XXXXXXXXXXXXX",
+      "XXXXXX.R X.XXXXXXXXXXXXX",
+      "XXXXXX.XXX.XXXMXXXXXXXXX",
+      "XXXXXX......M..XXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXXXXX.XXXXXXXXXXXXX",
+      "XXXXXXXXXX.....R  .XXXXX",
+      "XXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXX.XXXXXXX",
+      "XXXXXXXXXXXXXXXX.MMXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "timeSeconds": 90,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/9",
+    "hint": "Grabe vor dem oberen Diamanten links unter dir den Stellplatz frei. Betritt den Diamanten, gehe hinunter und gleich nach rechts: Sein Fels fällt in deine gemeinsame Rücktreppe. Die zwei mittleren oder die zwei tiefen Smaragde reichen dazu. Schiebe den Rückwegfels bei der Heimkehr in den Stellplatz. Vergessene Vorbereitung lässt sich von der unteren Arbeitsnische reparieren; dafür musst du zuerst deren Fels versetzen. Der freigelegte Nischengang ist auch ein Rückweg. Mit vorbereitetem Fangplatz kannst du den Diamanten alternativ erst auf dem Rückweg bergen.",
+    "solution": "Grabe vor dem oberen Diamanten links unter dir den Stellplatz frei. Betritt den Diamanten, gehe hinunter und gleich nach rechts: Sein Fels fällt in deine gemeinsame Rücktreppe. Die zwei mittleren oder die zwei tiefen Smaragde reichen dazu. Schiebe den Rückwegfels bei der Heimkehr in den Stellplatz. Vergessene Vorbereitung lässt sich von der unteren Arbeitsnische reparieren; dafür musst du zuerst deren Fels versetzen. Der freigelegte Nischengang ist auch ein Rückweg. Mit vorbereitetem Fangplatz kannst du den Diamanten alternativ erst auf dem Rückweg bergen.",
+    "route": "walk 8 6; snap down; move right; move down; move right; walk 10 10; harvest 11 9 5 3; walk 10 7; move left; walk 3 3",
+    "parTicks": 38,
+    "lookouts": [
+      {
+        "at": {
+          "x": 8,
+          "y": 6
+        },
+        "room": {
+          "x": 5,
+          "y": 3,
+          "width": 8,
+          "height": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "name": "Der richtige Riss",
+    "subtitle": "Das Herz des Berges",
+    "english": {
+      "name": "The Right Crack",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "Choose the west or east blast bay and close its gate once the beetle is fully inside. The western blast opens a lower entrance; the eastern blast opens an upper one. A boulder above the blasted support falls into the side approach. In the west you can also move it and reopen the gate."
+    },
+    "width": 25,
+    "height": 19,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXEP..................XXX",
+      "XXX...XXXXXXXXX.XXR...XXX",
+      "XXX.X#XXXXXXXXX.####X.XXX",
+      "XXX.XXRXXXXXXXXX# #...XXX",
+      "XXX.XX#XXXXXXXX.##XXX.XXX",
+      "XXX...# #   >     XXX.XXX",
+      "XXX.XXX##.XXXXX.XXXXX.XXX",
+      "XXX.....X.......XXXXX.XXX",
+      "XXX.XXXX..D..D..XXXXX.XXX",
+      "XXX.XXXX..X..X..XXXXX.XXX",
+      "XXX.XXXXXXXXXXXXXXXXX.XXX",
+      "XXX...................XXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 120,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/9",
+    "hint": "Wähle die westliche oder östliche Sprengbucht und schließe ihr Tor, sobald der Käfer ganz darin ist. Westlich öffnet sich der untere Zugang; östlich der obere. Der Fels über der gesprengten Auflage fällt in den Seitenzugang. Westlich kannst du ihn auch versetzen und das Tor erneut öffnen.",
+    "solution": "Wähle die westliche oder östliche Sprengbucht und schließe ihr Tor, sobald der Käfer ganz darin ist. Westlich öffnet sich der untere Zugang; östlich der obere. Der Fels über der gesprengten Auflage fällt in den Seitenzugang. Westlich kannst du ihn auch versetzen und das Tor erneut öffnen.",
+    "route": "walk 5 5; until 7 9 beetle; use down; wait 62; walk 7 11; walk 9 11; harvest 8 11 8 3; walk 2 4",
+    "parTicks": 163,
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "west",
+          "x": 8,
+          "y": 9,
+          "open": true,
+          "label": "W"
+        },
+        {
+          "id": "east",
+          "x": 17,
+          "y": 8,
+          "open": true,
+          "label": "O"
+        }
+      ],
+      "levers": [
+        {
+          "id": "close-west",
+          "x": 5,
+          "y": 6,
+          "label": "W",
+          "gates": [
+            "west"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 4,
+            "y": 4,
+            "width": 9,
+            "height": 10
+          }
+        },
+        {
+          "id": "close-east",
+          "x": 19,
+          "y": 6,
+          "label": "O",
+          "gates": [
+            "east"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 14,
+            "y": 4,
+            "width": 8,
+            "height": 10
+          }
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "93",
+    "width": 24,
+    "height": 16,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXX      RP R        .XX",
+      "XXX. X XXX.XXXXXXXXXX.XX",
+      "XXX. X XXX.XXXXXXXXXX.XX",
+      "XXX. X#XXX.XXXXXXXXXX.XX",
+      "XXX.  . XX.XXX#XXXXXX.XX",
+      "XXXXXX.          .....XX",
+      "XXXXXXXXXXXXXXXX#XXXX.XX",
+      "XXXXXXXXXXXXXXXX XXXX.XX",
+      "XXXXXXXXXXXXX   C    .XX",
+      "XXXXXXXXXXXXXXXXXXXXXEXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 4,
+    "timeSeconds": 120,
+    "name": "Der letzte Förderstein",
+    "subtitle": "Das Herz des Berges",
+    "difficulty": 3,
+    "parTicks": 123,
+    "hint": "Räume den Auslass unter der Rune frei. Der erste Smaragd ist ein Lager für den zweiten Fels. Wie weit musst du ihn oben über den Schacht schieben, damit du ihn unten von links erreichst?",
+    "solution": "Den Auslass seitlich räumen, den ersten Fels zur Rune schieben und den Smaragd liegen lassen. Den zweiten von rechts ohne Pause über den Schacht in den linken Fallschacht schieben. Von links über den Smaragd rollen lassen. Erst jetzt den Smaragd nehmen und den Stein auf B schieben. Auf Weiß zielen und unten den Diamanten holen.",
+    "english": {
+      "name": "The Last Supply Rock",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "Clear the rune outlet. The first emerald is a bearing for the second rock. How far past the shaft must you push that rock to reach it from the left below?"
+    },
+    "route": "walk 10 9; walk 6 9; snap up; walk 10 4; move left; move left; move left; walk 21 4; walk 13 4; move left; move left; move left; move left; move left; move left; move left; move left; walk 3 8; move right; move right; wait 2; walk 6 9; move right; move right; move right; move right; move right; move right; move right; move right; move right; walk 14 9; strike crystal-crawler up; walk 21 12; harvest 13 12 9 1; walk 21 13",
+    "rulesVersion": "emerald-hollows/10",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "shot",
+          "label": "B",
+          "x": 16,
+          "y": 10,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "shot-control",
+          "label": "B",
+          "x": 14,
+          "y": 8,
+          "gates": [
+            "shot"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 13,
+            "y": 7,
+            "width": 10,
+            "height": 7
+          }
+        }
+      ]
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 3,
+          "y": 8
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 10,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 7,
+          "y": 4
+        },
+        "room": {
+          "x": 2,
+          "y": 3,
+          "width": 12,
+          "height": 8
+        }
+      }
+    ],
+    "magic": {
+      "groups": [
+        {
+          "id": "A",
+          "label": "A",
+          "durationTicks": 400,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 7
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "94",
+    "name": "Zwei Schlüssel, drei Türen",
+    "subtitle": "Das Herz des Berges",
+    "english": {
+      "name": "Two Keys, Three Doors",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "The confined key carriers open their niches after their warning. Choose an entrance: two quiet side seams on the left, a boulder push and a shorter rear connection on the right. Retrieve the second sun key at the back and save it for the exit door. Both seams meet at the back."
+    },
+    "width": 29,
+    "height": 21,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXEXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX.XXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXP.# XXXXXXXXXXX",
+      "XXXXXX.................XXXXXX",
+      "XXXXXX.XXXXXXXXXXXXXXX.XXXXXX",
+      "XXXXXX.XXXXXXXXXXXXXXX.XXXXXX",
+      "XXX....XXXXXXXXXXXXXXX.R .XXX",
+      "XXX...XXXXXXXXXXXXXXXXXX .XXX",
+      "XXXDX.XXXXXXXXXXXXXXXXXXX...X",
+      "XXXXX.XXXXXXXXXXXXXXXXXXXDX.X",
+      "XXX.X.XXXXXXXXXXXXXXXXXXXXX.X",
+      "XXX....XXXXXXXXXXXXXXXXXX.X.X",
+      "XXXDXX.XXXXXXXXXXXXXXXXXX...X",
+      "XXXXXX.XXXXXXX.......D....XXX",
+      "XXX.XX.XXXXXXX.XXXXXXXXXXXXXX",
+      "XXX............XXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX#XXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXX XXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 150,
+    "difficulty": 3,
+    "rulesVersion": "emerald-hollows/9",
+    "hint": "Die eingeschlossenen Schlüsselträger öffnen ihre Nischen nach der Warnung selbst. Wähle eine Zugangstür: links zwei ruhige Seitenadern, rechts eine Felsversetzung und kürzere Rückverbindung. Hole hinten den zweiten Sonnenschlüssel und bewahre ihn für die Ausgangstür. Beide Adern treffen hinten zusammen.",
+    "solution": "Die eingeschlossenen Schlüsselträger öffnen ihre Nischen nach der Warnung selbst. Wähle eine Zugangstür: links zwei ruhige Seitenadern, rechts eine Felsversetzung und kürzere Rückverbindung. Hole hinten den zweiten Sonnenschlüssel und bewahre ihn für die Ausgangstür. Beide Adern treffen hinten zusammen.",
+    "route": "wait 30; key first; walk 6 6; harvest 2 7 5 10; key return; walk 6 6; walk 14 1",
+    "parTicks": 144,
+    "passages": {
+      "keys": [],
+      "portals": [],
+      "doors": [
+        {
+          "id": "access-west",
+          "seal": "sun",
+          "x": 6,
+          "y": 5
+        },
+        {
+          "id": "access-east",
+          "seal": "sun",
+          "x": 22,
+          "y": 5
+        },
+        {
+          "id": "exit",
+          "seal": "sun",
+          "x": 14,
+          "y": 2
+        }
+      ]
+    },
+    "keyCarriers": [
+      {
+        "id": "first",
+        "seal": "sun",
+        "x": 17,
+        "y": 3,
+        "direction": "left"
+      },
+      {
+        "id": "return",
+        "seal": "sun",
+        "x": 14,
+        "y": 18,
+        "direction": "up"
+      }
+    ]
+  },
+  {
+    "id": "95",
+    "name": "Unter dem Edelsteinregen",
+    "subtitle": "Zwei Ladungen, ein veränderlicher Zugang.",
+    "hint": "A öffnet den breiten Fang: Smaragd im freien Schacht, Fels im Treibsand. B schickt den Diamanten in den Seitenfang an der Säure. Holst du B zuerst, bleibt die Querung frei. Nach A musst du den abgelagerten Fels nach rechts versetzen, um den unteren Randstollen zu erreichen. Du darfst beide Ladungen erst zur Ruhe kommen lassen.",
+    "english": {
+      "name": "Beneath the Gem Rain",
+      "subtitle": "Two loads change one shared approach.",
+      "hint": "A releases the broad catch: the emerald uses the open shaft, the rock uses quicksand. B feeds the diamond into the side catch beside acid. Take B first to cross before A blocks the approach. After A settles, push its rock right to reach the lower rim tunnel. Waiting for both loads to settle is also safe."
+    },
+    "solution": "A öffnet den breiten Fang: Smaragd im freien Schacht, Fels im Treibsand. B schickt den Diamanten in den Seitenfang an der Säure. Holst du B zuerst, bleibt die Querung frei. Nach A musst du den abgelagerten Fels nach rechts versetzen, um den unteren Randstollen zu erreichen. Du darfst beide Ladungen erst zur Ruhe kommen lassen.",
+    "width": 23,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXX",
+      "X#####################X",
+      "X#####################X",
+      "X######MR######DR#####X",
+      "X##E##################X",
+      "X##P###  ######  #####X",
+      "X## ### :######  #####X",
+      "X## ###  ###### :#####X",
+      "X## ###  ######  #####X",
+      "X## ###  ######  #####X",
+      "X##                 ##X",
+      "X######## #####  ## ##X",
+      "X######## ####    # ##X",
+      "X######## #####  !# ##X",
+      "X########        !  ##X",
+      "X#####################X",
+      "X#####################X",
+      "XXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 4,
+    "timeSeconds": 50,
+    "difficulty": 3,
+    "parTicks": 70,
+    "route": "walk 3 6; use left; walk 3 8; use left; wait 20; walk 7 10; move right; move right; move right; walk 9 14; walk 15 14; snap up; walk 9 10; walk 3 4",
+    "rulesVersion": "emerald-hollows/9",
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "A-gem",
+          "label": "A-gem",
+          "x": 7,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "A-rock",
+          "label": "A-rock",
+          "x": 8,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "B-gem",
+          "label": "B-gem",
+          "x": 15,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "B-rock",
+          "label": "B-rock",
+          "x": 16,
+          "y": 4,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 2,
+          "y": 6,
+          "gates": [
+            "A-gem",
+            "A-rock"
+          ],
+          "dispensers": []
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 2,
+          "y": 8,
+          "gates": [
+            "B-gem",
+            "B-rock"
+          ],
+          "dispensers": []
+        }
+      ],
+      "dispensers": []
+    }
+  },
+  {
+    "id": "96",
+    "name": "Der zweite Durchbruch",
+    "subtitle": "Der erste Zugang verschwindet hinter der Ernte.",
+    "hint": "B ruft den einzigen Bohrer für Eingang und Rückstieg. Mit Z kannst du ihn in den Seitenumlauf lenken. Zurückschalten ist freiwillig. Ohne Z hilft eine vorbereitete Fangtasche unter der Last. Oben erst die Erde neben dem Diamanten entfernen, dann sofort zugreifen.",
+    "english": {
+      "name": "The Second Breakthrough",
+      "subtitle": "Harvest seals the first entrance behind you.",
+      "hint": "B calls the only borer for the entrance and the return climb. Z diverts it into a side loop. Resetting Z is optional. Without Z, prepare a catch pocket under the load. At the top, clear the dirt beside the diamond, then grab it immediately."
+    },
+    "solution": "B ruft den einzigen Bohrer für Eingang und Rückstieg. Mit Z kannst du ihn in den Seitenumlauf lenken. Zurückschalten ist freiwillig. Ohne Z hilft eine vorbereitete Fangtasche unter der Last. Oben erst die Erde neben dem Diamanten entfernen, dann sofort zugreifen.",
+    "width": 28,
+    "height": 18,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "X##########################X",
+      "X###########             ##X",
+      "X########### ########## ###X",
+      "X#########R# ###R######  ##X",
+      "X#########D# ###R###### ###X",
+      "X#########.  ## H#       ##X",
+      "X########  ##### #H##### ##X",
+      "X########:R###E    #  ## ##X",
+      "X#####    ####P#. # # ## ##X",
+      "X##### ##H#### #  #   ## ##X",
+      "X##### ##      ######### ##X",
+      "X##### ################# ##X",
+      "X##### ################# ##X",
+      "X#####                   ##X",
+      "X####### ### #### #### ####X",
+      "X#######M###M####M####M####X",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 7,
+    "timeSeconds": 75,
+    "difficulty": 3,
+    "parTicks": 204,
+    "route": "walk 14 10; use left; clear 9 10; wait 60; walk 8 16; walk 12 16; walk 17 16; walk 22 16; walk 24 7; use left; walk 11 6; snap left; snap left; walk 24 7; until 21 9 beetle; use left; walk 18 6; clear 18 7; walk 15 8; walk 14 8",
+    "rulesVersion": "emerald-hollows/9",
+    "mechanisms": {
+      "gates": [
+        {
+          "id": "left",
+          "label": "left",
+          "x": 15,
+          "y": 7,
+          "open": true
+        },
+        {
+          "id": "loop",
+          "label": "loop",
+          "x": 19,
+          "y": 8,
+          "open": false
+        }
+      ],
+      "dispensers": [],
+      "levers": [
+        {
+          "id": "B",
+          "label": "B",
+          "x": 13,
+          "y": 10,
+          "gates": [],
+          "dispensers": [],
+          "pits": [
+            "worker"
+          ]
+        },
+        {
+          "id": "Z",
+          "label": "Z",
+          "x": 23,
+          "y": 7,
+          "gates": [
+            "left",
+            "loop"
+          ],
+          "dispensers": []
+        }
+      ]
+    },
+    "mining": {
+      "pits": [
+        {
+          "id": "worker",
+          "label": "B",
+          "x": 9,
+          "y": 12,
+          "direction": "up",
+          "delay": 1,
+          "interval": 0,
+          "maxAlive": 1,
+          "stock": 1,
+          "active": false
+        }
+      ]
+    },
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": []
+    },
+    "lookouts": [
+      {
+        "at": {
+          "x": 24,
+          "y": 7
+        },
+        "room": {
+          "x": 14,
+          "y": 3,
+          "width": 11,
+          "height": 10
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 6
+        },
+        "room": {
+          "x": 8,
+          "y": 3,
+          "width": 6,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "97",
+    "name": "Ein Stellplatz für zwei",
+    "subtitle": "Zwei Portalpaare erschließen die Schiebeseiten.",
+    "hint": "Schiebe A in den kurzen Wasserschacht auf den gemeinsamen Stellplatz. Das obere Portal bringt dich hinter B. Versetze B einmal nach links, benutze das zweite Portal und schiebe A in die linke Endnische. Dann kannst du B für den Heimweg auf denselben Stellplatz schieben. Eine kürzere Alternative ist möglich: Schiebe B von innen zurück nach rechts. Kein Portal transportiert Felsen.",
+    "english": {
+      "name": "One Parking Space for Two",
+      "subtitle": "Two portal pairs expose the pushing sides.",
+      "hint": "Push A into the short water shaft onto the shared parking square. The upper portal takes you behind B. Push B left once, use the second portal and move A into the left recess. You can then park B on the same square to clear the way home. A shorter alternative restores B to the right from inside. Portals never transport rocks."
+    },
+    "solution": "Schiebe A in den kurzen Wasserschacht auf den gemeinsamen Stellplatz. Das obere Portal bringt dich hinter B. Versetze B einmal nach links, benutze das zweite Portal und schiebe A in die linke Endnische. Dann kannst du B für den Heimweg auf denselben Stellplatz schieben. Eine kürzere Alternative ist möglich: Schiebe B von innen zurück nach rechts. Kein Portal transportiert Felsen.",
+    "width": 17,
+    "height": 13,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "X###############X",
+      "X###############X",
+      "X###############X",
+      "X###############X",
+      "X###### ########X",
+      "X####PR  #######X",
+      "X#######~ # ####X",
+      "X#####     R ###X",
+      "X######D#ED#####X",
+      "X###############X",
+      "X###############X",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "timeSeconds": 45,
+    "difficulty": 3,
+    "parTicks": 18,
+    "route": "move right; move right; walk 12 8; move left; walk 9 7; until 8 8 rock; wait 1; walk 9 8; move left; move left; snap down; walk 11 7; walk 11 8; move left; snap down; move left; move down",
+    "rulesVersion": "emerald-hollows/9",
+    "passages": {
+      "keys": [],
+      "doors": [],
+      "portals": [
+        {
+          "id": "p1a",
+          "pair": "work",
+          "x": 7,
+          "y": 5
+        },
+        {
+          "id": "p1b",
+          "pair": "work",
+          "x": 12,
+          "y": 8
+        },
+        {
+          "id": "p2a",
+          "pair": "return",
+          "x": 11,
+          "y": 7
+        },
+        {
+          "id": "p2b",
+          "pair": "return",
+          "x": 9,
+          "y": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "98",
+    "name": "Begegnung auf dem Heimweg",
+    "subtitle": "Zwei geöffnete Umläufe, ein letzter Diamant.",
+    "hint": "Beobachte links den blauen Käfer vom geschützten Start aus. Er zieht an der Innenwand hoch und kommt unten wieder vorbei. Erst die Smaragde herauslösen, dann am Abwurf auf den weißen Käfer warten. Verpasst du ihn, lass die Erde stehen und beobachte die nächste Runde. Ein Fehlwurf kostet den einzigen Fels.",
+    "english": {
+      "name": "Meeting on the Way Home",
+      "subtitle": "Two opened circuits, one final diamond.",
+      "hint": "Watch the blue beetle on the left from the sheltered start. It climbs the inner wall and comes round the bottom again. Remove the emeralds, then wait at the drop for the white beetle. If you miss a pass, leave the earth in place and watch the next lap. A bad throw costs your only rock."
+    },
+    "solution": "Beobachte links den blauen Käfer vom geschützten Start aus. Er zieht an der Innenwand hoch und kommt unten wieder vorbei. Erst die Smaragde herauslösen, dann am Abwurf auf den weißen Käfer warten. Verpasst du ihn, lass die Erde stehen und beobachte die nächste Runde. Ein Fehlwurf kostet den einzigen Fels.",
+    "width": 21,
+    "height": 13,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXX",
+      "XX..........XXXXXXXXX",
+      "XX.XXXXXXXR.XXXXXXXXX",
+      "XX.X>  XXX..XX  lXXXX",
+      "XX.X X XXX XXX X XXXX",
+      "XX.X   M     M   XXXX",
+      "XX.XXXXX.X:X.XXXXXXXX",
+      "XX.XXXXX.X!X.XXXXXXXX",
+      "XX.XXXXX.XXX.XXXXXXXX",
+      "XX........P..XXXXXXXX",
+      "XXXEXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 5,
+    "parTicks": 152,
+    "timeSeconds": 90,
+    "route": "until 6 5 crawler; until 5 6 crawler; walk 8 7; snap up; walk 8 6; snap left; walk 8 10; walk 12 7; snap up; walk 12 6; snap right; walk 12 10; walk 2 10; walk 2 2; walk 11 4; strike crystal-crawler left; harvest 4 4 13 3; walk 3 11",
+    "rulesVersion": "emerald-hollows/9",
+    "difficulty": 3,
+    "lookouts": [
+      {
+        "at": {
+          "x": 10,
+          "y": 10
+        },
+        "room": {
+          "x": 3,
+          "y": 3,
+          "width": 15,
+          "height": 9
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 4
+        },
+        "room": {
+          "x": 7,
+          "y": 2,
+          "width": 8,
+          "height": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "99",
+    "name": "Lass ihn liegen",
+    "subtitle": "Eine Stütze ist wertvoller als ihre Punkte.",
+    "hint": "Ein Diamant liegt gleich neben dir. Wohin fällt der Fels, wenn du ihn nimmst? Vergleiche die Punkte der Seitenader mit deiner Quote.",
+    "english": {
+      "name": "Leave It There",
+      "subtitle": "A support is worth more than its points.",
+      "hint": "A diamond sits right beside you. Where will the rock land if you take it? Compare the value of the side vein with your quota."
+    },
+    "solution": "Ein Diamant liegt gleich neben dir. Wohin fällt der Fels, wenn du ihn nimmst? Vergleiche die Punkte der Seitenader mit deiner Quote.",
+    "width": 17,
+    "height": 13,
+    "map": [
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXRXXX",
+      "XXX         PDXXX",
+      "XXX XXXXXXXXX:XXX",
+      "XXX XXXXXXXXX XXX",
+      "XXX XXXXXXXXX XXX",
+      "XXX    .      EXX",
+      "XXX..D..XXXXXXXXX",
+      "XXXM.M.MXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 6,
+    "parTicks": 30,
+    "timeSeconds": 60,
+    "route": "harvest 3 9 5 2; walk 14 8",
+    "rulesVersion": "emerald-hollows/9",
+    "difficulty": 3,
+    "lookouts": [
+      {
+        "at": {
+          "x": 12,
+          "y": 4
+        },
+        "room": {
+          "x": 3,
+          "y": 2,
+          "width": 13,
+          "height": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "100",
+    "width": 27,
+    "height": 20,
+    "map": [
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXX   XXXWXX#XXXXXXXXXXXXX",
+      "XXXX  2#H#H#H  #      XXXXX",
+      "XXXXE#XXXX XXX.X XXXX XXXXX",
+      "XXXX P  R    X.X      XXXXX",
+      "XXXX.# XXXXX.X.XXXXXXXXXXXX",
+      "XXXX.X XXXXX...........XXXX",
+      "XXXX.X#XXXXXXX~XXXXXXX.XXXX",
+      "XXXX.X.XXXXXXX~XXXXXXX.XXXX",
+      "XXXX...XXXXXXX~XXXXXXX#XXXX",
+      "XXXXXXXXXXXXXX~XXXX XX.XXXX",
+      "XXXXXXXXXXXXXX.XD.D~XX.XXXX",
+      "XXXXXXXXXXXXXX.........XXXX",
+      "XXXXXXXXXXXXXXXXX.XX#XXXXXX",
+      "XXXXXXXXXXXXXXXXX...DXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "XXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    "quota": 10,
+    "timeSeconds": 180,
+    "name": "Das Herz des Berges",
+    "subtitle": "Das Herz des Berges",
+    "difficulty": 3,
+    "parTicks": 163,
+    "hint": "Bereite den Runenauslass vor. Schiebe den Fels unter die Wurzelmündung, warte auf die grabende Form, dann öffne A und folge dem Grabekäfer. B schließt die Wurzelkammer und lässt das Wasser ab. Berge unten drei Diamanten und den Schlüssel. Nach der Versteinerung erreichst du durch die Schlüsseltür die andere Seite des Schutzsteins. Schiebe ihn nach links in den Runenschacht, hole den letzten Smaragd und kehre zum Ausgang zurück.",
+    "solution": "Bereite den Runenauslass vor. Schiebe den Fels unter die Wurzelmündung, warte auf die grabende Form, dann öffne A und folge dem Grabekäfer. B schließt die Wurzelkammer und lässt das Wasser ab. Berge unten drei Diamanten und den Schlüssel. Nach der Versteinerung erreichst du durch die Schlüsseltür die andere Seite des Schutzsteins. Schiebe ihn nach links in den Runenschacht, hole den letzten Smaragd und kehre zum Ausgang zurück.",
+    "english": {
+      "name": "The Heart of the Mountain",
+      "subtitle": "The Heart of the Mountain",
+      "hint": "Clear the rune outlet. Push the rock under the root mouth, wait for the digging form, then open A and follow the digger. B seals the root chamber and drains the water. Retrieve three diamonds and the key below. Once the roots harden, unlock the far side of the plug. Push it left into the rune shaft, collect the last emerald and return to the exit."
+    },
+    "route": "walk 4 10; walk 6 10; snap up; walk 7 5; move right; move right; walk 5 5; until 6 3 digger; use down; walk 5 3; clear 8 3; walk 7 3; clear 10 3; walk 9 3; clear 12 3; walk 11 3; walk 13 3; until 16 3 beetle; use up; walk 14 13; harvest 16 12 5 4; walk 20 15; use up; key heart-key; walk 22 13; walk 22 7; walk 12 7; walk 12 5; walk 11 5; move left; move left; move left; move left; walk 4 10; harvest 6 9 1 2; walk 4 4",
+    "rulesVersion": "emerald-hollows/10",
+    "mechanisms": {
+      "dispensers": [],
+      "gates": [
+        {
+          "id": "release",
+          "label": "A",
+          "x": 7,
+          "y": 3,
+          "open": false
+        },
+        {
+          "id": "follow",
+          "label": "A",
+          "x": 5,
+          "y": 4,
+          "open": false
+        },
+        {
+          "id": "west-root",
+          "label": "B",
+          "x": 9,
+          "y": 3,
+          "open": true
+        },
+        {
+          "id": "east-root",
+          "label": "B",
+          "x": 11,
+          "y": 3,
+          "open": true
+        },
+        {
+          "id": "worker-stop",
+          "label": "B",
+          "x": 15,
+          "y": 3,
+          "open": true
+        },
+        {
+          "id": "return-gate",
+          "label": "C",
+          "x": 22,
+          "y": 10,
+          "open": false
+        }
+      ],
+      "levers": [
+        {
+          "id": "release-control",
+          "label": "A",
+          "x": 5,
+          "y": 6,
+          "gates": [
+            "release",
+            "follow"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 3,
+            "y": 1,
+            "width": 10,
+            "height": 7
+          }
+        },
+        {
+          "id": "drain",
+          "label": "B",
+          "x": 13,
+          "y": 2,
+          "gates": [
+            "west-root",
+            "east-root",
+            "worker-stop"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 8,
+            "y": 1,
+            "width": 15,
+            "height": 12
+          }
+        },
+        {
+          "id": "return-control",
+          "label": "C",
+          "x": 20,
+          "y": 14,
+          "gates": [
+            "return-gate"
+          ],
+          "dispensers": [],
+          "view": {
+            "x": 16,
+            "y": 9,
+            "width": 8,
+            "height": 8
+          }
+        }
+      ]
+    },
+    "magic": {
+      "groups": [
+        {
+          "id": "heart-rune",
+          "label": "H",
+          "durationTicks": 100,
+          "tiles": [
+            {
+              "x": 6,
+              "y": 8
+            }
+          ]
+        }
+      ]
+    },
+    "hydrology": {
+      "sluice": "drain"
+    },
+    "passages": {
+      "keys": [],
+      "doors": [
+        {
+          "id": "return-door",
+          "seal": "sun",
+          "x": 12,
+          "y": 6
+        }
+      ],
+      "portals": []
+    },
+    "keyCarriers": [
+      {
+        "id": "heart-key",
+        "seal": "sun",
+        "direction": "right",
+        "x": 19,
+        "y": 11
+      }
+    ],
+    "lookouts": [
+      {
+        "at": {
+          "x": 5,
+          "y": 5
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 10,
+          "height": 7
+        }
+      },
+      {
+        "at": {
+          "x": 13,
+          "y": 3
+        },
+        "room": {
+          "x": 8,
+          "y": 1,
+          "width": 15,
+          "height": 12
+        }
+      },
+      {
+        "at": {
+          "x": 20,
+          "y": 15
+        },
+        "room": {
+          "x": 16,
+          "y": 9,
+          "width": 8,
+          "height": 8
+        }
+      },
+      {
+        "at": {
+          "x": 11,
+          "y": 5
+        },
+        "room": {
+          "x": 3,
+          "y": 1,
+          "width": 11,
+          "height": 11
+        }
+      }
+    ]
+  }
+]

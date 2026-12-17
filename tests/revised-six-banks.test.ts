@@ -58,7 +58,7 @@ describe('revised bank workings',()=>{
       const direction=offset<0?'left':'right';
       const approach=offset<0?'walk 10 3':'walk 8 3';
       const pushes=Array(Math.abs(offset)).fill('move '+direction);
-      const route=[approach,...pushes,'walk 9 1; use down; walk 2 3; walk 16 3; harvest 14 8 4 3; walk 3 12'].join('; ');
+      const route=[approach,...pushes,'walk 9 1; use down; walk 2 3; walk 16 3; harvest 14 8 4 3; walk 17 10; use up; walk 3 12'].join('; ');
       const sim=snapshot(banks,route);
       expect(sim.state.points).toBe(5);
       expect(sim.entityAt(9+offset,12)?.kind).toBe('rock');
@@ -104,7 +104,7 @@ describe('revised bank workings',()=>{
     expect(prepared.state.points).toBe(0);
     expect(prepared.terrainAt(8,10)).toBe('empty');
     expect(prepared.terrainAt(13,10)).toBe('empty');
-    expect(prepared.state.mechanisms?.gates).toEqual({westSeam:false,eastSeam:false});
+    expect(prepared.state.mechanisms?.gates).toEqual({westSeam:false,eastSeam:false,keystone:false});
     for(const harvest of ['harvest 6 12 3 1','harvest 13 12 4 1']){
       expect(()=>snapshot(sand,prepBoth+'; '+harvest)).toThrow(/unreachable deposit/);
     }
@@ -147,7 +147,9 @@ describe('revised bank workings',()=>{
     for(const x of [7,16])expect(unfished.entityAt(x,11)?.kind).toBe('diamond');
     const flushed=snapshot(claims,both+'; walk 20 10; use left; wait 5');
     expect(flushed.state.entities.some(e=>e.kind==='diamond')).toBe(false);
-    const flushFirst='walk 20 10; use left; walk 20 5; use left; walk 1 7; use right; wait 44';
+    const first='walk 20 10; use left; walk 20 5; use left';
+    expect(()=>snapshot(claims,first+'; walk 1 7')).toThrow(/no route/);
+    const flushFirst=first+'; walk 20 10; use left; walk 1 7; use right; walk 20 10; use left; wait 44';
     const allFree='walk 3 3; harvest 4 6 1 1; harvest 5 14 1 1; walk 25 9; snap right; snap right; walk 29 7; snap right; snap right';
     const screened=snapshot(claims,flushFirst+'; '+allFree);
     expect(screened.state.points).toBe(4);

@@ -39,7 +39,7 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
  const l=level('98');
  it('requires both collected plugs before fusion, then the sole rock and resulting diamond',()=>{
    const main=trace(l),immediate=trace(l,HEART_ALTERNATES_C['98'].immediate),late=trace(l,HEART_ALTERNATES_C['98'].missedCircuit);
-   for(const r of [main,immediate,late]){
+   for(const r of [main,immediate,late,trace(l,HEART_ALTERNATES_C['98'].staged)]){
      const emeralds=r.events.filter(e=>e.type==='emerald'),fusion=r.events.filter(e=>e.type==='fusion'),hit=r.events.filter(e=>e.type==='transmute');
      expect(emeralds.map(e=>[e.x,e.y])).toEqual([[7,6],[13,6]]);
      expect(fusion).toHaveLength(1);expect(hit).toHaveLength(1);
@@ -52,7 +52,7 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
    expect(immediate.events.find(e=>e.type==='transmute')!.tick).toBe(109);
    expect(main.events.find(e=>e.type==='transmute')!.tick).toBe(124);
    expect(late.events.find(e=>e.type==='transmute')!.tick).toBe(172);
-   expect(late.s.state.tick).toBe(200);
+   expect(late.s.state.tick).toBe(194);
    for(const delay of [5,10,12,20,40])expect(solve(l,delay).state.status).toBe('won');
  });
  it('keeps the initial loops separated even after granting all earth passages and removing either other plug',()=>{
@@ -72,7 +72,7 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
    // be pushed upward or horizontally into the only vertical drop shaft.
    for(const gem of ore)expect(fresh.terrainAt(gem.x,gem.y+1)).toBe('steel');
    expect(fresh.state.entities.filter(e=>e.kind==='rock')).toHaveLength(1);
-   const early=stage(l,'walk 2 10; walk 2 2; walk 11 4; snap left; wait 14');
+   const early=stage(l,'walk 2 10; walk 2 2; walk 11 4; use right; snap left; wait 14');
    expect(early.state.entities.some(e=>e.kind==='rock')).toBe(false);
    expect(early.state.entities.filter(e=>isCrawler(e.kind))).toHaveLength(2);
    expect(early.state.mechanisms).toMatchObject({fusions:0,transmuted:0});
@@ -94,13 +94,14 @@ describe('98 · collection opens patrols and fusion supplies the missing quota',
 
 describe('99 · leaving the load-bearing diamond',()=>{
  const l=level('99');
- it('keeps the load intact through both complete seam orders and blocks an empty-handed exit',()=>{
+ it('keeps the load intact through both complete seam orders and blocks a partial haul',()=>{
    for(const route of [l.route,HEART_ALTERNATES_C['99'].eastFirst]){
      const s=solve({...l,route});expect(s.state.points).toBe(6);
      expect(s.entityAt(13,3)?.kind).toBe('rock');expect(s.entityAt(13,4)?.kind).toBe('diamond');
-     expect(s.state.entities).toHaveLength(2);
+     expect(s.state.entities.filter(e=>e.kind==='rock')).toHaveLength(3);
+     expect(s.state.entities).toHaveLength(4);
    }
-   const empty=stage(l,'walk 13 8; move right');expect(empty.state).toMatchObject({status:'playing',open:false,points:0});
+   const empty=stage(l,'walk 13 8; move right');expect(empty.state).toMatchObject({status:'playing',open:false,points:3});
    const fresh=new Simulation(l);expect(fresh.terrainAt(12,3)).toBe('steel');expect(fresh.terrainAt(14,3)).toBe('steel');
    expect(fresh.terrainAt(14,4)).toBe('steel');expect(fresh.terrainAt(13,5)).toBe('quicksand');
    expect(fresh.terrainAt(14,8)).toBe('exit');
@@ -126,7 +127,7 @@ describe('99 · leaving the load-bearing diamond',()=>{
      if(removed&&next.entityAt(13,8)?.kind==='rock')blockedStates++;
      const id=key(next.state);if(!seen.has(id)){seen.add(id);queue.push(next.state);}
    }
-   expect(queue).toHaveLength(130);expect(picked).toBe(2);
+   expect(queue).toHaveLength(146);expect(picked).toBe(2);
    expect(intactWins).toBeGreaterThan(0);expect(blockedStates).toBeGreaterThan(0);
  });
 });

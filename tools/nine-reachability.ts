@@ -1,4 +1,5 @@
 import {Simulation} from '../src/core/simulation';
+import {portalTarget} from '../src/core/passages';
 import {sliderCells} from '../src/core/sliders';
 import {DELTAS,type LevelDefinition,type Point} from '../src/core/types';
 
@@ -20,7 +21,13 @@ export function exploreNine(l:LevelDefinition,options:{locked?:Record<string,0|1
   for(const d of defs)for(const p of sliderCells(d,q.pos[d.id] as 0|1))terrain[p.y][p.x]='steel';
   for(const p of options.blocked??[])terrain[p.y][p.x]='steel';
   const cells=new Set<string>(),todo=[q.at];
-  for(let j=0;j<todo.length;j++){const p=todo[j],k=`${p.x},${p.y}`;if(cells.has(k)||!['empty','earth','exit'].includes(terrain[p.y]?.[p.x]))continue;cells.add(k);for(const d of Object.values(DELTAS))todo.push({x:p.x+d.x,y:p.y+d.y});}
+  for(let j=0;j<todo.length;j++){const p=todo[j],k=`${p.x},${p.y}`;if(cells.has(k)||!['empty','earth','exit'].includes(terrain[p.y]?.[p.x]))continue;cells.add(k);
+   // Grant both walking through and travelling to the other end. This
+   // remains an over-approximation even when a gem covers the landing.
+   const destination=portalTarget(l,p.x,p.y);
+   if(destination)todo.push(destination);
+   for(const d of Object.values(DELTAS))todo.push({x:p.x+d.x,y:p.y+d.y});
+  }
   const identity=JSON.stringify(q.pos)+'/'+[...cells].sort().join(';')+'/'+JSON.stringify(Object.fromEntries(Object.keys(options.maxMoves??{}).map(id=>[id,q.moves[id]])));
   if(seen.has(identity))continue;seen.add(identity);states.push({positions:q.pos,cells,moves:q.moves});
   for(const lever of l.mechanisms?.levers??[]){const id=lever.sliders?.[0];if(!id||options.locked?.[id]!==undefined||q.moves[id]>=(options.maxMoves?.[id]??Infinity)||!isNear(cells,lever))continue;

@@ -136,11 +136,11 @@ describe('56: drainage and a living guard on shared ground',()=>{
     for(let phase=0;phase<6;phase++){
       const shut=trace(level,level.route,phase),open=trace(level,alternatives['56'].follow,phase);
       const switches=shut.events.filter(e=>e.type==='switch');
-      expect(switches.map(key)).toEqual(['9,4','6,4','11,4']);
+      expect(switches.map(key)).toEqual(['9,4','6,4','11,4','20,5']);
       const g=shut.s.state.entities.find(e=>isCrawler(e.kind))!;
       expect(beetleReach(shut.s.state,g,999).every(p=>p.x<9&&p.y===6)).toBe(true);
       expect(open.s.state.mechanisms!.gates.west).toBe(true);
-      for(const [p,guards,points] of [['12,7',['13,6','12,6','11,6'],0],['17,5',['16,6','17,6','18,6'],6]] as const){
+      for(const [p,guards,points] of [['12,7',['13,6','12,6','11,6'],0],['20,4',['20,6','21,6'],6]] as const){
         let index=-1;
         for(const guard of guards){index=open.track.findIndex((t,i)=>i>index&&t.miner===p&&t.guard===guard&&t.points===points);expect(index).toBeGreaterThanOrEqual(0);}
       }
@@ -190,7 +190,7 @@ describe('56: drainage and a living guard on shared ground',()=>{
           if(!prepare)expect(s.state.points).toBe(0);
         }
         expect([wins,deaths,outboundPasses,returnPasses,fastest,winningOffset]).toEqual(
-          prepare ? (lure ? [2,118,2,0,110,7] : [33,87,33,7,88,6])
+          prepare ? (lure ? [0,118,0,0,Infinity,-1] : [0,88,0,0,Infinity,-1])
                   : [0,lure ? 94 : 120,0,0,Infinity,-1]);
       }
     }

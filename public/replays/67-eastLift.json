@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/9",
   "levelId": "67",
-  "levelHash": "10aa0ce1",
+  "levelHash": "5d12a395",
   "practice": false,
   "inputs": [
     {
@@ -218,5 +218,5 @@
       "direction": "left"
     }
   ],
-  "expectedHash": "93246977"
+  "expectedHash": "8c221d01"
 }

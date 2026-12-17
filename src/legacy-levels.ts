@@ -186,3 +186,6 @@ LEGACY_LEVELS.push(...publishedV012 as LevelDefinition[]);
 LEGACY_LEVELS.push(...beforeSeven as LevelDefinition[]);
 // 05, 08 and 35 are already retained in LEVELS_V011 or publishedV012.
 LEGACY_LEVELS.push(...beforePolish as LevelDefinition[]);
+// Outstanding offline runs on the published chapter VI–X maps (eece2ee).
+import beforeProgression from './levels-before-progression.json';
+LEGACY_LEVELS.push(...beforeProgression as LevelDefinition[]);

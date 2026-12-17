@@ -83,7 +83,8 @@ describe('66 · water as a root barrier',()=>{
     expect(tick(rush,'diamond',13)).toBeLessThan(rush.s.state.tick);
     const lost=stage(level,'walk 5 2; use down; wait 265');
     expect(lost.entityAt(13,11)?.kind).toBe('diamond');
-    for(const [x,y] of [[10,6],[12,11],[14,11],[13,10],[18,10]])expect(lost.terrainAt(x,y)).toBe('crust');
+    for(const [x,y] of [[10,6],[12,11],[14,11],[18,10]])expect(lost.terrainAt(x,y)).toBe('crust');
+    expect(lost.entityAt(13,10)?.kind).toBe('rock');
     expect(canHarvest(lost,reach(lost),tile(13,11))).toBe(false);
     expect(canHarvest(lost,reach(lost),tile(7,6))).toBe(false);
   });
@@ -112,7 +113,7 @@ describe('67 · the three bay airlocks',()=>{
   });
   it('measures the margin at each final mouth and loses the eastern bay when the return is four ticks later',()=>{
     for(const [route,x,returnsAt,margin] of [
-      [level.route,8,29,8],[ROOT_ALTERNATES_B['67'].middleBay,11,44,29],[ROOT_ALTERNATES_B['67'].deepBay,14,105,4]
+      [level.route,8,32,5],[ROOT_ALTERNATES_B['67'].middleBay,11,47,26],[ROOT_ALTERNATES_B['67'].deepBay,14,105,4]
     ] as const){
       const run=trace(level,route),mouth=run.steps.filter(p=>p.x===x&&p.y===9).at(-1)!;
       const wake=run.events.find(e=>e.type==='awaken')!.tick;
@@ -249,7 +250,7 @@ describe('70 · the rock must stay over the finished bridge',()=>{
       }
       expect(parked<awake).toBe(name==='main');
       expect(parked).toBeLessThan(fruit);
-      expect(s.state.points).toBe(5);
+      expect(s.state.points).toBe(name==='main'?5:6);
     }
   });
   it('drops a continuously pushed rock on release, even if a miner briefly supports it, and offers no lift from below',()=>{

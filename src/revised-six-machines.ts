@@ -34,9 +34,9 @@ for (let step=0;step<4;step++) {
   }
 }
 const sorting:MechanismDefinition={dispensers:[],gates:[
-  gate('westFeed','W',5,4),gate('eastFeed','O',13,4),gate('bridge','W/O',9,1),
+  gate('westFeed','W',5,4),gate('eastFeed','O',13,4),gate('bridge','W/O',9,1),gate('eastStair','W/O',16,13,true),
   gate('feed','Z',9,13),gate('east','Z',11,23,true),gate('westLower','Z',9,24),gate('floor','F',10,24,true),gate('lower','K',10,21),gate('westDoor','K',9,22,true)],
-  levers:[lever('W',3,5,['westFeed','bridge']),lever('O',17,6,['eastFeed','bridge']),
+  levers:[lever('W',3,5,['westFeed','bridge','eastStair']),lever('O',17,6,['eastFeed','bridge','eastStair']),
     lever('Z',8,23,['feed','east','westLower']),lever('F',14,26,['floor']),lever('K',16,23,['lower','westDoor'])]};
 const floor='walk 14 27; use up';
 const lower='walk 15 23; use right';
@@ -48,10 +48,10 @@ const feed='walk 9 23; use left; '+lower+'; walk 9 23; until 10 23 diamond; snap
 const c55=cave('55',sorter,10,184,[floor,lower,unload,lower,'walk 9 23; move right; move right',arm,westBench,eastBench,feed].join('; '),
   ['Die Handsortierung','Zwei Ladungen, ein Fangboden','Welches Fangfenster ist frei, wenn K die Ladung schickt? Beobachte, was hinter den Kristallen nachrutscht.'],
   ['Hand Sorting','Two loads, one catch floor','Which catch window is clear when K releases the load? Watch what follows the gems.'],{mechanisms:sorting,lookouts:[{at:{x:3,y:6},room:{x:1,y:1,width:12,height:13}},{at:{x:16,y:6},room:{x:8,y:1,width:11,height:13}},{at:{x:9,y:23},room:{x:5,y:11,width:13,height:15}}]});
-c55.solution='Schließe F, bevor K die untere Ladung vor das rechte Fenster schickt. Hinter den Steinen kommt Geröll. Stelle K zurück und schiebe es von links bis in den Sand oder öffne F zum Ablassen. Halte den Stand vor Z frei. W: verschließe die linke Wassertasche. O: grabe den Erdfuß unter dem Amboss seitlich frei und schiebe ihn in den gefluteten Sitz. Beide Adern brauchen ihren Hebel. Der erste öffnet die Hochbrücke zum anderen Bedienstand, der zweite schließt sie. Der mittlere Amboss rollt zuerst nach links: Schiebe den losen Fels in die blinde Wassertasche. Z gibt die Diamanten frei und wechselt das Entnahmefenster. Öffne K erneut und räume beide Diamanten vom unteren Westzugang aus ab.';
+c55.solution='Schließe F, bevor K die untere Ladung vor das rechte Fenster schickt. Hinter den Steinen kommt Geröll. Stelle K zurück und schiebe es von links bis in den Sand oder öffne F zum Ablassen. Halte den Stand vor Z frei. W: verschließe die linke Wassertasche. O: grabe den Erdfuß unter dem Amboss seitlich frei und schiebe ihn in den gefluteten Sitz. Beide Adern brauchen ihren Hebel. Der erste öffnet die Hochbrücke zum anderen Bedienstand, der zweite schließt sie. Der Ostanstieg wechselt gegenläufig. Der mittlere Amboss rollt zuerst nach links: Schiebe den losen Fels in die blinde Wassertasche. Z gibt die Diamanten frei und wechselt das Entnahmefenster. Öffne K erneut und räume beide Diamanten vom unteren Westzugang aus ab.';
 c55.followUpHint={
-  de:'W liegt links über der Wassertasche. O liegt rechts am Amboss mit dem Erdfuß. Schau nach dem ersten Hebel zur Hochbrücke. Wo kannst du das Geröll abstellen, damit Z erreichbar bleibt?',
-  en:'W is on the left above the water pocket. O is on the right beside the earth-supported anvil. Check the high bridge after the first switch. Where can you park the rubble to keep Z accessible?'
+  de:'W liegt links über der Wassertasche. O liegt rechts am Amboss mit dem Erdfuß. Schau nach dem ersten Hebel zur Hochbrücke und zum Ostanstieg. Wo kannst du das Geröll abstellen, damit Z erreichbar bleibt?',
+  en:'W is on the left above the water pocket. O is on the right beside the earth-supported anvil. Check the high bridge and the east stair after the first switch. Where can you park the rubble to keep Z accessible?'
 };
 
 const bank=new CaveDesign(26,14);
@@ -60,14 +60,16 @@ bank.rect(3,6,22,6,' ').set(8,6,'.').set(13,6,'<').set(14,6,'~')
   .set(6,3,'P').set(5,2,'E')
   .rect(17,4,17,5,'.')
   .set(17,3,'D').set(22,7,'D');
-const ward:MechanismDefinition={dispensers:[],gates:[gate('west','G',9,6,true),gate('cap','H',8,5,true),gate('shelter','N',10,8,true),gate('transit','G/N',15,6)],
-  levers:[lever('G',6,4,['west','transit']),lever('H',9,4,['cap']),lever('N',12,8,['shelter','transit']),lever('S',11,4)]};
+// B cuts the near refuge off the patrol and opens the far return instead.
+bank.rect(17,4,20,4).set(17,5,'#').set(5,2,'#').set(5,1,'E');
+const ward:MechanismDefinition={dispensers:[],gates:[gate('west','G',9,6,true),gate('cap','H',8,5,true),gate('shelter','N',10,8,true),gate('transit','G/N',15,6),gate('home','B',5,2),gate('near','B',17,5,true),gate('far','B',19,5)],
+  levers:[lever('G',6,4,['west','transit']),lever('H',9,4,['cap']),lever('N',12,8,['shelter','transit']),lever('S',11,4),lever('B',20,5,['home','near','far'])]};
 const drain='walk 11 3; use down; clear 10 9';
 const catchGuard='walk 8 5; snap down; walk 8 4; use right; walk 6 3; until 5 6 beetle; use down';
-const bankOre='walk 22 6; snap down; walk 17 5; snap up; snap up';
-const c56=cave('56',bank,6,120,catchGuard+'; '+drain+'; '+bankOre+'; walk 5 2',
-  ['Die Wache am anderen Ufer','Zwei Arme für eine Wache','Öffne unter der westlichen Luke die Erdtür zum Seitenarm. Schließe H über dem Arm. Sobald die Wache hineingelaufen ist, schließe G hinter ihr. S legt den Weg zur Erzbank frei. Bei offenem G grabe bis in die Südnische. N öffnet den Hauptgang und schließt den Rückweg hinter dir. Nach einer Westpassage kommst du zum Stein unter dem östlichen Gleisende. Der zweite sitzt über der Erdstütze in der Nordnische. Dort kannst du die Wache nach Osten passieren lassen. Öffne N auf dem Heimweg.'],
-  ['The Guard on the Far Bank','One guard, two arms','Dig the earth below the western hatch to admit the guard. Close H above the arm. Once the guard enters it, close G behind it. S drains the crossing to the ore bank. With G open, dig into the south refuge. N opens the main crossing and shuts the retreat behind you. Let the guard pass west to reach the gem below the far end of the track. The second rests above the earth in the north refuge. You can let the guard pass east there. Reopen N on the way home.'],{mechanisms:ward,hydrology:{sluice:'S'},lookouts:[{at:{x:6,y:3},room:{x:2,y:2,width:15,height:7}},{at:{x:12,y:7},room:{x:8,y:3,width:16,height:7}},{at:{x:17,y:5},room:{x:8,y:3,width:16,height:7}}]});
+const bankOre='walk 22 6; snap down; walk 17 5; snap up; snap up; walk 20 4';
+const c56=cave('56',bank,6,131,catchGuard+'; '+drain+'; '+bankOre+'; use down; walk 5 1',
+  ['Die Wache am anderen Ufer','Zwei Arme für eine Wache','Unter H kannst du einen Seitenarm in die Patrouille graben. Mit G die Wache fangen oder mit N und den Nischen an ihr vorbeiziehen. S legt den Fluss frei. Suche über der Bahn den Rückweghebel B. Er tauscht die Zugänge zur Deckung.'],
+  ['The Guard on the Far Bank','One guard, two arms','Dig into the patrol under H. Trap the guard with G or use N and the recesses to pass it. S drains the river. Find B above the patrol to open the way home. It exchanges the entrances to the shelter.'],{mechanisms:ward,hydrology:{sluice:'S'},lookouts:[{at:{x:6,y:3},room:{x:2,y:2,width:15,height:7}},{at:{x:12,y:7},room:{x:8,y:3,width:16,height:7}},{at:{x:17,y:5},room:{x:8,y:3,width:16,height:7}}]});
 
 const shot=new CaveDesign(25,15);
 shot.rect(8,2,8,5,'.').rect(3,2,21,2,'.').rect(3,2,3,11,'.').set(3,8,'#').rect(2,7,2,9,'.').rect(3,5,9,5,' ').set(9,5,'R').set(10,5,':')
@@ -76,21 +78,24 @@ shot.rect(8,2,8,5,'.').rect(3,2,21,2,'.').rect(3,2,3,11,'.').set(3,8,'#').rect(2
   .rect(3,10,9,10,'.').set(10,10,' ').set(10,12,'!').set(17,10,' ').set(17,11,':')
   .rect(18,10,21,10,'.').rect(21,2,21,6,'.').rect(3,13,21,13,'.').rect(3,11,3,13,'.')
   .rect(21,10,21,13,'.').rect(21,4,23,4,'.').rect(23,4,23,11,'.').rect(21,11,23,11,'.').rect(4,10,4,13,'.').set(3,12,'E');
-const shotDevices:MechanismDefinition={dispensers:[],gates:[gate('catch','F',10,11,true)],levers:[lever('F',7,11,['catch'])]};
-const prepare='walk 7 10; use down';
+// The safety floor closes the short way home. The long chute has
+// a remote copy of F on the far side of the sand.
+shot.set(5,10,'#').rect(9,11,9,13).set(8,13,'#');
+const shotDevices:MechanismDefinition={dispensers:[],gates:[gate('catch','F',10,11,true),gate('westCut','F',5,10,true),gate('eastCut','F',8,13)],levers:[lever('F',4,9,['catch','westCut','eastCut']),lever('far',19,11,['catch','westCut','eastCut'])]};
+const prepare='walk 4 10; use up';
 const easyStart='walk 8 5';
 const safeStart='walk 20 3; move left';
-const takeEasy='walk 9 10; until 10 10 diamond; snap right; walk 3 12';
-const takeSafe='walk 18 10; until 17 10 diamond; snap left; walk 3 12';
+const takeEasy='walk 9 10; until 10 10 diamond; snap right; walk 9 13; walk 3 12';
+const takeSafe='walk 18 10; until 17 10 diamond; snap left; walk 19 10; use down; walk 3 12';
 const easy='until 16 8 crystal-crawler; until 15 8 crystal-crawler; move right';
 const safe='until 16 8 crystal-crawler; until 17 8 crystal-crawler; move left';
-const c57=cave('57',shot,3,92,[prepare,easyStart,easy,takeEasy].join('; '),
-  ['Ein Stein zu früh','Zwei Schächte über einer Patrouille','Links steht der Fels direkt vor dem kurzen Sandschacht. Schließe erst F über der Säure. Rechts trägt Sand den Diamanten ohne Vorbereitung. Der Ersatzfels steht weiter zurück und sickert durch mehr Sand. Schiebe links, sobald der Käfer unter dem einzelnen Stahlblock nach Westen läuft. Schiebe rechts, wenn er den langen Auslass ostwärts passiert. Nach einem Fehlschuss kannst du über die obere Galerie die Gegenseite erreichen.'],
-  ['One Rock Too Soon','Two chutes above one patrol','The left rock stands at the short chute. Close F over the acid first. On the right, sand catches the diamond without preparation. Its rock starts farther back and sinks through more sand. Push on the left as the beetle passes west under the single steel block. Push on the right as it passes east beneath the long chute. After a miss, the upper gallery leads to the opposite side.'],
+const c57=cave('57',shot,3,100,[prepare,easyStart,easy,takeEasy].join('; '),
+  ['Ein Stein zu früh','Zwei Schächte über einer Patrouille','Welche Richtung hat das Ziel beim Aufprall? Links braucht der Diamant die geschlossene Klappe F über der Säure, rechts hält der Sand ihn auf. Die beiden F-Hebel tauschen zugleich die unteren Rückwege.'],
+  ['One Rock Too Soon','Two chutes above one patrol','Which way will the target be moving at impact? Close F above the acid to catch the left diamond. Sand catches it on the right. Both F handles also exchange the two lower ways home.'],
   {mechanisms:shotDevices,lookouts:[{at:{x:8,y:5},room:{x:5,y:4,width:18,height:9}},{at:{x:19,y:3},room:{x:5,y:2,width:18,height:11}}]});
 export const MACHINE_CAVES=[c55,c56,c57];
 export const MACHINE_ALTERNATES:Record<string,Record<string,string>>={
   '55':{diamondsFirst:[eastBench,westBench,arm,floor,lower,unload,floor,floor,lower,feed].join('; ')},
-  '56':{follow:'walk 8 5; snap down; walk 8 4; use right; '+drain+'; walk 10 8; until 14 6 beetle; walk 12 7; use down; until 13 6 beetle; until 11 6 beetle; '+bankOre+'; until 16 6 beetle; until 18 6 beetle; walk 12 7; use down; walk 5 2'},
+  '56':{follow:'walk 8 5; snap down; walk 8 4; use right; '+drain+'; walk 10 8; until 14 6 beetle; walk 12 7; use down; until 13 6 beetle; until 11 6 beetle; '+bankOre+'; until 20 6 beetle; until 21 6 beetle; use down; walk 19 6; walk 12 7; use down; walk 5 1'},
   '57':{safeShot:[safeStart,safe,takeSafe].join('; '),recovery:[easyStart,'move right',safeStart,safe,takeSafe].join('; ')}
 };

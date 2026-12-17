@@ -81,15 +81,18 @@ describe('the root chambers, caves 61–65',()=>{
     expect(pulse.state).toMatchObject({status:'dead',player:{x:8,y:4}});
   });
 
-  it('62 denies an early exit, a late shove, two wrong rock seats, and a harvest from the far bank',()=>{
+  it('62 denies an early exit, a late shove, a lost load in the sand, and a harvest from the far bank',()=>{
     const s=new Simulation(cave('62'));
     expect(s.state.entities.filter(e=>e.kind==='emerald')).toHaveLength(3);
     expect(s.level.quota).toBe(4);
     const sprint=run('62','walk 10 6; walk 11 5; move right');
     expect(sprint.state.open).toBe(false);
     expect(sprint.state.player).toMatchObject({x:11,y:5});
-    for(const prefix of ['', 'walk 5 5; move right; move right;']){
-      const cut=run('62',prefix+' walk 7 3; until 9 3 diamond; walk 8 3; snap right');
+    const short='walk 5 5; move right; move right; ';
+    expect(run('62',short+'wait 12').state.entities.some(e=>e.kind==='rock')).toBe(false);
+    expect(()=>run('62',short+'walk 7 3; until 9 3 diamond')).toThrow(/überwuchert/);
+    {
+      const cut=run('62','walk 7 3; until 9 3 diamond; walk 8 3; snap right');
       const rock=cut.state.entities.find(e=>e.kind==='rock')!;
       expect(cut.state.open).toBe(true);
       expect(cut.state.points).toBe(4);
@@ -142,7 +145,7 @@ describe('the root chambers, caves 61–65',()=>{
       expect(neighbors(lever).filter(p=>reachEmpty.has(cell(p)))).toEqual([{x:lever.x,y:4}]);
       expect(Math.abs(lever.x-10)+5).toBeGreaterThan(5);
     }
-    const fast=run('63','walk 12 4; use up; walk 13 4; use up; walk 10 9; snap left');
+    const fast=run('63','walk 12 4; use up; walk 13 4; use up; walk 16 9; move left; wait 1; walk 10 9; snap left');
     expect(fast.state.points).toBe(0);
     expect(fast.state.entities.filter(e=>e.kind==='diamond')).toHaveLength(1);
     expect(fast.terrainAt(9,11)).toBe('acid');

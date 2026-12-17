@@ -63,7 +63,7 @@ describe('Runengalerien 71–75: physical collection routes',()=>{
   }
  });
  it('71 loses both unprepared loads, but a real first-load loss can be recovered with the separate reserve',()=>{
-  const bad=run('71','walk 6 3; snap right; walk 8 3; snap right; wait 4; harvest 6 8 5 1; walk 6 8; move left');
+  const bad=run('71','walk 6 3; snap right; walk 8 3; snap right; wait 4; walk 6 7; snap right; walk 10 7; snap left; walk 6 8; move left');
   expect(bad.state).toMatchObject({status:'playing',open:false,points:2,magic:{converted:0,lost:2}});
   expect(bad.state.entities).toHaveLength(0);
   const recovered=trace('71','reserve').sim;
@@ -91,7 +91,7 @@ describe('Runengalerien 71–75: physical collection routes',()=>{
   const paused=trace('73');expect(paused.closings).toHaveLength(2);expect(paused.closings.every(c=>c.empty)).toBe(true);
   expect(paused.sim.state.magic).toMatchObject({converted:4,lost:0});
   const streamed=trace('73','stream');expect(streamed.closings).toHaveLength(0);expect(streamed.sim.state.points).toBe(6);
-  expect(streamed.sim.state.magic!.lost).toBeGreaterThan(0);expect(streamed.sim.state.tick).toBeLessThan(paused.sim.state.tick);
+  expect(streamed.sim.state.magic).toMatchObject({converted:6,lost:0});expect(streamed.sim.state.tick).toBeLessThan(paused.sim.state.tick);
   const neglect=run('73','walk 11 9; use up; wait 50; walk 9 13; harvest 8 12 1 2; harvest 11 15 2 1; walk 14 9; move down');
   expect(neglect.state).toMatchObject({status:'playing',open:false,points:4,magic:{converted:2,lost:4}});
   expect(neglect.state.entities).toHaveLength(0);

@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/10",
   "levelId": "78",
-  "levelHash": "f807a2d6",
+  "levelHash": "65b19b8a",
   "practice": false,
   "inputs": [
     {
@@ -83,43 +83,24 @@
       "direction": "right"
     },
     {
-      "direction": "right"
+      "direction": "down",
+      "snap": true
     },
+    {},
     {
       "direction": "right"
     },
     {
-      "direction": "right"
+      "direction": "down"
     },
     {
-      "direction": "right"
+      "direction": "down"
     },
     {
-      "direction": "right"
+      "direction": "down"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "up"
-    },
-    {
-      "direction": "up"
+      "direction": "down"
     },
     {
       "direction": "up"
@@ -179,24 +160,72 @@
     {},
     {},
     {},
+    {
+      "direction": "right",
+      "snap": true
+    },
     {},
     {},
     {},
     {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
+    {
+      "direction": "right",
+      "snap": true
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "down"
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "up"
+    },
     {
       "direction": "left",
       "snap": true
@@ -297,44 +326,22 @@
       "snap": true
     },
     {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left",
-      "snap": true
-    },
-    {
       "direction": "up"
     },
     {
-      "direction": "down"
-    },
-    {
-      "direction": "left",
-      "snap": true
+      "direction": "left"
     },
     {
       "direction": "left"
     },
     {
-      "direction": "left",
-      "snap": true
+      "direction": "left"
     },
     {
-      "direction": "up"
+      "direction": "left"
     },
     {
       "direction": "down"
-    },
-    {
-      "direction": "left",
-      "snap": true
     },
     {
       "direction": "left"
@@ -390,5 +397,5 @@
       "direction": "down"
     }
   ],
-  "expectedHash": "05051f1e"
+  "expectedHash": "cc25a96a"
 }

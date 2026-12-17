@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/10",
   "levelId": "71",
-  "levelHash": "7a64720d",
+  "levelHash": "300ed84d",
   "practice": false,
   "inputs": [
     {
@@ -123,6 +123,25 @@
       "direction": "left"
     },
     {
+      "direction": "left"
+    },
+    {
+      "direction": "down"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "right",
+      "snap": true
+    },
+    {
+      "direction": "up"
+    },
+    {
+      "direction": "right"
+    },
+    {
       "direction": "right"
     },
     {
@@ -135,13 +154,13 @@
       "direction": "down"
     },
     {
+      "direction": "left",
+      "snap": true
+    },
+    {
       "direction": "down"
     },
     {
-      "direction": "left",
-      "snap": true
-    },
-    {
       "direction": "left"
     },
     {
@@ -149,13 +168,6 @@
     },
     {
       "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left",
-      "snap": true
     },
     {
       "direction": "left"
@@ -164,5 +176,5 @@
       "direction": "left"
     }
   ],
-  "expectedHash": "bfe2db48"
+  "expectedHash": "061f9c6a"
 }

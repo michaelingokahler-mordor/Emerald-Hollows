@@ -13,16 +13,16 @@
     {
       "id": "81",
       "name": "Die versetzte Kreuzung",
-      "hash": "5d31df10",
+      "hash": "27e9303e",
       "limit": 100,
       "optimisticConnectionStates": 3,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            2.5,
-            2.6,
-            2.7
+            2.9,
+            3,
+            3.1
           ],
           "points": 3,
           "barMoves": {
@@ -39,11 +39,11 @@
         {
           "name": "pocket",
           "seconds": [
-            3.1,
-            3.2,
-            3.3
+            2.8,
+            2.9,
+            3
           ],
-          "points": 4,
+          "points": 3,
           "barMoves": {
             "A": 1
           },
@@ -60,18 +60,18 @@
     {
       "id": "82",
       "name": "Der Stein im Gleis",
-      "hash": "db9174de",
+      "hash": "7a82d5e0",
       "limit": 110,
       "optimisticConnectionStates": 2,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            3.6,
-            3.7,
-            3.8
+            5.4,
+            5.5,
+            5.6
           ],
-          "points": 3,
+          "points": 4,
           "barMoves": {
             "A": 1
           },
@@ -86,11 +86,11 @@
         {
           "name": "recovery",
           "seconds": [
-            8,
-            8.1,
-            8.2
+            7.6,
+            7.7,
+            7.8
           ],
-          "points": 3,
+          "points": 4,
           "barMoves": {
             "A": 1
           },
@@ -107,7 +107,7 @@
     {
       "id": "83",
       "name": "Unter der Auflage",
-      "hash": "b6fa771d",
+      "hash": "62f1bd84",
       "limit": 120,
       "optimisticConnectionStates": 2,
       "routes": [
@@ -133,9 +133,9 @@
         {
           "name": "early",
           "seconds": [
-            4.1,
-            4.2,
-            4.3
+            4.4,
+            4.5,
+            4.6
           ],
           "points": 7,
           "barMoves": {
@@ -154,16 +154,16 @@
     {
       "id": "84",
       "name": "Zwei Flöze, ein Weg",
-      "hash": "eaf6dce6",
+      "hash": "a962e52d",
       "limit": 210,
       "optimisticConnectionStates": 2,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            8.9,
-            9,
-            9.1
+            8.7,
+            8.8,
+            8.9
           ],
           "points": 16,
           "barMoves": {
@@ -179,11 +179,11 @@
         {
           "name": "mixed",
           "seconds": [
-            7.6,
-            7.7,
-            7.8
+            8.9,
+            9,
+            9.1
           ],
-          "points": 12,
+          "points": 19,
           "barMoves": {
             "A": 0
           },
@@ -197,9 +197,9 @@
         {
           "name": "east",
           "seconds": [
-            8,
-            8.1,
-            8.2
+            10,
+            10.1,
+            10.2
           ],
           "points": 16,
           "barMoves": {
@@ -218,16 +218,16 @@
     {
       "id": "85",
       "name": "Der Schlüssel zum Rückweg",
-      "hash": "1e3133e5",
+      "hash": "9dd05567",
       "limit": 230,
       "optimisticConnectionStates": 2,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            12.2,
-            12.3,
-            12.4
+            11.6,
+            11.7,
+            11.8
           ],
           "points": 12,
           "barMoves": {
@@ -244,9 +244,9 @@
         {
           "name": "maintenance",
           "seconds": [
-            20.6,
-            21.6,
-            21.6
+            20,
+            21,
+            21
           ],
           "points": 12,
           "barMoves": {
@@ -268,11 +268,11 @@
         {
           "name": "vault",
           "seconds": [
-            12.2,
-            13.2,
-            13.2
+            12.3,
+            13.3,
+            13.3
           ],
-          "points": 15,
+          "points": 18,
           "barMoves": {
             "A": 2
           },
@@ -294,18 +294,18 @@
     {
       "id": "86",
       "name": "Die wandernde Wache",
-      "hash": "60b5285a",
+      "hash": "4652c2b6",
       "limit": 200,
       "optimisticConnectionStates": 3,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            6.2,
             9.1,
-            9
+            9,
+            9.1
           ],
-          "points": 9,
+          "points": 12,
           "barMoves": {
             "A": 2
           },
@@ -320,11 +320,11 @@
         {
           "name": "observe",
           "seconds": [
-            5.4,
-            5.5,
-            5.6
+            16.1,
+            16.1,
+            16.1
           ],
-          "points": 9,
+          "points": 12,
           "barMoves": {
             "A": 0
           },
@@ -340,16 +340,16 @@
     {
       "id": "87",
       "name": "Das geteilte Kristallwerk",
-      "hash": "95300109",
+      "hash": "d75a1e6e",
       "limit": 160,
       "optimisticConnectionStates": 2,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            8.2,
-            8.3,
-            8.4
+            8.6,
+            8.7,
+            8.8
           ],
           "points": 2,
           "barMoves": {
@@ -387,7 +387,7 @@
           "magic": {
             "groups": {
               "M": {
-                "startedAt": 56
+                "startedAt": 54
               }
             },
             "converted": 2,
@@ -407,21 +407,21 @@
     {
       "id": "88",
       "name": "Die verriegelte Mitte",
-      "hash": "261dba8d",
-      "limit": 140,
-      "optimisticConnectionStates": 6,
+      "hash": "f2a3b8a3",
+      "limit": 160,
+      "optimisticConnectionStates": 8,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            4.1,
-            4.2,
-            4.3
+            4.8,
+            4.9,
+            5
           ],
-          "points": 3,
+          "points": 4,
           "barMoves": {
             "A": 2,
-            "B": 1
+            "B": 2
           },
           "keys": [],
           "doors": [],
@@ -434,14 +434,14 @@
         {
           "name": "side",
           "seconds": [
-            4.2,
-            4.3,
-            4.4
+            4.5,
+            4.6,
+            4.7
           ],
-          "points": 3,
+          "points": 4,
           "barMoves": {
             "A": 2,
-            "B": 1
+            "B": 2
           },
           "keys": [],
           "doors": [],
@@ -456,16 +456,16 @@
     {
       "id": "89",
       "name": "Die verschüttete Rückfahrt",
-      "hash": "67205c97",
+      "hash": "5e187f43",
       "limit": 230,
       "optimisticConnectionStates": 2,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            8.5,
-            8.6,
-            8.7
+            9.3,
+            9.4,
+            9.5
           ],
           "points": 12,
           "barMoves": {
@@ -482,9 +482,9 @@
         {
           "name": "recovery",
           "seconds": [
-            9.6,
-            9.7,
-            9.8
+            12.2,
+            12.3,
+            12.4
           ],
           "points": 12,
           "barMoves": {
@@ -501,9 +501,9 @@
         {
           "name": "quickRepair",
           "seconds": [
-            11.4,
-            11.5,
-            11.6
+            10.4,
+            10.5,
+            10.6
           ],
           "points": 12,
           "barMoves": {
@@ -522,26 +522,27 @@
     {
       "id": "90",
       "name": "Das Herz der Anlage",
-      "hash": "6fefe582",
+      "hash": "10a69b3c",
       "limit": 230,
-      "optimisticConnectionStates": 4,
+      "optimisticConnectionStates": 8,
       "routes": [
         {
           "name": "main",
           "seconds": [
-            18.2,
-            18.2,
-            18.2
+            18.6,
+            18.6,
+            18.6
           ],
           "points": 2,
           "barMoves": {
             "A": 1,
-            "B": 1
+            "B": 1,
+            "C": 1
           },
           "magic": {
             "groups": {
               "M": {
-                "startedAt": 117
+                "startedAt": 119
               }
             },
             "converted": 2,
@@ -564,19 +565,20 @@
         {
           "name": "counterweight",
           "seconds": [
-            18.7,
-            18.7,
-            18.7
+            19.1,
+            19.1,
+            19.1
           ],
           "points": 2,
           "barMoves": {
             "A": 1,
-            "B": 1
+            "B": 1,
+            "C": 1
           },
           "magic": {
             "groups": {
               "M": {
-                "startedAt": 120
+                "startedAt": 122
               }
             },
             "converted": 2,

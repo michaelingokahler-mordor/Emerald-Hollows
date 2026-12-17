@@ -106,7 +106,9 @@ describe('Route choices after the 32 targeted revisions',()=>{
     const successes=(name:string)=>Array.from({length:48},(_,i)=>
       play(name,[...Array(i).fill({}),...inputs(name)]).s.state.status).filter(v=>v==='won').length;
     expect(successes('65')).toBeGreaterThan(successes('65-followGuard'));
-    expect(successes('65-followGuard')).toBeGreaterThan(successes('65-sprint'));
+    expect(successes('65')).toBeGreaterThan(successes('65-sprint'));
+    expect(inputs('65-sprint').length).toBeLessThan(inputs('65-followGuard').length);
+    expect(inputs('65-followGuard').length).toBeLessThan(inputs('65').length);
   });
   it('67 has a shorter exit for the eastern load and 75 leaves Z optional',()=>{
     expect(switches('67-eastLift')).toEqual(['25,7']);
@@ -126,14 +128,15 @@ describe('Route choices after the 32 targeted revisions',()=>{
     const delay=Array.from({length:120},(_,i)=>i).find(i=>late(false,i)==='dead')!;
     expect(delay).toBeGreaterThan(0);expect(late(true,delay)).toBe('won');
   });
-  it('84 crosses the opened seam twice and 88 uses opposite faces of the same handle',()=>{
+  it('84 crosses at different depths and 88 approaches the return handle from two sides',()=>{
     const mixed=play('84-mixed');
-    expect(mixed.path.filter(p=>p==='16,8')).toHaveLength(2);
-    expect(mixed.s.state.tick).toBeLessThan(Math.min(inputs('84').length,inputs('84-east').length));
-    expect(mixed.s.state.points).toBe(level('84').quota);
-    const face=(file:string)=>play(file).events.find(e=>e.type==='switch'&&e.x===15)!.playerX;
-    expect([face('88'),face('88-side')]).toEqual([14,16]);
+    expect(mixed.path.filter(p=>p==='16,8')).toHaveLength(1);
+    expect(mixed.s.state.passages!.transfers).toBe(1);
+    expect(mixed.s.state.points).toBeGreaterThan(Math.max(play('84').s.state.points,play('84-east').s.state.points));
+    const face=(file:string)=>play(file).events.find(e=>e.type==='switch'&&e.x===15&&e.y===11)!.playerX;
+    expect([face('88'),face('88-side')]).toEqual([16,15]);
     expect(play('88-side').s.entityAt(14,10)?.kind).toBe('rock');
+    expect(play('88').s.entityAt(13,9)?.kind).toBe('rock');
   });
   it('96 omits the second trip to Z, 99 starts beside the tempting support',()=>{
     expect(switches('96-single')).toEqual(['13,10','23,7']);

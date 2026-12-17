@@ -25,9 +25,9 @@ describe('heart caves A: timed solutions and persistence',()=>{
 describe('91: the shared return crossing changes after mining',()=>{
  it('drops the upper rock into the shared return corner after the diamond is mined',()=>{const l=cave('91');const s=solve({...l,route:'walk 8 6; move right; move down; move right; wait 3'},0,false);expect(s.state.points).toBe(3);expect(s.entityAt(9,7)?.kind).toBe('rock');expect(reach(s).has('4,3')).toBe(false);});
  it('cannot push the return rock into an unprepared earth parking tile',()=>{const s=solve({...cave('91'),route:'walk 8 6; move right; move down; move right; wait 3; move left'},0,false);expect(s.state.player).toMatchObject({x:10,y:7});expect(s.entityAt(9,7)?.kind).toBe('rock');expect(s.terrainAt(8,7)).toBe('earth');});
- it('requires the preparatory dig or a real lower repair, even with side grabbing',()=>{const s=solve({...cave('91'),route:'walk 8 6; move right; move down; move right; harvest 11 9 5 3'},0,false);expect(s.state.points).toBe(5);expect(reach(s).has('4,3')).toBe(false);expect(reach(s).has('7,7')).toBe(false);expect(ore(new Simulation(cave('91')),reach(new Simulation(cave('91')),[],['9,6','8,7']))).toBeLessThan(cave('91').quota);});
+ it('requires the preparatory dig or a real lower repair, even with side grabbing',()=>{const s=solve({...cave('91'),route:'walk 8 6; move right; move down; move right; walk 13 10; use up; clear 14 11; walk 14 12; clear 12 13; walk 12 14'},0,false);expect(s.state.points).toBe(5);expect(reach(s).has('4,3')).toBe(false);expect(reach(s).has('7,7')).toBe(false);expect(ore(new Simulation(cave('91')),reach(new Simulation(cave('91')),[],['9,6','8,7']))).toBeLessThan(cave('91').quota);});
  it('keeps both lower seams below quota without the upper diamond',()=>{const s=new Simulation(cave('91'));expect(s.state.entities.filter(e=>e.kind==='emerald').length).toBe(4);expect(cave('91').quota).toBe(5);});
- it('wins with either seam and physically clears the common return corner',()=>{for(const name of ['upperMiddle','upperDeep']){const {s,all}=events('91',HEART_ALTERNATES_A['91'][name]);expect(s.state.points).toBe(5);expect(s.entityAt(8,8)?.kind).toBe('rock');expect(s.entityAt(9,7)).toBeUndefined();expect(all.some(e=>e.type==='push'&&e.x===9&&e.y===7)).toBe(true);}});
+ it('wins with either seam and physically clears the common return corner',()=>{for(const name of ['upperMiddle','upperDeep']){const {s,all}=events('91',HEART_ALTERNATES_A['91'][name]);expect(s.state.points).toBe(name==='upperDeep'?6:5);expect(s.entityAt(8,8)?.kind).toBe('rock');expect(s.entityAt(9,7)).toBeUndefined();expect(all.some(e=>e.type==='push'&&e.x===9&&e.y===7)).toBe(true);}});
  it('changes common-return reachability only after the prepared return shove',()=>{const s=solve({...cave('91'),route:'walk 8 6; snap down; move right; move down; move right; walk 10 10; harvest 11 9 5 3; walk 10 7'},0,false);expect(reach(s).has('4,3')).toBe(false);s.step({direction:'left'});s.step();expect(reach(s).has('4,3')).toBe(true);});
  it('repairs from below by moving the work-niche rock, then returns through the cleared corner',()=>{const {s,all}=events('91',HEART_ALTERNATES_A['91'].repairUpper);expect(s.state.status).toBe('won');expect(all.some(e=>e.type==='push'&&e.x===7&&e.y===8)).toBe(true);expect(all.some(e=>e.type==='push'&&e.x===9&&e.y===7)).toBe(true);expect(s.entityAt(9,7)).toBeUndefined();});
  it('accepts the opened repair niche as another return, without claiming the last push is universal',()=>{const {s,all}=events('91',HEART_ALTERNATES_A['91'].upperReverse);expect(s.state.status).toBe('won');expect(s.entityAt(9,7)?.kind).toBe('rock');expect(all.some(e=>e.type==='push'&&e.x===7&&e.y===8)).toBe(true);});
@@ -42,6 +42,22 @@ describe('92: selecting the breach and changed approaches',()=>{
 describe('94: two physical keys, three permanent doors',()=>{
  it('puts all ore and the second key behind the entrance cut, including adjacent snap access',()=>{const s=new Simulation(cave('94'));for(let i=0;i<65;i++)s.step();const r=reach(s,['access-west','access-east','exit']);expect(ore(s,r)).toBe(0);expect(r.has('14,18')).toBe(false);expect([...r].some(k=>{const[x,y]=k.split(',').map(Number);return Math.abs(x-14)+Math.abs(y-18)<=1;})).toBe(false);expect(reach(s,['exit']).has('14,1')).toBe(false);});
  it('spends exactly one entrance key and reserves one for the exit on both routes',()=>{for(const route of Object.values(HEART_ALTERNATES_A['94'])){const s=solve({...cave('94'),route});expect(s.state.passages!.collected.sort()).toEqual(['first','return']);expect(s.state.passages!.doors).toHaveLength(2);expect(s.state.passages!.doors).toContain('exit');expect(s.state.passages!.inventory.sun).toBe(0);}});
- it('opening the exit first strands both access routes with no reachable replacement key',()=>{const s=solve({...cave('94'),route:'wait 60; key first; walk 14 2'},0,false);expect(s.state.passages!.doors).toEqual(['exit']);expect(s.state.passages!.inventory.sun).toBe(0);expect(ore(s,reach(s,['access-west','access-east']))).toBe(0);});
- it('spending the second key on the other entrance leaves the exit closed even after all ore',()=>{const l=cave('94');const route=HEART_ALTERNATES_A['94'].west.split('; key return')[0]+'; key return; walk 22 6; walk 22 4; harvest 1 1 27 18';const s=solve({...l,route},0,false);expect(s.state.passages!.doors.sort()).toEqual(['access-east','access-west']);expect(s.state.passages!.inventory.sun).toBe(0);expect(s.state.points).toBeGreaterThanOrEqual(l.quota);expect(reach(s,['exit']).has('14,1')).toBe(false);expect(s.state.status).toBe('playing');});
+ it('keeps both carriers alive without a shot and refuses a sun key at the moon door',()=>{
+   const l=cave('94'),idle=new Simulation(l);
+   for(let i=0;i<500;i++)idle.step();
+   expect(idle.state.entities.filter(e=>e.key)).toHaveLength(2);
+   expect(idle.state.beetles!.drops).toHaveLength(0);
+   const route=l.route.split('; walk 6 6')[0]+'; walk 14 3; move up';
+   const s=solve({...l,route},0,false);
+   expect(s.state.passages!.doors).toEqual([]);
+   expect(s.state.passages!.inventory).toEqual({sun:1,moon:0});
+ });
+ it('the moon key cannot open the unused sun door even with quota',()=>{
+   const l=cave('94'),route=l.route.split('; key return')[0]+'; key return; walk 6 6; walk 22 4; move down';
+   const s=solve({...l,route},0,false);
+   expect(s.state.passages!.doors).toEqual(['access-west']);
+   expect(s.state.passages!.inventory).toEqual({sun:0,moon:1});
+   expect(s.state.points).toBeGreaterThanOrEqual(l.quota);
+   expect(s.state.status).toBe('playing');
+ });
 });

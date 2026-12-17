@@ -12,14 +12,14 @@
   "levels": [
     {
       "id": "51",
-      "hash": "1af67d0f",
+      "hash": "b571c072",
       "quota": 6,
       "limitSeconds": 300,
       "routes": [
         {
           "name": "main",
-          "ticks": 66,
-          "seconds": 6.6,
+          "ticks": 69,
+          "seconds": 6.9,
           "points": 6,
           "checkpoints": [
             "midpoint"
@@ -27,30 +27,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 67
-            },
-            {
-              "wait": 2,
-              "ticks": 68
-            },
-            {
-              "wait": 3,
-              "ticks": 69
-            },
-            {
-              "wait": 4,
               "ticks": 70
             },
             {
-              "wait": 5,
+              "wait": 2,
               "ticks": 71
+            },
+            {
+              "wait": 3,
+              "ticks": 72
+            },
+            {
+              "wait": 4,
+              "ticks": 73
+            },
+            {
+              "wait": 5,
+              "ticks": 74
             }
           ]
         },
         {
           "name": "veinFirst",
-          "ticks": 38,
-          "seconds": 3.8,
+          "ticks": 41,
+          "seconds": 4.1,
           "points": 6,
           "checkpoints": [
             "midpoint"
@@ -58,23 +58,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 39
-            },
-            {
-              "wait": 2,
-              "ticks": 40
-            },
-            {
-              "wait": 3,
-              "ticks": 41
-            },
-            {
-              "wait": 4,
               "ticks": 42
             },
             {
-              "wait": 5,
+              "wait": 2,
               "ticks": 43
+            },
+            {
+              "wait": 3,
+              "ticks": 44
+            },
+            {
+              "wait": 4,
+              "ticks": 45
+            },
+            {
+              "wait": 5,
+              "ticks": 46
             }
           ]
         }
@@ -82,14 +82,14 @@
     },
     {
       "id": "52",
-      "hash": "30083858",
+      "hash": "c19a2c2d",
       "quota": 5,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 124,
-          "seconds": 12.4,
+          "ticks": 128,
+          "seconds": 12.8,
           "points": 5,
           "checkpoints": [
             "draining",
@@ -98,30 +98,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 125
+              "ticks": 129
             },
             {
               "wait": 2,
-              "ticks": 126
+              "ticks": 130
             },
             {
               "wait": 3,
-              "ticks": 127
+              "ticks": 131
             },
             {
               "wait": 4,
-              "ticks": 128
+              "ticks": 132
             },
             {
               "wait": 5,
-              "ticks": 129
+              "ticks": 133
             }
           ]
         },
         {
           "name": "patient",
-          "ticks": 120,
-          "seconds": 12,
+          "ticks": 122,
+          "seconds": 12.2,
           "points": 5,
           "checkpoints": [
             "draining",
@@ -130,23 +130,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 121
-            },
-            {
-              "wait": 2,
-              "ticks": 122
-            },
-            {
-              "wait": 3,
               "ticks": 123
             },
             {
-              "wait": 4,
+              "wait": 2,
               "ticks": 124
             },
             {
-              "wait": 5,
+              "wait": 3,
               "ticks": 125
+            },
+            {
+              "wait": 4,
+              "ticks": 126
+            },
+            {
+              "wait": 5,
+              "ticks": 127
             }
           ]
         }
@@ -154,14 +154,14 @@
     },
     {
       "id": "53",
-      "hash": "90b12e3f",
+      "hash": "b659d9ba",
       "quota": 14,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 138,
-          "seconds": 13.8,
+          "ticks": 139,
+          "seconds": 13.9,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -170,30 +170,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 139
-            },
-            {
-              "wait": 2,
               "ticks": 140
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 141
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 142
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 143
+            },
+            {
+              "wait": 5,
+              "ticks": 144
             }
           ]
         },
         {
           "name": "late",
-          "ticks": 115,
-          "seconds": 11.5,
+          "ticks": 116,
+          "seconds": 11.6,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -202,23 +202,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 116
-            },
-            {
-              "wait": 2,
               "ticks": 117
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 118
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 119
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 120
+            },
+            {
+              "wait": 5,
+              "ticks": 121
             }
           ]
         }
@@ -226,14 +226,14 @@
     },
     {
       "id": "54",
-      "hash": "1ae19a42",
+      "hash": "d0507abb",
       "quota": 5,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 130,
-          "seconds": 13,
+          "ticks": 136,
+          "seconds": 13.6,
           "points": 5,
           "checkpoints": [
             "sinking",
@@ -243,23 +243,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 131
+              "ticks": 137
             },
             {
               "wait": 2,
-              "ticks": 132
+              "ticks": 138
             },
             {
               "wait": 3,
-              "ticks": 133
+              "ticks": 139
             },
             {
               "wait": 4,
-              "ticks": 134
+              "ticks": 140
             },
             {
               "wait": 5,
-              "ticks": 135
+              "ticks": 141
             }
           ]
         },
@@ -297,8 +297,8 @@
         },
         {
           "name": "recovery",
-          "ticks": 138,
-          "seconds": 13.8,
+          "ticks": 140,
+          "seconds": 14,
           "points": 5,
           "checkpoints": [
             "sinking",
@@ -308,23 +308,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 139
-            },
-            {
-              "wait": 2,
-              "ticks": 140
-            },
-            {
-              "wait": 3,
               "ticks": 141
             },
             {
-              "wait": 4,
+              "wait": 2,
               "ticks": 142
             },
             {
-              "wait": 5,
+              "wait": 3,
               "ticks": 143
+            },
+            {
+              "wait": 4,
+              "ticks": 144
+            },
+            {
+              "wait": 5,
+              "ticks": 145
             }
           ]
         }
@@ -332,7 +332,7 @@
     },
     {
       "id": "55",
-      "hash": "a2d1715d",
+      "hash": "8e314d3e",
       "quota": 10,
       "limitSeconds": 600,
       "routes": [
@@ -403,14 +403,14 @@
     },
     {
       "id": "56",
-      "hash": "3104dcf4",
+      "hash": "e835413c",
       "quota": 6,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 120,
-          "seconds": 12,
+          "ticks": 131,
+          "seconds": 13.1,
           "points": 6,
           "checkpoints": [
             "draining",
@@ -419,30 +419,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 120
+              "ticks": 131
             },
             {
               "wait": 2,
-              "ticks": 120
+              "ticks": 131
             },
             {
               "wait": 3,
-              "ticks": 120
+              "ticks": 131
             },
             {
               "wait": 4,
-              "ticks": 120
+              "ticks": 131
             },
             {
               "wait": 5,
-              "ticks": 120
+              "ticks": 131
             }
           ]
         },
         {
           "name": "follow",
-          "ticks": 180,
-          "seconds": 18,
+          "ticks": 196,
+          "seconds": 19.6,
           "points": 6,
           "checkpoints": [
             "draining",
@@ -451,23 +451,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 180
+              "ticks": 196
             },
             {
               "wait": 2,
-              "ticks": 180
+              "ticks": 196
             },
             {
               "wait": 3,
-              "ticks": 180
+              "ticks": 196
             },
             {
               "wait": 4,
-              "ticks": 180
+              "ticks": 196
             },
             {
               "wait": 5,
-              "ticks": 180
+              "ticks": 196
             }
           ]
         }
@@ -475,14 +475,14 @@
     },
     {
       "id": "57",
-      "hash": "5d065003",
+      "hash": "9fbe1975",
       "quota": 3,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 92,
-          "seconds": 9.2,
+          "ticks": 100,
+          "seconds": 10,
           "points": 3,
           "checkpoints": [
             "midpoint",
@@ -491,30 +491,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 92
+              "ticks": 100
             },
             {
               "wait": 2,
-              "ticks": 92
+              "ticks": 100
             },
             {
               "wait": 3,
-              "ticks": 92
+              "ticks": 100
             },
             {
               "wait": 4,
-              "ticks": 92
+              "ticks": 100
             },
             {
               "wait": 5,
-              "ticks": 92
+              "ticks": 100
             }
           ]
         },
         {
           "name": "safeShot",
-          "ticks": 87,
-          "seconds": 8.7,
+          "ticks": 89,
+          "seconds": 8.9,
           "points": 3,
           "checkpoints": [
             "sinking",
@@ -523,30 +523,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 2,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 3,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 4,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 5,
-              "ticks": 87
+              "ticks": 89
             }
           ]
         },
         {
           "name": "recovery",
-          "ticks": 87,
-          "seconds": 8.7,
+          "ticks": 89,
+          "seconds": 8.9,
           "points": 3,
           "checkpoints": [
             "sinking",
@@ -555,23 +555,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 2,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 3,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 4,
-              "ticks": 87
+              "ticks": 89
             },
             {
               "wait": 5,
-              "ticks": 87
+              "ticks": 89
             }
           ]
         }
@@ -579,14 +579,14 @@
     },
     {
       "id": "58",
-      "hash": "ecc0b93e",
+      "hash": "afb9723a",
       "quota": 14,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 160,
-          "seconds": 16,
+          "ticks": 161,
+          "seconds": 16.1,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -595,30 +595,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 161
-            },
-            {
-              "wait": 2,
               "ticks": 162
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 163
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 164
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 165
+            },
+            {
+              "wait": 5,
+              "ticks": 166
             }
           ]
         },
         {
           "name": "detour",
-          "ticks": 140,
-          "seconds": 14,
+          "ticks": 141,
+          "seconds": 14.1,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -628,23 +628,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 141
-            },
-            {
-              "wait": 2,
               "ticks": 142
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 143
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 144
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 145
+            },
+            {
+              "wait": 5,
+              "ticks": 146
             }
           ]
         }
@@ -652,7 +652,7 @@
     },
     {
       "id": "59",
-      "hash": "7da6f650",
+      "hash": "fe18e16d",
       "quota": 19,
       "limitSeconds": 600,
       "routes": [
@@ -689,8 +689,8 @@
         },
         {
           "name": "lowerFirst",
-          "ticks": 188,
-          "seconds": 18.8,
+          "ticks": 200,
+          "seconds": 20,
           "points": 19,
           "checkpoints": [
             "midpoint"
@@ -698,23 +698,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 189
+              "ticks": 201
             },
             {
               "wait": 2,
-              "ticks": 190
+              "ticks": 202
             },
             {
               "wait": 3,
-              "ticks": 191
+              "ticks": 203
             },
             {
               "wait": 4,
-              "ticks": 192
+              "ticks": 204
             },
             {
               "wait": 5,
-              "ticks": 193
+              "ticks": 205
             }
           ]
         },
@@ -753,14 +753,14 @@
     },
     {
       "id": "60",
-      "hash": "c6736d21",
+      "hash": "1673a4f5",
       "quota": 14,
       "limitSeconds": 600,
       "routes": [
         {
           "name": "main",
-          "ticks": 536,
-          "seconds": 53.6,
+          "ticks": 537,
+          "seconds": 53.7,
           "points": 14,
           "checkpoints": [
             "sinking",
@@ -770,30 +770,30 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 537
-            },
-            {
-              "wait": 2,
               "ticks": 538
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 539
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 540
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 541
+            },
+            {
+              "wait": 5,
+              "ticks": 542
             }
           ]
         },
         {
           "name": "earlyDrain",
-          "ticks": 435,
-          "seconds": 43.5,
+          "ticks": 436,
+          "seconds": 43.6,
           "points": 14,
           "checkpoints": [
             "draining",
@@ -803,23 +803,23 @@
           "startOffsets": [
             {
               "wait": 1,
-              "ticks": 436
-            },
-            {
-              "wait": 2,
               "ticks": 437
             },
             {
-              "wait": 3,
+              "wait": 2,
               "ticks": 438
             },
             {
-              "wait": 4,
+              "wait": 3,
               "ticks": 439
             },
             {
-              "wait": 5,
+              "wait": 4,
               "ticks": 440
+            },
+            {
+              "wait": 5,
+              "ticks": 441
             }
           ]
         }

@@ -5,7 +5,7 @@ export const HEART_REPLAY_CHOICES:Record<string,Record<string,[string,string]>>=
   '95':{sideFirst:['Seitenfang zuerst bergen','Recover the side catch first'],broadFirst:['Breiten Fang zuerst bergen','Recover the broad catch first']},
   '96':{single:['Z nur einmal umlegen','Switch Z only once'],catchPocket:['Geröll in der Fangtasche aufnehmen','Catch the rubble in the side pocket']},
   '97':{restoreSecondRock:['Zweiten Fels zurücksetzen','Return the second rock']},
-  '98':{immediate:['Sofort zu den Smaragden','Head straight for the emeralds'],missedCircuit:['Nächsten Abwurfumlauf nutzen','Use the next drop opportunity']},
+  '98':{staged:['Abwurf von unten auslösen','Release the shot from below'],immediate:['Früh zu den Smaragden','Go for the emeralds early'],missedCircuit:['Nächsten Abwurfumlauf nutzen','Use the next drop opportunity']},
   '99':{eastFirst:['Seitenader von Osten bergen','Recover the side seam from the east']},
   '100':{drainedReturn:['Durch den trockenen Abstieg zurück','Return through the drained approach']}
 };

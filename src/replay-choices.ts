@@ -69,7 +69,7 @@ export const replayChoices:Record<string,Record<string,[string,string]>>={
   '81':{pocket:['Mit der Westtasche','Include the western pocket']},
   '83':{early:['Früher Abwurf, untere Bergung','Early release, lower recovery']},
   '82':{recovery:['Falsche Parklage von unten lösen','Recover a wrong parking position from below']},
-  '88':{side:['Diamant von Westen nehmen','Grab the diamond from the west']},
+  '88':{side:['Diamant von Osten nehmen','Grab the diamond from the east']},
   '84':{east:['Durch den Geröllhang','Through the scree slope'],mixed:['Beide Erzbezirke verbinden','Combine both ore districts']},
   '85':{maintenance:['Schlüssel für den Wartungsbogen','Spend the key on maintenance'],vault:['Schlüssel für die Schatzkammer','Spend the key on the vault']},
   '86':{observe:['Wache ohne Umleitung passieren','Pass the guard without rerouting']},
@@ -84,7 +84,7 @@ export const replayChoices:Record<string,Record<string,[string,string]>>={
   '75':{extra:['Die Zusatzladung bergen','Recover the extra load'],antechamber:['Das Elfenvorzimmer entdecken','Discover the elven antechamber']},
   '76':{twoDiamonds:['Zwei Diamanten herstellen','Refine two diamonds']},
   '77':{spareDiamond:['Das erste Werkstück als Diamant ernten','Harvest the first workpiece as a diamond'],missedShotRecovery:['Nach dem Fehlwurf das zweite Werkstück nutzen','Use the second workpiece after a missed shot']},
-  '78':{wholeSlowShipment:['Die ganze Sandlieferung abwarten','Wait for the entire sand shipment']},
+  '78':{wholeSlowShipment:['Die ersten beiden Smaragde sichern','Save the first two emeralds']},
   '79':{patrolHarvest:['Beim Umlauf der Wache bergen','Harvest during the guard patrol']},
   '80':{homeOreFirst:['Den Fund am Heimweg zuerst holen','Take the return-path find first'],batchHarvest:['Die ganze Ader gemeinsam auffangen','Catch the whole seam together']},
 };

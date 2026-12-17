@@ -47,7 +47,7 @@ describe('Heart caves B timed acceptance',()=>{
 describe('95 interacting catches and counterroutes',()=>{
  it('needs both feeds: free accessible ore, or either isolated feed, cannot reach quota',()=>{
   expect(partial('95','move up').state.points).toBe(0);
-  for(const route of ['walk 3 6; use left; wait 20; walk 7 10; walk 3 5; move up','walk 3 8; use left; wait 20; walk 9 14; walk 15 14; walk 3 5; move up']){
+  for(const route of ['walk 3 6; use left; wait 20; walk 7 10; walk 3 5; move up','walk 3 8; use left; wait 20; walk 9 14; walk 14 13; snap right; walk 3 5; move up']){
    const s=partial('95',route);expect(s.state.points).toBeLessThan(s.level.quota);expect(s.state.status).toBe('playing');
   }
  });
@@ -78,7 +78,7 @@ describe('96 forced return and worker alternatives',()=>{
   const prefix=level('96').route.split('; walk 11 6')[0];const s=partial('96',prefix);expect(s.state.points).toBe(4);expect(s.state.open).toBe(false);
   for(const e of s.state.entities.filter(e=>e.kind==='diamond'))expect([e.x,e.y]).toEqual([10,5]);
  });
- it('seals ten ticks after collection, well before the fifty-seven-step original return',()=>{
+ it('seals ten ticks after collection, well before the sixty-one-step original return',()=>{
   const l=level('96'),s=partial('96',l.route.split('; walk 24 7; until')[0]);s.state.terrain[7][18]='bedrock';
   const q=[{x:s.state.player.x,y:s.state.player.y,n:0}],seen=new Set<string>();let distance=-1;
   for(let i=0;i<q.length;i++){const p=q[i];if(p.x===9&&p.y===11){distance=p.n;break;}for(const d of Object.values(DELTAS)){
@@ -86,7 +86,7 @@ describe('96 forced return and worker alternatives',()=>{
    seen.add(k);q.push({x,y,n:p.n+1});
   }}
   let seal=0;while(!s.entityAt(9,11)&&seal<30){s.step();seal++;}
-  expect(distance).toBe(57);expect(seal).toBe(10);expect(distance).toBeGreaterThan(seal);
+  expect(distance).toBe(61);expect(seal).toBe(10);expect(distance).toBeGreaterThan(seal);
  });
  it('retains the diverted worker through repeated form changes without reopening the entry',()=>{
   const l=level('96'),s=solve({...l,route:l.route.replace('until 21 9 beetle; use left','until 21 9 beetle; use left; wait 180')});
@@ -104,7 +104,7 @@ describe('96 forced return and worker alternatives',()=>{
 describe('97 exhaustive small pushing graph',()=>{
  it('cannot win while either rock remains unmoved or either portal pair is forbidden',()=>{
   for(const id of [1,2])expect(smallSearch((a,b)=>{const first=a.entities.find(e=>e.id===id)!,next=b.entities.find(e=>e.id===id)!;return first.x!==next.x;} ).won).toBe(false);
-  for(const pair of ['work','return']){
+  for(const pair of ['work','return','low']){
    const ends=level('97').passages!.portals.filter(p=>p.pair===pair);
    expect(smallSearch((a,b)=>b.passages!.transfers>a.passages!.transfers&&ends.some(p=>p.x===b.player.x&&p.y===b.player.y)).won).toBe(false);
   }

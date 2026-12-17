@@ -38,7 +38,7 @@ describe('76 · harvest now or refine',()=>{
     const s=stage('76','walk 3 2; use right; walk 3 3; harvest 3 6 18 2; walk 10 12; move down');
     expect(s.state).toMatchObject({points:7,open:false,status:'playing'});
     expect(s.state.magic!.groups.B.startedAt).toBeUndefined();
-    expect(s.state.entities).toHaveLength(0);
+    expect(s.state.entities).toMatchObject([{kind:'rock',x:13,y:14}]);
     expect(5+2).toBeLessThan(cave('76').quota);
     const open=allGatesOpen(cave('76'));
     for(const x of [6,9,12,15,18]){
@@ -51,7 +51,7 @@ describe('76 · harvest now or refine',()=>{
     const drop='walk 3 2; use right; walk 3 9; use right; wait 8';
     for(const prepare of [false,true]){
       const fallen=stage('76',(prepare?'walk 18 12; snap up; ':'')+drop);
-      const maximum=fallen.state.points+fallen.state.entities.reduce((sum,e)=>sum+(e.kind==='diamond'?3:1),0);
+      const maximum=fallen.state.points+fallen.state.entities.reduce((sum,e)=>sum+(e.kind==='diamond'?3:e.kind==='emerald'?1:0),0);
       expect(maximum).toBe(prepare?8:5);
       expect(maximum).toBeLessThan(l.quota);
       expect(fallen.state.magic!.lost).toBe(prepare?0:1);
@@ -110,7 +110,7 @@ describe('77 · a manufactured tool and the offset carrier',()=>{
 
 describe('78 · plan arrivals rather than switch order alone',()=>{
   it('loses the quota when the short source is started at the earliest reachable time',()=>{
-    const early=cave('78').route.replace('until 6 27 emerald; ','');
+    const early='walk 3 5; use right; walk 15 25; use left; wait 130; harvest 3 27 13 6; walk 15 31; walk 16 32';
     const s=stage('78',beforeExit(early));
     expect(s.state.points).toBeLessThan(10);expect(s.state.open).toBe(false);
     const firstShort=stage('78','walk 15 25; use left; walk 3 5; use right; wait 170; walk 3 12; harvest 4 27 12 6; walk 15 31');
@@ -124,13 +124,19 @@ describe('78 · plan arrivals rather than switch order alone',()=>{
     }
     expect(6+2).toBeLessThan(level.quota);expect(4+2).toBeLessThan(level.quota);
     const slowOnly=stage('78','walk 3 5; use right; walk 3 12; wait 150; harvest 4 27 12 6; walk 15 31');
-    expect(slowOnly.state.points).toBe(8);expect(slowOnly.state.magic!.converted).toBe(6);
+    expect(slowOnly.state.points).toBe(2);
+    const saved=stage('78','walk 3 5; use right; walk 3 12; walk 4 28; use down; wait 150; harvest 3 27 13 6; walk 15 31');
+    expect(saved.state.points).toBe(8);expect(slowOnly.state.magic!.converted).toBe(6);
   });
-  it('retains a one-tick timing margin and admits the full slow shipment first',()=>{
-    for(const wait of [0,1,2,30,31]){
+  it('allows a prompt switch, or a late switch after saving two emeralds',()=>{
+    for(const wait of [0,1,2,3,4,12]){
       const route=cave('78').route.replace('until 6 27 emerald;','until 6 27 emerald; wait '+wait+';');
       expect(solve({...cave('78'),route}).state.status).toBe('won');
     }
+    const late=stage('78',beforeExit(cave('78').route.replace('until 6 27 emerald;','until 6 27 emerald; wait 31;')));
+    expect(late.state.points).toBeLessThan(10);
+    const rescue=solve({...cave('78'),route:RUNE_ROUTES_B['78'].wholeSlowShipment});
+    expect(rescue.state.points).toBe(10);
     const s=solve(cave('78'));
     expect(s.state.magic!.groups.A.startedAt).toBe(83);expect(cave('78').magic!.groups[0].durationTicks).toBe(50);
   });
@@ -179,7 +185,7 @@ describe('80 · support first, final emerald last',()=>{
     const s=stage('80',takeWorkpiece+'; '+closeTrack+'; '+release(12)+'; '+release(11)+'; '+release(10)+'; walk 3 19; use right; wait 15; walk 11 20; snap right; walk 3 23; move left');
     expect(s.state).toMatchObject({points:11,open:false,status:'playing'});
     expect(3+6+2).toBeLessThan(level.quota);
-    expect(s.state.entities).toHaveLength(0); // D made a rock, discarded in sand/acid.
+    expect(s.state.entities).toMatchObject([{kind:'diamond',x:5,y:18}]); // D made a rock, discarded in sand/acid.
     expect(s.state.magic!.converted).toBe(3);
   });
   it('isolates raw material and the D throat even after every gate opens',()=>{
@@ -202,9 +208,9 @@ describe('80 · support first, final emerald last',()=>{
   });
   it('allows a prepared batch but loses the entire vein after opening the floor too early',()=>{
     const tool=level.route.split('; walk 8 12')[0];
-    const early=stage('80',tool+'; walk 3 19; use right; walk 11 20; until 12 20 emerald; snap right; '+release(12)+'; '+release(11)+'; '+release(10)+'; walk 3 23; move left');
+    const early=stage('80',tool+'; walk 3 19; use right; walk 7 23; walk 11 23; walk 11 20; until 12 20 emerald; snap right; walk 11 23; walk 7 23; '+release(12)+'; '+release(11)+'; '+release(10)+'; walk 3 23; move left');
     expect(early.state).toMatchObject({points:3,status:'playing',open:false});
-    expect(early.state.entities).toHaveLength(0);
+    expect(early.state.entities).toMatchObject([{kind:'diamond',x:5,y:18}]);
     const batch=solve({...level,route:RUNE_ROUTES_B['80'].batchHarvest});
     expect(batch.state.points).toBe(12);expect(batch.state.tick).toBeLessThan(level.parTicks);
     const batchSteps=RUNE_ROUTES_B['80'].batchHarvest.slice(RUNE_ROUTES_B['80'].batchHarvest.indexOf('walk 8 10'),RUNE_ROUTES_B['80'].batchHarvest.indexOf('; walk 3 19'));

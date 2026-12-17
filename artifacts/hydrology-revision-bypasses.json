@@ -11,14 +11,14 @@
     "ban": "sluice",
     "outcome": "search limit",
     "examined": 15000,
-    "discovered": 16259
+    "discovered": 16031
   },
   {
     "id": "52",
     "ban": "push",
     "outcome": "search limit",
     "examined": 15000,
-    "discovered": 17122
+    "discovered": 17244
   },
   {
     "id": "53",
@@ -32,7 +32,7 @@
     "ban": "push",
     "outcome": "search limit",
     "examined": 15000,
-    "discovered": 17758
+    "discovered": 18149
   },
   {
     "id": "60",

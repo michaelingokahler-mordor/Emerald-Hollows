@@ -10,14 +10,14 @@
   "levels": [
     {
       "id": "61",
-      "hash": "c3219412",
+      "hash": "6352dad3",
       "quota": 3,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 3,
-          "stateHash": "e6791ab8",
+          "stateHash": "7775ce23",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -25,15 +25,15 @@
           ],
           "serverChunks": 3,
           "seconds": [
-            2.7,
             2.8,
-            2.9
+            2.9,
+            3
           ]
         },
         {
           "name": "outerStairs",
           "points": 3,
-          "stateHash": "0e68a56a",
+          "stateHash": "80ab697d",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -41,15 +41,15 @@
           ],
           "serverChunks": 7,
           "seconds": [
-            6.3,
             6.4,
-            6.5
+            6.5,
+            6.6
           ]
         },
         {
           "name": "lateCut",
           "points": 3,
-          "stateHash": "c4422b14",
+          "stateHash": "ecfec622",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -67,14 +67,14 @@
     },
     {
       "id": "62",
-      "hash": "dd383ede",
+      "hash": "4119b6ed",
       "quota": 4,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 4,
-          "stateHash": "bd62bae0",
+          "stateHash": "2d38f988",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -91,7 +91,7 @@
         {
           "name": "lowerPocket",
           "points": 6,
-          "stateHash": "7a2e84b6",
+          "stateHash": "674d907e",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -109,73 +109,73 @@
     },
     {
       "id": "63",
-      "hash": "a366dee3",
+      "hash": "507f2e43",
       "quota": 3,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 4,
-          "stateHash": "3f7b5c81",
-          "checkpoints": [
-            "beforePulse",
-            "grown",
-            "midpoint",
-            "petrified"
-          ],
-          "serverChunks": 8,
-          "seconds": [
-            7.1,
-            7.1,
-            7.1
-          ]
-        },
-        {
-          "name": "bothLoads",
-          "points": 7,
-          "stateHash": "47230489",
+          "stateHash": "9c6a3b62",
           "checkpoints": [
             "beforePulse",
             "grown",
             "petrified",
             "midpoint"
           ],
-          "serverChunks": 10,
+          "serverChunks": 8,
           "seconds": [
-            9.6,
-            9.6,
-            9.6
+            7.4,
+            7.4,
+            7.4
+          ]
+        },
+        {
+          "name": "bothLoads",
+          "points": 7,
+          "stateHash": "7db788b9",
+          "checkpoints": [
+            "beforePulse",
+            "grown",
+            "petrified",
+            "midpoint"
+          ],
+          "serverChunks": 11,
+          "seconds": [
+            10.2,
+            10.2,
+            10.2
           ]
         },
         {
           "name": "secondChance",
           "points": 4,
-          "stateHash": "2bd98b45",
+          "stateHash": "8eecd408",
           "checkpoints": [
             "beforePulse",
             "grown",
-            "midpoint",
-            "petrified"
+            "petrified",
+            "midpoint"
           ],
           "serverChunks": 8,
           "seconds": [
-            7.1,
-            7.1,
-            7.1
+            7.4,
+            7.4,
+            7.4
           ]
         }
       ]
     },
     {
       "id": "64",
-      "hash": "493e8b7e",
+      "hash": "8b197758",
       "quota": 8,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 8,
-          "stateHash": "61df7922",
+          "stateHash": "e9646a98",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -192,7 +192,7 @@
         {
           "name": "eastVein",
           "points": 8,
-          "stateHash": "6b707c63",
+          "stateHash": "29cc1ec3",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -201,15 +201,15 @@
           ],
           "serverChunks": 9,
           "seconds": [
-            8.6,
-            8.7,
-            8.8
+            8.9,
+            9,
+            9.1
           ]
         },
         {
           "name": "earlyRaid",
           "points": 8,
-          "stateHash": "68b31a79",
+          "stateHash": "647fd4a9",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -226,31 +226,31 @@
     },
     {
       "id": "65",
-      "hash": "03ee6c6c",
+      "hash": "7a787605",
       "quota": 5,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "5f310a2d",
+          "stateHash": "03e8fc86",
           "checkpoints": [
             "beforePulse",
             "grown",
-            "midpoint",
-            "petrified"
+            "petrified",
+            "midpoint"
           ],
-          "serverChunks": 11,
+          "serverChunks": 16,
           "seconds": [
-            11,
-            11.1,
-            11.2
+            15.2,
+            15.2,
+            15.2
           ]
         },
         {
           "name": "sprint",
           "points": 5,
-          "stateHash": "f5bfff2e",
+          "stateHash": "e2d1d4ee",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -258,37 +258,37 @@
           ],
           "serverChunks": 6,
           "seconds": [
-            5.1,
-            5.2,
-            5.3
+            5.8,
+            5.9,
+            6
           ]
         },
         {
           "name": "followGuard",
           "points": 5,
-          "stateHash": "76ffe523",
+          "stateHash": "dda73bf2",
           "checkpoints": [
             "midpoint"
           ],
-          "serverChunks": 8,
+          "serverChunks": 10,
           "seconds": [
-            7.8,
-            7.8,
-            7.8
+            9.9,
+            9.9,
+            9.9
           ]
         }
       ]
     },
     {
       "id": "66",
-      "hash": "02f2c691",
+      "hash": "c562866c",
       "quota": 5,
       "limitSeconds": 30,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "4c22875a",
+          "stateHash": "d37023c5",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -297,15 +297,15 @@
           ],
           "serverChunks": 11,
           "seconds": [
-            10.3,
-            10.3,
-            10.3
+            10.8,
+            10.8,
+            10.8
           ]
         },
         {
           "name": "farBank",
           "points": 5,
-          "stateHash": "6e3c50fb",
+          "stateHash": "ebaecd92",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -314,39 +314,39 @@
           ],
           "serverChunks": 12,
           "seconds": [
+            11.1,
             11.2,
-            11.3,
-            11.4
+            11.3
           ]
         },
         {
           "name": "rushFarBank",
           "points": 5,
-          "stateHash": "592a0acf",
+          "stateHash": "4a980b22",
           "checkpoints": [
             "beforePulse",
             "grown",
             "midpoint"
           ],
-          "serverChunks": 10,
+          "serverChunks": 9,
           "seconds": [
-            9.5,
-            9.4,
-            9.3
+            8.8,
+            8.9,
+            9
           ]
         }
       ]
     },
     {
       "id": "67",
-      "hash": "10aa0ce1",
-      "quota": 5,
+      "hash": "5d12a395",
+      "quota": 6,
       "limitSeconds": 35,
       "routes": [
         {
           "name": "main",
-          "points": 5,
-          "stateHash": "6cbb8d99",
+          "points": 6,
+          "stateHash": "e5ba548f",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -354,15 +354,15 @@
           ],
           "serverChunks": 6,
           "seconds": [
-            5.5,
-            5.6,
-            5.7
+            5.8,
+            5.9,
+            6
           ]
         },
         {
           "name": "middleBay",
-          "points": 5,
-          "stateHash": "8cf68e4a",
+          "points": 6,
+          "stateHash": "498e384d",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -370,15 +370,15 @@
           ],
           "serverChunks": 8,
           "seconds": [
-            7.3,
-            7.4,
-            7.5
+            7.6,
+            7.7,
+            7.8
           ]
         },
         {
           "name": "deepBay",
           "points": 10,
-          "stateHash": "62d8e448",
+          "stateHash": "898576c4",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -394,7 +394,7 @@
         {
           "name": "eastLift",
           "points": 6,
-          "stateHash": "93246977",
+          "stateHash": "8c221d01",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -411,28 +411,28 @@
     },
     {
       "id": "68",
-      "hash": "2afdecd1",
+      "hash": "25bc44e8",
       "quota": 5,
       "limitSeconds": 60,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "aca3b190",
+          "stateHash": "93773900",
           "checkpoints": [
             "midpoint"
           ],
           "serverChunks": 10,
           "seconds": [
-            9.3,
-            9.6,
-            9.6
+            9.5,
+            9.8,
+            9.8
           ]
         },
         {
           "name": "upperReturn",
           "points": 5,
-          "stateHash": "c795d04d",
+          "stateHash": "608f5a96",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -450,14 +450,14 @@
     },
     {
       "id": "69",
-      "hash": "60c0771c",
+      "hash": "a58635bb",
       "quota": 7,
       "limitSeconds": 35,
       "routes": [
         {
           "name": "main",
           "points": 7,
-          "stateHash": "788879ce",
+          "stateHash": "e0146d4b",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -466,15 +466,15 @@
           ],
           "serverChunks": 10,
           "seconds": [
-            10,
-            10.1,
-            10.2
+            9.5,
+            9.6,
+            9.7
           ]
         },
         {
           "name": "fullSeam",
           "points": 9,
-          "stateHash": "1dab9b9f",
+          "stateHash": "68db51e9",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -483,23 +483,23 @@
           ],
           "serverChunks": 14,
           "seconds": [
-            13.2,
-            13.3,
-            13.4
+            14,
+            14.1,
+            14.2
           ]
         }
       ]
     },
     {
       "id": "70",
-      "hash": "6815c777",
+      "hash": "ede8742f",
       "quota": 5,
       "limitSeconds": 65,
       "routes": [
         {
           "name": "main",
           "points": 5,
-          "stateHash": "91f0faf1",
+          "stateHash": "ed40c0ee",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -515,8 +515,8 @@
         },
         {
           "name": "earlyPump",
-          "points": 5,
-          "stateHash": "335ab817",
+          "points": 6,
+          "stateHash": "a5d8aa31",
           "checkpoints": [
             "beforePulse",
             "grown",
@@ -525,9 +525,9 @@
           ],
           "serverChunks": 23,
           "seconds": [
-            22.1,
-            22.1,
-            22.1
+            22.5,
+            22.5,
+            22.5
           ]
         }
       ]

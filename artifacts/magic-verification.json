@@ -10,7 +10,7 @@
   "levels": [
     {
       "id": "71",
-      "hash": "7a64720d",
+      "hash": "300ed84d",
       "quota": 3,
       "limitSeconds": 90,
       "windows": [
@@ -36,14 +36,14 @@
             "A:active"
           ],
           "serverChunks": 1,
-          "stateHash": "0fcd0463"
+          "stateHash": "af7e3202"
         },
         {
           "name": "reserve",
           "seconds": [
-            5.3,
-            5.4,
-            5.5
+            5.7,
+            5.8,
+            5.9
           ],
           "points": 3,
           "converted": 1,
@@ -54,28 +54,28 @@
             "A:active"
           ],
           "serverChunks": 1,
-          "stateHash": "bfe2db48"
+          "stateHash": "061f9c6a"
         }
       ]
     },
     {
       "id": "72",
-      "hash": "28e11d12",
+      "hash": "15a6402b",
       "quota": 8,
       "limitSeconds": 110,
       "windows": [
         {
           "id": "A",
-          "seconds": 24
+          "seconds": 6.5
         }
       ],
       "routes": [
         {
           "name": "main",
           "seconds": [
-            15.9,
-            16,
-            16.1
+            16.1,
+            16.2,
+            16.3
           ],
           "points": 9,
           "converted": 6,
@@ -83,17 +83,19 @@
           "checkpoints": [
             "A:sleeping",
             "A:first",
-            "A:active"
+            "A:active",
+            "A:last",
+            "A:spent"
           ],
           "serverChunks": 2,
-          "stateHash": "bfd49860"
+          "stateHash": "5898ce1b"
         },
         {
           "name": "eastFirst",
           "seconds": [
-            13,
-            13.1,
-            13.2
+            14.8,
+            14.9,
+            15
           ],
           "points": 9,
           "converted": 6,
@@ -101,16 +103,18 @@
           "checkpoints": [
             "A:sleeping",
             "A:first",
-            "A:active"
+            "A:active",
+            "A:last",
+            "A:spent"
           ],
           "serverChunks": 2,
-          "stateHash": "304947da"
+          "stateHash": "75e5ec89"
         }
       ]
     },
     {
       "id": "73",
-      "hash": "7e0fa354",
+      "hash": "596554f6",
       "quota": 6,
       "limitSeconds": 110,
       "windows": [
@@ -123,9 +127,9 @@
         {
           "name": "main",
           "seconds": [
-            8.8,
-            8.8,
-            8.8
+            8.4,
+            8.4,
+            8.4
           ],
           "points": 6,
           "converted": 4,
@@ -136,31 +140,31 @@
             "A:active"
           ],
           "serverChunks": 1,
-          "stateHash": "719ddd72"
+          "stateHash": "cd4fdb9a"
         },
         {
           "name": "stream",
           "seconds": [
-            4.9,
-            4.9,
-            4.9
+            4,
+            4,
+            4
           ],
           "points": 6,
-          "converted": 5,
-          "lost": 1,
+          "converted": 6,
+          "lost": 0,
           "checkpoints": [
             "A:sleeping",
             "A:first",
             "A:active"
           ],
           "serverChunks": 1,
-          "stateHash": "708f8a3f"
+          "stateHash": "5326309f"
         }
       ]
     },
     {
       "id": "74",
-      "hash": "2b3802a9",
+      "hash": "364aa90e",
       "quota": 10,
       "limitSeconds": 160,
       "windows": [
@@ -177,9 +181,9 @@
         {
           "name": "main",
           "seconds": [
-            18.2,
-            18.3,
-            18.4
+            18.8,
+            18.9,
+            19
           ],
           "points": 11,
           "converted": 6,
@@ -191,14 +195,14 @@
             "W:active"
           ],
           "serverChunks": 2,
-          "stateHash": "7d1cc7f4"
+          "stateHash": "e709b86e"
         },
         {
           "name": "lateSwitch",
           "seconds": [
-            55.4,
-            55.5,
-            55.6
+            52.3,
+            52.4,
+            52.5
           ],
           "points": 12,
           "converted": 8,
@@ -214,14 +218,14 @@
             "O:active"
           ],
           "serverChunks": 6,
-          "stateHash": "537af14b"
+          "stateHash": "3fdd008c"
         },
         {
           "name": "east",
           "seconds": [
-            22.7,
-            22.8,
-            22.9
+            19.8,
+            19.9,
+            20
           ],
           "points": 10,
           "converted": 6,
@@ -232,15 +236,15 @@
             "O:first",
             "O:active"
           ],
-          "serverChunks": 3,
-          "stateHash": "86f11c5b"
+          "serverChunks": 2,
+          "stateHash": "ef080a8e"
         },
         {
           "name": "mixed",
           "seconds": [
-            23.6,
-            23.7,
-            23.8
+            20.5,
+            20.6,
+            20.7
           ],
           "points": 12,
           "converted": 8,
@@ -254,13 +258,13 @@
             "O:active"
           ],
           "serverChunks": 3,
-          "stateHash": "4cdb394c"
+          "stateHash": "fbc17f56"
         }
       ]
     },
     {
       "id": "75",
-      "hash": "4b52cf19",
+      "hash": "885f6791",
       "quota": 5,
       "limitSeconds": 150,
       "windows": [
@@ -285,8 +289,8 @@
             "A:first",
             "A:active"
           ],
-          "serverChunks": 1,
-          "stateHash": "a86051dc"
+          "serverChunks": 9,
+          "stateHash": "72c54c6a"
         },
         {
           "name": "extra",
@@ -303,15 +307,15 @@
             "A:first",
             "A:active"
           ],
-          "serverChunks": 2,
-          "stateHash": "d8278570"
+          "serverChunks": 14,
+          "stateHash": "f59357e4"
         },
         {
           "name": "antechamber",
           "seconds": [
-            13.4,
-            13.5,
-            13.6
+            16,
+            16.1,
+            16.2
           ],
           "points": 5,
           "converted": 3,
@@ -321,14 +325,14 @@
             "A:first",
             "A:active"
           ],
-          "serverChunks": 2,
-          "stateHash": "acaf6df0"
+          "serverChunks": 16,
+          "stateHash": "0768a85e"
         }
       ]
     },
     {
       "id": "76",
-      "hash": "bb5973d0",
+      "hash": "7540267e",
       "quota": 9,
       "limitSeconds": 100,
       "windows": [
@@ -361,14 +365,14 @@
             "B:active"
           ],
           "serverChunks": 1,
-          "stateHash": "4241d281"
+          "stateHash": "4f6f727c"
         },
         {
           "name": "twoDiamonds",
           "seconds": [
-            12.2,
-            12.3,
-            12.4
+            12.9,
+            13,
+            13.1
           ],
           "points": 11,
           "converted": 7,
@@ -382,13 +386,13 @@
             "B:active"
           ],
           "serverChunks": 2,
-          "stateHash": "1b531a5f"
+          "stateHash": "ec3babb2"
         }
       ]
     },
     {
       "id": "77",
-      "hash": "a8f1afa2",
+      "hash": "6ff1c740",
       "quota": 8,
       "limitSeconds": 100,
       "windows": [
@@ -409,9 +413,9 @@
         {
           "name": "main",
           "seconds": [
-            10.8,
-            10.8,
-            10.8
+            9.5,
+            9.5,
+            9.5
           ],
           "points": 9,
           "converted": 3,
@@ -427,15 +431,15 @@
             "C:first",
             "C:active"
           ],
-          "serverChunks": 2,
-          "stateHash": "b80b8c46"
+          "serverChunks": 1,
+          "stateHash": "0895b683"
         },
         {
           "name": "spareDiamond",
           "seconds": [
-            13.2,
-            13.2,
-            13.2
+            11.9,
+            11.9,
+            11.9
           ],
           "points": 12,
           "converted": 5,
@@ -452,14 +456,14 @@
             "C:active"
           ],
           "serverChunks": 2,
-          "stateHash": "ee852546"
+          "stateHash": "c6d3b47b"
         },
         {
           "name": "missedShotRecovery",
           "seconds": [
-            22.8,
-            22.8,
-            22.8
+            21.6,
+            21.7,
+            23.9
           ],
           "points": 9,
           "converted": 6,
@@ -482,13 +486,13 @@
             "C:spent"
           ],
           "serverChunks": 3,
-          "stateHash": "0dc731ff"
+          "stateHash": "4993f94b"
         }
       ]
     },
     {
       "id": "78",
-      "hash": "f807a2d6",
+      "hash": "65b19b8a",
       "quota": 10,
       "limitSeconds": 100,
       "windows": [
@@ -516,16 +520,16 @@
             "A:spent"
           ],
           "serverChunks": 2,
-          "stateHash": "0f7f458a"
+          "stateHash": "ec6c790f"
         },
         {
           "name": "wholeSlowShipment",
           "seconds": [
-            19.7,
-            19.8,
-            19.9
+            19.1,
+            19.2,
+            19.3
           ],
-          "points": 12,
+          "points": 10,
           "converted": 10,
           "lost": 0,
           "checkpoints": [
@@ -536,13 +540,13 @@
             "A:spent"
           ],
           "serverChunks": 2,
-          "stateHash": "05051f1e"
+          "stateHash": "cc25a96a"
         }
       ]
     },
     {
       "id": "79",
-      "hash": "5ef16d63",
+      "hash": "8353b88d",
       "quota": 7,
       "limitSeconds": 100,
       "windows": [
@@ -559,9 +563,9 @@
         {
           "name": "main",
           "seconds": [
-            7.5,
-            7.6,
-            7.7
+            9.1,
+            9.2,
+            9.3
           ],
           "points": 8,
           "converted": 4,
@@ -575,7 +579,7 @@
             "B:active"
           ],
           "serverChunks": 1,
-          "stateHash": "106fa221"
+          "stateHash": "0179d540"
         },
         {
           "name": "patrolHarvest",
@@ -596,13 +600,13 @@
             "B:active"
           ],
           "serverChunks": 1,
-          "stateHash": "b4bb9dae"
+          "stateHash": "ab3311b3"
         }
       ]
     },
     {
       "id": "80",
-      "hash": "22dc81e7",
+      "hash": "1e0440ba",
       "quota": 12,
       "limitSeconds": 100,
       "windows": [
@@ -627,9 +631,9 @@
         {
           "name": "main",
           "seconds": [
-            18.5,
-            18.6,
-            18.7
+            19.7,
+            19.8,
+            19.9
           ],
           "points": 12,
           "converted": 4,
@@ -648,8 +652,8 @@
             "D:first",
             "D:active"
           ],
-          "serverChunks": 2,
-          "stateHash": "a74f485d"
+          "serverChunks": 20,
+          "stateHash": "504d6731"
         },
         {
           "name": "homeOreFirst",
@@ -675,15 +679,15 @@
             "D:first",
             "D:active"
           ],
-          "serverChunks": 3,
-          "stateHash": "c7ab9933"
+          "serverChunks": 22,
+          "stateHash": "79263f0a"
         },
         {
           "name": "batchHarvest",
           "seconds": [
-            12.1,
-            12.2,
-            12.3
+            13.3,
+            13.4,
+            13.5
           ],
           "points": 12,
           "converted": 4,
@@ -702,8 +706,8 @@
             "D:first",
             "D:active"
           ],
-          "serverChunks": 2,
-          "stateHash": "a70e1278"
+          "serverChunks": 14,
+          "stateHash": "7cb9878f"
         }
       ]
     }

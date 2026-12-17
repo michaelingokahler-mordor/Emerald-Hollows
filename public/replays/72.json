@@ -2,7 +2,7 @@
   "version": 1,
   "rulesVersion": "emerald-hollows/10",
   "levelId": "72",
-  "levelHash": "28e11d12",
+  "levelHash": "15a6402b",
   "practice": false,
   "inputs": [
     {
@@ -121,16 +121,16 @@
       "direction": "right"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
       "direction": "up"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
     },
     {
       "direction": "up"
@@ -164,19 +164,19 @@
       "direction": "down"
     },
     {
+      "direction": "left"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "left"
+    },
+    {
       "direction": "down"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
-    },
-    {
-      "direction": "left"
     },
     {
       "direction": "left"
@@ -304,16 +304,16 @@
       "direction": "right"
     },
     {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
-      "direction": "right"
-    },
-    {
       "direction": "up"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
+    },
+    {
+      "direction": "right"
     },
     {
       "direction": "up"
@@ -382,6 +382,10 @@
       "snap": true
     },
     {
+      "direction": "left",
+      "snap": true
+    },
+    {
       "direction": "up"
     },
     {
@@ -392,11 +396,7 @@
       "snap": true
     },
     {
-      "direction": "left"
-    },
-    {
-      "direction": "left",
-      "snap": true
+      "direction": "up"
     },
     {
       "direction": "left"
@@ -409,6 +409,12 @@
     },
     {
       "direction": "left"
+    },
+    {
+      "direction": "left"
+    },
+    {
+      "direction": "down"
     },
     {
       "direction": "left"
@@ -487,5 +493,5 @@
       "direction": "left"
     }
   ],
-  "expectedHash": "bfd49860"
+  "expectedHash": "5898ce1b"
 }
